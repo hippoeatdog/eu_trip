@@ -28,12 +28,15 @@
 3. **布達佩斯（12/26 – 12/27，1 晚）**：[Moxy Budapest Downtown](https://www.google.com/maps/search/?api=1&query=Moxy+Budapest+Downtown)（地址：`Kazinczy utca 48, 1075 Budapest`）
    * 距前一站 Airbnb 步行約 **6–8 分鐘（約 550 公尺）**，24 小時櫃台可隨時寄放行李、空間新潮有暖氣，退房日整理戰利品超安心。
 
-### 已固定／已預訂行程總覽
+### 已固定／已預訂行程總覽（8 項核心全數搞定！）
 
 * **12/19（六）12:30**：維也納 [Plachutta Wollzeile](https://www.google.com/maps/search/?api=1&query=Plachutta+Wollzeile+Wien) 皇室清燉牛肉鍋午餐（**⚠️ 已訂位並付訂金，務必準時到場！**）
+* **12/20（日）08:30**：維也納 [美泉宮宮殿](https://www.google.com/maps/search/?api=1&query=Schonbrunn+Palace+Vienna) 首場門票（**已購 3 張！**）
+* **12/20（日）16:00**：維也納 [美泉宮橘園（Schönbrunn Palace Orangery）](https://www.google.com/maps/search/?api=1&query=Orangerie+Schonbrunn+Vienna) 古典音樂會＋Imperial Lights 燈節套票（**已訂購・€84/人**，15:30 開放進場）
 * **12/21（一）18:45**：維也納 [薩爾姆釀造啤酒餐廳（Salm Bräu）](https://www.google.com/maps/search/?api=1&query=Salm+Brau+Rennweg+8+Wien) 晚餐（已訂位）
 * **12/22（二）09:40 – 12:35**：ÖBB 火車 `RJX 269`（[Wien Hbf.](https://www.google.com/maps/search/?api=1&query=Wien+Hauptbahnhof) ➔ [Budapest Keleti](https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+palyaudvar)，已購票）
 * **12/22（二）18:00**：[匈牙利國家歌劇院](https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest)《胡桃鉗》芭蕾舞劇（14 排，已訂票）
+* **12/25（五）16:20**：布達佩斯多瑙河晚間藍調遊船（**已訂購！集合地點：[Legenda City Cruises · Dock 7](https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest)**）
 * **12/26（六）18:30**：布達佩斯 [Kiskakukk Restaurant](https://www.google.com/maps/search/?api=1&query=Kiskakukk+Restaurant+Budapest) 晚餐（已訂位）
 
 ---
@@ -197,36 +200,33 @@
 
 ---
 
-### Day 3｜12/20（日）：07:30 起床・美泉宮（09:00 早場 Palace Ticket）・卡爾教堂・暖氣歇腳・夜晚 5,000 朵玫瑰燈光秀
+### Day 3｜12/20（日）：已訂美泉宮 08:30 首場(3張)・大花園 5 景環線・卡爾教堂・16:00 橘園音樂會＋Imperial Lights 燈節套票
 
-> 💡 **週日與 07:30 起床節奏調整**：
-> 1. 配合 **07:30 起床**，將美泉宮門票改訂 **09:00 早場**（08:25 從民宿從容出門，免 07:50 匆忙趕車，09:00 依然人少好逛！）。
-> 2. 奧地利週日所有一般超市與商店皆公休，但**維也納中央車站內的 INTERSPAR 超市（06:00–23:00）週日照常營業**，晚上回民宿前可順路採買大象餅乾、水果與明日早餐！
+> 🎟️ **今日兩大已訂購核心票券**：
+> 1. **08:30 美泉宮門票（已購 3 張）**：今早微調 **07:15 起床、07:50 出門**，08:15 抵宮殿領免費中文語音導覽機，搶幾乎無團客的首場！
+> 2. **16:00 美泉宮橘園音樂會＋Imperial Lights 燈節套票（已訂購・€84/人）**：15:30 開放進場，16:00–17:45 聆聽莫札特與史特勞斯名曲 ➔ 17:50 從橘園旁 `Meidlinger Tor` 無縫步入 5,000 朵玫瑰光影花園！
 
-#### 🏰 【上午】美泉宮（Schloss Schönbrunn）09:00 早場 Palace Ticket（€42/人）
+#### 🏰 【上午】美泉宮 08:30 首場（已購 3 張）＆ 大花園 5 景經典環線
 
-* **07:30 起床 ➔ 08:25 從住宿從容出發**：吃飽早餐步行至中央車站搭 U1 至 `Karlsplatz` 轉 U4 線至 `Schönbrunn` 站（約 22 分鐘，兩站皆有電梯），出站平路步行 5 分鐘抵達宮殿正門。
-* **08:50 – 09:00 報到領取免費中文語音導覽機**：掃描電子票 QR Code 進入主宮殿入口，寄放大型背包（免費寄物處），領取**免費中文語音導覽機**（對不諳英文的父母超級友善！）。
-* **09:00 – 10:15 皇宮核心參觀路線（40 間廳堂，單向動線約 75 分鐘，全室內暖氣）**：
+* **07:15 起床 ➔ 07:50 從住宿出發**：搭 U1 至 `Karlsplatz` 轉 U4 線至 `Schönbrunn` 站（約 22 分鐘，兩站皆有電梯），沿橘園方向平路步行 5 分鐘抵達宮殿正門。
+* **08:15 – 08:30 報到領取免費中文語音導覽機**：掃描電子票 QR Code 進入主宮殿，免費寄放大背包並領取**免費中文語音導覽機**。
+* **08:30 – 09:45 皇宮核心參觀路線（40 間廳堂，單向動線約 75 分鐘，全室內暖氣）**：
   1. **西翼（法蘭茲·約瑟夫一世＆茜茜公主起居區）**：皇帝書房、簡樸鐵床臥室、茜茜公主體操更衣室與沙龍。
   2. **中央國事大廳**：40 公尺鍍金洛可可**大畫廊（Great Gallery）**、6 歲莫札特曾演奏鋼琴的**鏡廳（Hall of Mirrors）**。
-  3. **東翼（瑪麗亞·特蕾莎女皇時代）**：鑲嵌東方漆器青花瓷的**中國廳（Chinese Cabinets）**、最奢華的**百萬室（Millions Room）**、拿破崙廳 ➔ 出口歸還導覽機。
-* **10:15 – 11:25 大花園與凱旋門（Gloriette）全景漫步**：
-  * 從宮殿左側進入免費大花園，經海神噴泉（Neptune Fountain），沿之字形緩坡慢走約 15–20 分鐘登頂 [**凱旋門（Gloriette）**](https://www.google.com/maps/search/?api=1&query=Gloriette+Schonbrunn+Vienna) 平台拍皇宮全景（⚠️ 若冬季地面結冰或父母膝蓋覺得累，直接在海神噴泉前拍照或搭園內小火車 Panorama Train 上山，切勿勉強！）。
-* **11:25 – 12:45 美泉宮日間聖誕市集＆午餐**：
-  * 下山逛 [**美泉宮聖誕市集**](https://www.google.com/maps/search/?api=1&query=Schonbrunn+Palace+Vienna)（10:00–21:00），品嚐現煎馬鈴薯餅（Kartoffelpuffer）、熱湯麵包碗（Brotlaib Suppe）與熱飲，收藏皇宮限定杯。
+  3. **東翼（瑪麗亞·特蕾莎女皇時代）**：東方漆器青花瓷**中國廳（Chinese Cabinets）**、最奢華的**百萬室（Millions Room）**、拿破崙廳 ➔ 出口歸還導覽機。
+* **09:45 – 11:15 美泉宮大花園 5 景經典環線（免費！單程至凱旋門約 20 分 / 1.3 公里）**：
+  * 宮殿後花園 ➔ 迷宮旁 ➔ **① 海王星噴泉（Neptune Fountain）** ➔ 沿之字緩坡登頂最高點 **② [凱旋門（Gloriette）](https://www.google.com/maps/search/?api=1&query=Gloriette+Schonbrunn+Vienna)** 拍皇宮全景 ➔ 東側下山順遊 **③ 羅馬廢墟（Roman Ruin）** ➔ **④ 美泉發源地（Fair Spring）** ➔ **⑤ 方尖碑噴泉（Obelisk Fountain）** ➔ 穿皇太子花園旁回宮殿前庭！（⚠️ 若冬季結冰或爸媽膝蓋累，可直接搭園內**觀光小火車 Panorama Train**，站 1 宮殿前 ➔ 站 6 凱旋門 ➔ 站 8 方尖碑 ➔ 站 9 橘園旁！）
+* **11:15 – 12:25 美泉宮日間聖誕市集＆午餐**：品嚐現煎馬鈴薯餅、熱湯麵包碗與熱飲，收藏皇宮限定杯。
 
-#### ⛪ 【下午與晚間】卡爾教堂 ➔ 咖啡館／回民宿充電 ➔ 夜間 5,000 朵玫瑰燈光秀
+#### 🎻 【下午與晚間】卡爾教堂 ➔ 回民宿充電 1 小時 ➔ 16:00 橘園音樂會 ➔ 17:50 玫瑰燈光花園
 
-* **13:10 [卡爾教堂（Karlskirche）](https://www.google.com/maps/search/?api=1&query=Karlskirche+Vienna) ＆手作市集**：
-  * 搭地鐵 U4 直達 `Karlsplatz` 站（10 分鐘）。週日觀光開放時間為 **11:45–19:15**（門票約 €9.50，內有透明電梯可升上穹頂近看濕壁畫），並逛水池前 100% 原創有機的 [**Art Advent 手作聖誕市集**](https://www.google.com/maps/search/?api=1&query=ART+ADVENT+Christmas+Market+Karlsplatz+Wien)（12:00–20:00），順拍金色圓頂的 [分離派會館](https://www.google.com/maps/search/?api=1&query=Secession+Building+Vienna)。
-* **14:50 – 16:20 長輩充電暖身時間（二選一，切忌在寒風中硬撐到天黑！）**：
-  * **選項 A（最舒適）**：從 Karlsplatz 搭 U1 僅 2 站（4 分鐘）先回民宿休息 1 小時、換穿最保暖裝備並重新貼暖暖包。
-  * **選項 B（悠閒午茶）**：步行 3 分鐘進入經典文人咖啡館 [**Café Museum**](https://www.google.com/maps/search/?api=1&query=Cafe+Museum+Vienna) 吹暖氣喝熱茶吃蛋糕歇腳。
-* **17:00 美泉宮夜間「Imperial Lights（5,000 朵玫瑰燈光秀）」**：
-  * 搭 U4 返回 `Schönbrunn` 站，持預訂好的 **17:00 或 17:30 門票**（起價 €13/人，16:30 開園），出站步行約 250 公尺至專屬入口 [**Meidlinger Tor**](https://www.google.com/maps/search/?api=1&query=Meidlinger+Tor+Schonbrunn+Vienna) 入園。
-  * 沿 1.3 公里夢幻光影花園步道散步約 60–75 分鐘，欣賞超過 5,000 朵發光玫瑰花海（Meidlinger Senke）與皇家光雕（戶外碎石路面請穿保暖防滑鞋）。
-* **19:00 晚餐＆週日超市補貨**：搭 U4 轉 U1 回中央車站，於車站內美食區吃暖呼呼晚餐，順路在週日照常營業的 **Wien Hbf. INTERSPAR 超市** 買齊明日早餐與大象餅乾！
+* **12:45 [卡爾教堂（Karlskirche）](https://www.google.com/maps/search/?api=1&query=Karlskirche+Vienna) ＆手作市集**：搭 U4 直達 `Karlsplatz` 站（10 分鐘），週日 11:45–19:15 開放觀光（€9.50 含透明電梯升穹頂），逛 100% 原創有機 **Art Advent 手作市集** 並順拍金色圓頂分離派會館。
+* **14:25 – 15:20 回民宿小憩換裝充電 1 小時**：搭 U1 僅 2 站（4 分鐘）返民宿躺 45 分鐘、換穿保暖體面服裝並重貼暖暖包，**15:20 準時出發搭 U1 轉 U4 返回 `Schönbrunn` 站**（出站往西步行 3 分鐘即抵橘園！）。
+* **16:00 🎻 已訂購！[美泉宮橘園（Schönbrunn Palace Orangery）](https://www.google.com/maps/search/?api=1&query=Orangerie+Schonbrunn+Vienna) 古典音樂會（€84/人套票）**：
+  * 15:30 開放進場（建議 15:40 報到寄放外套），於 1754 年建造、莫札特曾親自競技的 189 公尺巴洛克大溫室音樂廳內（全室內暖氣！），聆聽莫札特與小約翰·史特勞斯名曲（16:00–17:45，約 1 小時 45 分含中場休息）。
+* **17:50 🌹 套票已含！美泉宮夜間「Imperial Lights（5,000 朵玫瑰燈光秀）」**：
+  * 音樂會散場後穿回大衣手套，步行 2 分鐘由橘園旁 [**Meidlinger Tor**](https://www.google.com/maps/search/?api=1&query=Meidlinger+Tor+Schonbrunn+Vienna) 無縫入園（開至 22:00），漫步 1.3 公里光影花園步道（約 60–75 分鐘）欣賞逾 5,000 朵發光玫瑰花海！
+* **19:15 晚餐＆週日超市補貨**：搭 U4 轉 U1 回中央車站美食街用晚餐，順路在週日照常營業的 **Wien Hbf. INTERSPAR 超市（06:00–23:00）** 買齊明日早餐與大象餅乾！
 
 ---
 
@@ -270,6 +270,7 @@
 * **15:00 華麗宮殿下午茶（純拍照＋喝咖啡休息）**：步行 6 分鐘至 [Párisi Udvar Hotel Budapest（凱悅臻選飯店）](https://www.google.com/maps/search/?api=1&query=Parisi+Udvar+Hotel+Budapest) 一樓咖啡廳，在金碧輝煌的六角彩色玻璃穹頂下喝咖啡歇腳、拍網美全家福（回民宿稍作梳洗換上 Smart Casual 服裝，厚大衣可寄放歌劇院衣帽間）。
 * **17:20 提前抵達 [匈牙利國家歌劇院](https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest)**（搭地鐵 M1 或步行 12 分鐘）：
   * 提早入場欣賞華麗金箔大廳與寄放外套，**18:00 準時欣賞聖誕經典《胡桃鉗》芭蕾舞劇**（14 排黃金視角，約 20:30 散場；中場休息可至陽台吧台喝飲料伸展筋骨）。
+  * **🩰 《胡桃鉗》兩幕劇情快速導覽（入場前唸給爸媽聽！）**：① **第一幕**：平安夜小女孩克拉拉收到胡桃鉗娃娃，午夜魔法降臨、鼠王率軍進攻，克拉拉丟拖鞋救下胡桃鉗！胡桃鉗解除魔咒變身王子，帶她飛進銀白森林跳起《雪花華爾滋》；② **第二幕**：兩人抵達糖果王國，糖梅仙子舉辦各國精靈舞會（西班牙巧克力舞、阿拉伯咖啡舞、中國茶舞、俄羅斯拐杖糖舞），在《花之圓舞曲》與《糖梅仙子雙人舞》達到最高潮，最後克拉拉在晨光中抱著胡桃鉗醒來！
 * **20:45 散場夜遊＆輕食宵夜**：
   * 步行 6 分鐘至 [**聖伊什特萬聖殿廣場（Advent Bazilika）**](https://www.google.com/maps/search/?api=1&query=St.+Stephen's+Basilica+Budapest) 聖誕市集（至 22:00），欣賞 **21:00 教堂外牆 3D 建築光雕秀**，喝杯熱紅酒／熱可可蒐集限定馬克杯！
   * 順便於市集或返程猶太區買份熱烤煙囪捲（Kürtőskalács）／熱湯麵包或順路吃碗拉麵／熱食填飽肚子，步行 8 分鐘回民宿休息。
@@ -331,9 +332,9 @@
   * **首選**：趁 72h 卡 13:30 到期前搭 M1 返回市中心，前往猶太區 `Kazinczy utca 10`（距民宿 3 分鐘）[**Bors GasztroBár**](https://www.google.com/maps/search/?api=1&query=Bors+GasztroBar+Budapest) 點招牌熱壓法棍潛艇堡＋每日熱濃湯（⚠️ 行前 3 天確認 12/25 營業公告）。
   * **備案 1（確定開門・室內暖氣）**：步行 4 分鐘至猶太區 [**Gozsdu Courtyard（哥茲度庭院）**](https://www.google.com/maps/search/?api=1&query=Gozsdu+Courtyard+Budapest) 內多家國際餐廳（12/25 營業率最高！）或至聖誕市集吃 Daily Meal；或乾脆回民宿煮碗熱湯麵最輕鬆！
   * *(13:30 – 15:00 回民宿上廁所、休息、添衣貼暖暖包再出門！)*
-* **15:30 提前抵達多瑙河碼頭確認登船口 ➔ 16:20 藍調點燈遊船**：
-  * 散步前往多瑙河畔指定碼頭（多位於 [Vigadó tér](https://www.google.com/maps/search/?api=1&query=Vigado+ter+Budapest) 或 [Petőfi tér](https://www.google.com/maps/search/?api=1&query=Petofi+ter+Budapest)，務必依 Klook 憑證標示之精確 Dock 號碼為準），**15:30 準時找到登船口排隊**。
-  * 搭乘 **16:20 班次**（[Klook 預訂連結，約 \$895/人](https://www.klook.com/zh-TW/activity/112272-danube-river-evening-sightseeing-cruise-in-budapest/?source_channel=googlettd&_language=zh-Hant-TW&_currency=TWD&_activity_id=112272&package_id=381265)）。**12/25 布達佩斯日落約 15:58**，這班船完美收割多瑙河魔幻藍調＋金光閃耀的國會大廈夜景！（優先選**船艙內靠窗暖氣座位**給父母！）
+* **15:40 抵達集合碼頭：[Legenda City Cruises（Dock 7）](https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest) ➔ 16:20 藍調點燈遊船（已訂購！）**：
+  * 集合地點確定為 **Legenda City Cruises（Dock 7, Jane Haining rakpart, 1052 Budapest，Marriott 飯店斜前方多瑙河堤岸）**，15:40 準時報到登船。
+  * **16:20 開船**：12/25 布達佩斯日落約 **15:58**，這班船完美收割多瑙河魔幻藍調＋金光閃耀的國會大廈夜景！（優先選**船艙內靠窗暖氣座位**給父母，並可使用船上中文語音導覽耳機！）
 * **17:45 聖伊什特萬聖殿廣場漫步＆免費戶外外牆 3D 光雕**：
   * 下船步行 8 分鐘經過 [**聖伊什特萬聖殿廣場**](https://www.google.com/maps/search/?api=1&query=St.+Stephen's+Basilica+Budapest)（12/25 市集開至 20:00），於廣場戶外免費欣賞 **18:00 場次外牆 3D 建築投影**（不入教堂內部！）、買杯熱可可暖手。
 * **18:45 返回 Airbnb ➔ 19:00 溫馨自煮聖誕節家庭晚餐！**：
@@ -419,13 +420,13 @@
 
 ---
 
-## 📋 行前尚需預訂與確認清單
+## 📋 行前已購核心門票＆尚需預訂餐廳清單
 
-1. **美泉宮 Palace Ticket ＋ 夜間 Imperial Lights**（配合 07:30 起床已調為 09:00 早場！）：
-   * 預訂 **12/20（日）09:00 場次 Palace Ticket（€42/人）**：官網 `https://www.imperialtickets.com`
-   * 預訂 **12/20（日）17:00 或 17:30 場次 Imperial Lights 玫瑰燈光秀（€13 起/人）**：官網／Fever 平台搜尋 `Imperial Lights Schönbrunn`（入口 `Meidlinger Tor`）。
-2. **多瑙河晚間觀光遊船（約 \$895/人）**：預訂 **12/25（五）16:20 班次**（[Klook 預訂連結](https://www.klook.com/zh-TW/activity/112272-danube-river-evening-sightseeing-cruise-in-budapest/?source_channel=googlettd&_language=zh-Hant-TW&_currency=TWD&_activity_id=112272&package_id=381265)，記得核對憑證上精確 Dock 號碼並 15:30 抵達）。
-3. **✨ 強烈建議預訂／確認項目（保護長輩免寒風排隊或撲空！）**：
+1. **✅ 已購妥核心門票（請將電子票 QR Code 截圖存入網頁「離線憑證庫」！）**：
+   * **12/20（日）08:30** 美泉宮 Palace Ticket（**已購 3 張**）
+   * **12/20（日）16:00** 美泉宮橘園音樂會（Orangery）＋ Imperial Lights 燈節套票（**已訂購・€84/人**）
+   * **12/25（五）16:20** 布達佩斯多瑙河遊船（**已訂購・集合地點 Legenda City Cruises Dock 7**）
+2. **✨ 尚需預訂／確認餐廳與住宿密碼**：
    * **Day 1 17:30 Viet Thao** 晚餐訂位（週五熱門小店）。
    * **Day 2 下午 Café Sacher** 訂位（聖誕前黃金週六無預約必排 1 小時；若訂不到直接採用 Café Mozart / Gerstner 備案）。
    * **Day 8 12/25 確認 Bors GasztroBár 聖誕午餐公告**（12/25 晚餐已改民宿自煮免訂位，記得 12/23 超市買齊 12/24＆12/25 兩晚食材！）。

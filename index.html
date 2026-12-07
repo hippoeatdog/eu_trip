@@ -1636,6 +1636,16 @@
     .leaflet-tile-pane {
       filter: sepia(12%) saturate(92%) contrast(98%);
     }
+    .park-mini-tip {
+      background: rgba(250, 247, 241, 0.92) !important;
+      border: 1px solid #C6A468 !important;
+      color: #18352B !important;
+      font-size: 10px !important;
+      font-weight: 800 !important;
+      padding: 1px 5px !important;
+      border-radius: 5px !important;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.18) !important;
+    }
     .leaflet-popup-content-wrapper {
       background: #FAF7F1 !important;
       color: #18352B !important;
@@ -1900,8 +1910,8 @@
       <!-- Confirmed Bookings -->
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title">✅ 已固定／已預訂重要行程（5 項）</h2>
-          <span class="badge badge-success">已確認</span>
+          <h2 class="card-title">✅ 已固定／已預訂重要行程（8 項）</h2>
+          <span class="badge badge-success">核心全數搞定</span>
         </div>
         <ul class="note-list">
           <li class="note-item">
@@ -1912,6 +1922,28 @@
               <div class="btn-row" style="margin-top:5px;">
                 <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Plachutta+Wollzeile+Wien" target="_blank" rel="noopener">📍 地圖</a>
                 <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day2')">查看 D02</button>
+              </div>
+            </div>
+          </li>
+          <li class="note-item">
+            <span class="note-icon">🏰</span>
+            <div style="flex:1;">
+              <strong>12/20 (日) 08:30｜維也納美泉宮門票（已購 3 張！）</strong><br/>
+              <span style="font-size:0.85em;color:var(--text-secondary);">07:50 從民宿出發、08:15 報到領免費中文語音導覽機</span>
+              <div class="btn-row" style="margin-top:5px;">
+                <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Schonbrunn+Palace+Vienna" target="_blank" rel="noopener">📍 地圖</a>
+                <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day3')">查看 D03</button>
+              </div>
+            </div>
+          </li>
+          <li class="note-item">
+            <span class="note-icon">🎻</span>
+            <div style="flex:1;">
+              <strong>12/20 (日) 16:00｜美泉宮橘園音樂會＋Imperial Lights 燈節套票（已訂購・€84/人）</strong><br/>
+              <span style="font-size:0.85em;color:var(--text-secondary);">Schönbrunn Palace Orangery（15:30 開放入場、16:00–17:45 音樂會 ➔ 17:50 無縫逛燈節！）</span>
+              <div class="btn-row" style="margin-top:5px;">
+                <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Orangerie+Schonbrunn+Vienna" target="_blank" rel="noopener">📍 橘園地圖</a>
+                <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day3')">查看 D03</button>
               </div>
             </div>
           </li>
@@ -1949,6 +1981,17 @@
             </div>
           </li>
           <li class="note-item">
+            <span class="note-icon">🚢</span>
+            <div style="flex:1;">
+              <strong>12/25 (五) 16:20｜布達佩斯多瑙河遊船（已訂購！）</strong><br/>
+              <span style="font-size:0.85em;color:var(--text-secondary);">集合地點：<strong>Legenda City Cruises（Dock 7, Jane Haining rakpart）</strong>，15:40 抵達報到！</span>
+              <div class="btn-row" style="margin-top:5px;">
+                <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest" target="_blank" rel="noopener">📍 碼頭地圖</a>
+                <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day8')">查看 D08</button>
+              </div>
+            </div>
+          </li>
+          <li class="note-item">
             <span class="note-icon">🦆</span>
             <div style="flex:1;">
               <strong>12/26 (六) 18:30｜布達佩斯 Kiskakukk Restaurant（已訂位）</strong><br/>
@@ -1981,8 +2024,8 @@
             <tbody>
               <tr><td>🇦🇹 維也納 7 天交通卡（紙本 €28.90 / App €25.20）</td><td class="amt">€28.90</td><td class="amt">—</td></tr>
               <tr><td>🇦🇹 機場 ÖBB 外圈延伸票（持 7 日卡價）</td><td class="amt">€2.30</td><td class="amt">—</td></tr>
-              <tr><td>🇦🇹 美泉宮 Palace Ticket（09:00 早場）</td><td class="amt">€42.00</td><td class="amt">—</td></tr>
-              <tr><td>🇦🇹 美泉宮夜間 Imperial Lights（起價）</td><td class="amt">€13.00</td><td class="amt">—</td></tr>
+              <tr><td>🇦🇹 美泉宮 Palace Ticket（08:30 首場・✅ 已購 3 張）</td><td class="amt">€42.00</td><td class="amt">—</td></tr>
+              <tr><td>🇦🇹 美泉宮橘園音樂會＋燈節套票（16:00・✅ 已訂購）</td><td class="amt">€84.00</td><td class="amt">—</td></tr>
               <tr><td>🇦🇹 卡爾教堂參觀＋電梯（現場）</td><td class="amt">€9.50</td><td class="amt">—</td></tr>
               <tr><td>🇸🇰 ÖBB Bratislava-Ticket（含市區搭車）</td><td class="amt">€19.00</td><td class="amt">—</td></tr>
               <tr><td>🇭🇺 布達佩斯 72 小時交通卡（12/22–25）</td><td class="amt">—</td><td class="amt">5,750 Ft</td></tr>
@@ -1990,44 +2033,43 @@
               <tr><td>🇭🇺 10 次單程套票（3 人共用 4,500 Ft，人均）</td><td class="amt">—</td><td class="amt">1,500 Ft</td></tr>
               <tr><td>🇭🇺 12/27 回機場（100E 巴士 2,500 / Bolt 人均 ~4,000）</td><td class="amt">—</td><td class="amt">~2,500 Ft</td></tr>
               <tr class="budget-total-row">
-                <td>單人已知交通＋門票合計（不含多瑙河遊船 NT$895）</td>
-                <td class="amt">€114.70</td>
+                <td>單人已知交通＋門票合計（不含已購遊船 NT$895）</td>
+                <td class="amt">€185.70</td>
                 <td class="amt">12,500 Ft</td>
               </tr>
             </tbody>
           </table>
           <div style="font-size:0.82em;color:var(--text-secondary);margin-top:8px;">
-            ≈ 單人約 <strong>NT$ 5,080</strong>（+ 遊船 NT$895 ≈ NT$5,975；3 人合計約 NT$ 17,925，已省下教堂燈光秀 €84！）
+            ≈ 單人約 <strong>NT$ 7,560</strong>（+ 已購遊船 NT$895 ≈ NT$8,455；其中美泉宮、橘園套票與遊船均已完成預訂！）
           </div>
         </div>
       </details>
 
-      <!-- Checklist 1: Must-Book Tickets (2 Core) -->
+      <!-- Checklist 1: Core Tickets QR Code Backup (2 Core - All Booked!) -->
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title">🎟️ 行前必訂門票清單（核心 2 項）</h2>
-          <span class="badge badge-primary" id="coreBookProgress">0 / 2 完成</span>
+          <h2 class="card-title">🎟️ 已購核心電子票存檔確認（2 項・皆已訂購！）</h2>
+          <span class="badge badge-success" id="coreBookProgress">0 / 2 已存檔</span>
         </div>
         <div class="progress-wrap"><div class="progress-fill" id="coreBookBar" style="width:0%"></div></div>
         <ul class="checklist">
           <li class="check-item" onclick="toggleCheck('chk-core-1', event)">
             <input type="checkbox" id="chk-core-1" />
             <div class="check-body">
-              <div class="check-title">D03 (12/20 日)｜美泉宮 09:00 Palace Ticket ＋ 17:00/17:30 Imperial Lights</div>
-              <div class="check-meta">配合 07:30 起床調為 09:00 早場（€42/人，附免費中文導覽）；玫瑰燈光秀 €13 起/人（入口 Meidlinger Tor）</div>
+              <div class="check-title">✅ D03 (12/20 日)｜美泉宮 08:30 (3張) ＋ 16:00 橘園音樂會＆燈節套票 (€84/人)</div>
+              <div class="check-meta">皆已訂購完成！勾選確認已將兩組 QR Code 電子票存進「☕ 市集/杯 ➔ 離線憑證庫」</div>
               <div class="btn-row" style="margin-top:6px;">
-                <a class="btn btn-primary btn-sm" href="https://www.imperialtickets.com" target="_blank" rel="noopener" onclick="event.stopPropagation()">🏰 美泉宮官網訂票</a>
-                <a class="btn btn-gold btn-sm" href="https://www.google.com/search?q=Imperial+Lights+Schonbrunn+tickets+2026" target="_blank" rel="noopener" onclick="event.stopPropagation()">🌹 搜尋燈光秀票</a>
+                <button class="btn btn-gold btn-sm" type="button" onclick="event.stopPropagation();switchTab('tab-markets')">🎫 存入離線憑證庫</button>
               </div>
             </div>
           </li>
           <li class="check-item" onclick="toggleCheck('chk-core-2', event)">
             <input type="checkbox" id="chk-core-2" />
             <div class="check-body">
-              <div class="check-title">D08 (12/25 五) 16:20｜多瑙河晚間藍調觀光遊船（約 NT$895/人）</div>
-              <div class="check-meta">12/25 日落約 15:58，15:30 務必先抵碼頭核對憑證 Dock 號碼排隊搶室內靠窗暖氣位！</div>
+              <div class="check-title">✅ D08 (12/25 五) 16:20｜多瑙河遊船 — Legenda City Cruises (Dock 7)</div>
+              <div class="check-meta">已訂購完成！15:40 準時於 Jane Haining rakpart Dock 7 報到登船；勾選確認已存好憑證截圖</div>
               <div class="btn-row" style="margin-top:6px;">
-                <a class="btn btn-wine btn-sm" href="https://www.klook.com/zh-TW/activity/112272-danube-river-evening-sightseeing-cruise-in-budapest/?source_channel=googlettd&_language=zh-Hant-TW&_currency=TWD&_activity_id=112272&package_id=381265" target="_blank" rel="noopener" onclick="event.stopPropagation()">🚢 開啟 Klook 預訂頁</a>
+                <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest" target="_blank" rel="noopener" onclick="event.stopPropagation()">📍 Dock 7 地圖</a>
               </div>
             </div>
           </li>
@@ -2757,6 +2799,7 @@
             story: {
               title: '維也納靈魂心臟：23 萬片彩色瓦與莫札特的愛恨之地',
               history: '始建於 1137 年、歷時數百年完工的「維也納靈魂」。音樂神童莫札特 1782 年在此迎娶妻子康斯坦茨，短短 9 年後的 1791 年，他英年早逝的葬禮祈禱也在同一座教堂舉行；而 136 公尺高的南塔在 1683 年曾是抵禦鄂圖曼大軍圍城的最高瞭望台！',
+              architecture: '奧地利 <strong>盛期至晚期哥德式（High/Late Gothic）</strong> 宗教建築巔峰！南塔高達 136.4 公尺，以純石灰岩鏤空飛扶壁與尖拱層層堆疊直指天際；內部採「三廊廳堂式（Hall Church）」結構，高聳束柱支撐精密網狀肋穹頂；最震撼的是坡度達 80° 的陡峭屋頂，以 <strong>23 萬片彩色釉面琉璃瓦</strong> 拼出哈布斯堡雙頭老鷹與維也納市徽！',
               highlights: '① 抬頭看教堂屋頂由 <strong>23 萬片彩色琉璃瓦</strong>拼出的哈布斯堡「雙頭老鷹」與奧地利國徽；② 走進教堂免費區感受挑高石柱與彩繪玻璃光影；③ 市集尋找 2026 超人氣 <strong>紅色聖誕靴子杯（Roter Stiefel）</strong>！',
               parentLine: '「爸媽你看那屋頂！是用 23 萬片彩色琉璃瓦拼出哈布斯堡皇室的雙頭鷹，莫札特結婚跟告別式都在這座 800 年大教堂裡辦的喔！」'
             },
@@ -2809,6 +2852,7 @@
             story: {
               title: '「歐洲丈母娘」的雙胞胎皇室博物館 ＆ 百年文青紅磚巷',
               history: '廣場中央坐著奧地利唯一女性統治者 <strong>瑪麗亞·特蕾莎女皇</strong>（她生了 16 個孩子並透過聯姻影響全歐，包含法國瑪麗皇后，被稱作「歐洲丈母娘」）。左右兩座外觀幾乎一模一樣的藝術史與自然史博物館於 1891 年完工，用來收藏皇室數百年珍寶。過馬路的 <strong>Spittelberg</strong> 昔日是工匠與市井小民的紅磚老街區，如今保存完整的 19 世紀 Biedermeier 優雅老宅中庭！',
+              architecture: '廣場兩側對稱的藝術史與自然史博物館由建築大師 Gottfried Semper 採 <strong>新文藝復興折衷主義（Neo-Renaissance）</strong> 打造，以灰白砂岩立面、八角形青銅大穹頂與古典柱廊呼應；對街 Spittelberg 則完整保留珍貴的 <strong>19 世紀畢德麥雅風格（Biedermeier）</strong> 低矮紅磚拱門宅院、優雅彩繪外牆與石板窄巷！',
               highlights: '① 欣賞 2026 全新回歸的 20 週年博物館光影市集（尋寶 <strong>20 週年典雅杯／紅靴杯</strong>）；② 鑽進 Spittelberg 窄巷體驗全維也納最不商業化的手作職人市集（特色 <strong>文青圓陶杯</strong>）。',
               parentLine: '「中間這位女皇就是奧地利的武則天，生了 16 個小孩把整個歐洲皇室都變成親家！左右兩棟一模一樣的大樓都是她家族蓋的博物館！」'
             },
@@ -2843,6 +2887,7 @@
             story: {
               title: '1365 年 15 位諾貝爾獎搖籃 ＆ 皇帝躲過暗殺的「感恩白塔」',
               history: '① <strong>維也納大學</strong>創立於 <strong>1365 年</strong>，孕育過佛洛伊德、薛丁格與 15 位諾貝爾獎得主；② 隔壁純白雙塔 <strong>沃蒂夫教堂（Votivkirche）</strong> 則是 1853 年 22 歲的奧地利皇帝法蘭茲·約瑟夫一世在此遭刺客刺向頸部，靠硬挺軍裝高領保住一命後，全國募款 23 年蓋來謝天的「還願教堂」！',
+              architecture: '<strong>維也納大學</strong> 由名建築師 Heinrich von Ferstel 採 <strong>義大利高文藝復興式（Neo-Renaissance）</strong> 設計，對稱拱廊中庭（Arkadenhof）宛如佛羅倫斯貴族宮殿；隔壁 <strong>沃蒂夫教堂</strong> 竟出自同一位建築師之手，卻改採純粹的 <strong>法式新哥德式（Neo-Gothic）</strong>，兩座 99 公尺純白砂岩鏤空雙塔、飛扶壁與玫瑰花窗對比強烈，堪稱環城大道歷史主義雙絕！',
               highlights: '① 走進大學四方對稱的 <strong>Arkadenhof 拱廊中庭</strong> 賞 154 座學者半身像；② 白天在公園拍沃蒂夫 99 公尺純白哥德雙塔最清楚壯麗，免進無暖氣教堂挨凍！',
               parentLine: '「這間大學創立於明朝初年，出過 15 個諾貝爾獎得主！旁邊那座白色大教堂是皇帝當年散步被刺殺、靠軍裝領子救命後蓋來謝天的，我們在外面拍最漂亮的白天外觀就好！」'
             },
@@ -2857,6 +2902,7 @@
             story: {
               title: '從 1772 年傳承至今的「老維也納」與 46 公尺巨型馬槽',
               history: '「Freyung」源自德文「自由／庇護」，中世紀起凡逃入這座修道院廣場領地的人皆享有三天免受逮捕的庇護權。廣場上的聖誕市集自 <strong>1772 年</strong>起便已存在，是維也納歷史最悠久的傳統市集，堅持拒絕廉價量產商品！',
+              architecture: '廣場四面被 17–18 世紀巴洛克貴族宮殿（如 Palais Harrach、Palais Kinsky）與古老的蘇格蘭修道院（Schottenstift）環抱，是維也納舊城最典型的「<strong>封閉式巴洛克宮廷廣場</strong>」城市建築格局！',
               highlights: '① 尋找長達 <strong>46 公尺的手工耶穌誕生全景馬槽模型（Krippe）</strong>；② 收藏復古懷舊感滿滿的 <strong>Altwiener 老維也納傳統陶杯</strong>！',
               parentLine: '「這裡是維也納最老的聖誕市集，賣了兩百五十多年，攤位賣的都是奧地利老師傅的手工木雕跟吹製玻璃球！」'
             },
@@ -2870,6 +2916,7 @@
             story: {
               title: '保險公司送給維也納的百年「時光機天橋」',
               history: '建於 <strong>1911–1914 年</strong>，原本是「安可保險公司（Anker）」為了連接兩棟辦公大樓而請新藝術派畫家 Franz Matsch 打造的華麗天橋。鐘面提醒世人「光陰如逝、生老病死皆有時」，兩側分別站著象徵生命的天使與手持沙漏的死神！',
+              architecture: '<strong>維也納分離派新藝術（Jugendstil / Art Nouveau）</strong> 機械建築傑作！畫家 Franz Matsch 以鍛鐵、銅板與大理石構築長 10 公尺的懸空天橋，鑲嵌彩色玻璃馬賽克、金色植物藤蔓與象徵生死的守護雕像，並大膽打破傳統圓形鐘面，改採線性滑軌機械結構！',
               highlights: '① 平常每小時只有 1 位歷史人物滑出來，<strong>唯有中午 12:00</strong> 全數 12 位人物（羅馬皇帝馬可奧理略、瑪麗亞·特蕾莎、作曲家海頓等）會依序排隊列隊遊行，每位都配專屬古典配樂！',
               parentLine: '「這座橋是一百多年前保險公司蓋的巨型音樂鐘，只有每天中午 12 點，12 個歷史大人物才會全部一起出來走秀！」'
             },
@@ -2892,6 +2939,7 @@
             story: {
               title: '全球最美巴洛克書殿：哈布斯堡皇帝的 20 萬冊知識寶庫',
               history: '由神聖羅馬皇帝查理六世於 <strong>1723–1726 年</strong>下令興建，專為展示哈布斯堡皇室四百年來的珍貴典籍。全長將近 <strong>78 公尺、挑高 30 公尺</strong>，書架上整齊排列超過 <strong>20 萬冊 1501–1850 年間出版的古籍</strong>，連傳奇軍事家歐根親王的私人藏書也全數保存在此！',
+              architecture: '奧地利 <strong>盛期巴洛克（High Baroque）</strong> 室內空間建築天花板！建築大師 Fischer von Erlach 打造全長 77.7 公尺、挑高 30 公尺的橢圓中央穹頂配對稱雙翼書廊，以胡桃木兩層書架、人造大理石廊柱（Scagliola）與畫家 Daniel Gran 的穹頂錯視濕壁畫，營造知識宇宙無限延伸的震撼感！',
               highlights: '① 中央大理石查理六世雕像正上方的華麗穹頂濕壁畫，描繪「戰爭與和平」的榮耀；② 尋找 4 座珍貴的 17 世紀威尼斯巨型天球儀與地球儀！',
               parentLine: '「這裡好像《美女與野獸》真實版圖書館！架上超過 20 萬本書全是兩三百年前印的真古書，皇帝當年就是靠這間大廳炫耀國力！」'
             },
@@ -2927,6 +2975,7 @@
             story: {
               title: '98 公尺「不敢高過教堂」的市政廳 ＆ 維也納浪漫愛心樹',
               history: '新哥德式市政廳建於 1872–1883 年。當時法蘭茲·約瑟夫皇帝下令市政廳尖塔不得高於鄰近的沃蒂夫教堂（99 公尺），建築師便將塔高定為 <strong>98 公尺</strong>，接著巧妙在塔頂再站上一尊 3.4 公尺高的盔甲騎士「市政廳鐵人（Rathausmann）」，機智突破高度限制！',
+              architecture: '建築師 Friedrich von Schmidt 打造的 <strong>法蘭德斯新哥德式（Neo-Gothic）</strong> 市政殿堂！靈感源自布魯塞爾市政廳，正面五座尖塔中主塔精準定為 98 公尺，塔頂站著 3.4 公尺銅雕騎士「市政廳鐵人」，立面佈滿尖拱長廊與 1,500 多扇哥德窗戶！',
               highlights: '① 必走進公園找掛滿數百顆發光紅心的 <strong>愛心樹（Herzerlbaum）</strong> 拍全家福；② 2026 榮獲 ÖkoEventPLUS 環保認證，記得收藏今年最新款的 <strong>市政廳年度彩繪瓷杯</strong>！',
               parentLine: '「市政廳旁邊公園那棵掛滿發光紅愛心的大樹叫『愛心樹』，是全維也納最浪漫的聖誕地標，我們過去拍張全家福！」'
             },
@@ -2951,94 +3000,112 @@
       {
         key: 'day3', tabId: 'tab-day3', num: 3, date: '12/20 (日)', flag: '🇦🇹', city: '維也納 Vienna',
         bannerClass: 'day-banner-at3', temp: '-1°C ~ 4°C', sunset: '~16:02',
-        shortTitle: '07:30 起床・美泉宮 09:00 早場・卡爾教堂・充電・5,000 朵玫瑰秀',
-        title: '皇家美泉宮 09:00 早場導覽・卡爾教堂・5,000 朵玫瑰夜光秀',
-        route: ['⏰ 07:30起床', '🏰 美泉宮 09:00', '🌿 凱旋門全景', '🎄 美泉宮市集', '⛪ 卡爾教堂', '☕ 充電休息 1.5h', '🌹 5,000 朵玫瑰秀', '🛒 車站週日超市'],
-        alert: '💡 <strong>07:30 起床節奏＆週日兩大提醒：</strong>① 美泉宮配合 07:30 起床改訂 <strong>09:00 早場</strong>（08:25 出門免趕車！）；② 奧地利週日一般超市全關，但住宿旁的 <strong>Wien Hbf. INTERSPAR 超市（06:00–23:00）週日照常開</strong>！③ 14:50–16:20 回民宿充電或坐 Café Museum 暖氣歇腳！',
+        shortTitle: '已訂美泉宮 08:30(3張)・大花園環線・卡爾教堂・16:00 橘園音樂會＋燈節套票',
+        title: '皇家美泉宮 08:30 首場・大花園環線・16:00 橘園音樂會＆玫瑰燈節',
+        route: ['🏰 08:30 美泉宮(已訂)', '🌿 大花園 5 景環線', '🎄 美泉宮市集', '⛪ 卡爾教堂', '☕ 充電 1h', '🎻 16:00 橘園音樂會', '🌹 17:50 玫瑰燈節', '🛒 車站週日超市'],
+        alert: '🎟️ <strong>今日兩大已訂購核心票券（皆已買妥！）：</strong>① <strong>08:30 美泉宮門票 3 張</strong>（今早微調 <strong>07:15 起床、07:50 出門</strong>、08:15 領免費中文導覽機！）；② <strong>16:00 美泉宮橘園音樂會＋Imperial Lights 燈節套票 (€84/人)</strong>（15:30 開放進場、16:00–17:45 聽音樂會 ➔ 17:50 無縫步入光影花園！）。',
         notes: [
-          { icon: '🎧', html: '<strong>09:00 美泉宮早場優勢：</strong>免費領取<strong>中文語音導覽機</strong>（爸媽聽得津津有味！），早場人潮尚少，40 間廳堂單向不走回頭路。' },
-          { icon: '⛪', html: '<strong>卡爾教堂週日開放時間：</strong>上午做彌撒，<strong>11:45–19:15</strong> 開放觀光（門票 €9.50 含電梯升穹頂）。' },
-          { icon: '🚻', html: '<strong>今日免費廁所：</strong>美泉宮宮殿內與大花園步道皆有<strong>免費公廁</strong>！' }
+          { icon: '🗺️', html: '<strong>美泉宮大花園 20 分鐘經典環線（見上方園區放大地圖！）：</strong>宮殿後花園 ➔ 迷宮旁 ➔ 海王星噴泉 ➔ 凱旋門山頂（1.3km）➔ 下山順遊<strong>羅馬廢墟 ➔ 美泉發源地 (Fair Spring) ➔ 方尖碑噴泉</strong>！若爸媽累可搭觀光小火車（站 1 ➔ 站 6 凱旋門 ➔ 站 9）。' },
+          { icon: '🎻', html: '<strong>16:00 橘園音樂會報到：</strong>地點為 U4 Schönbrunn 站走 3 分鐘的 <strong>Orangerie Schönbrunn</strong>（15:30 開放入場，全室內暖氣，演出莫札特＆史特勞斯名曲約 1h45m），散場即從旁側 Meidlinger Tor 進場看燈節！' },
+          { icon: '🛒', html: '<strong>週日超市提醒：</strong>奧地利週日一般超市全休，晚上回中央車站順逛 <strong>Wien Hbf. INTERSPAR（06:00–23:00）</strong> 買明日早餐與大象餅乾！' }
         ],
         transits: [
-          { label: '民宿 ➔ 美泉宮 (Schloss Schönbrunn)', html: '08:25 出門於 Wien Hbf. 搭 <span class="line-dot line-u1">🔴 U1</span> 至 Karlsplatz 轉 <span class="line-dot line-u4">🟢 U4</span> 至 Schönbrunn 站（約 22 分，皆有電梯），步行 5 分抵正門。' },
-          { label: '美泉宮 ➔ 卡爾教堂 (Karlskirche)', html: '搭 <span class="line-dot line-u4">🟢 U4</span> 直達 Karlsplatz 站（僅 10 分鐘）。' },
-          { label: '卡爾廣場 ➔ 回民宿充電 ➔ 美泉宮 Meidlinger Tor', html: 'Karlsplatz 搭 <span class="line-dot line-u1">🔴 U1</span> 僅 2 站（4 分鐘）即返中央車站！休息後再搭 U1 轉 U4 至 Schönbrunn 站，步行 250m 至 Meidlinger Tor 入園。' }
+          { label: '民宿 ➔ 美泉宮 (07:50 出門趕 08:30 已訂首場！)', html: 'Wien Hbf. 搭 <span class="line-dot line-u1">🔴 U1</span> 至 Karlsplatz 轉 <span class="line-dot line-u4">🟢 U4</span> 至 Schönbrunn 站（約 22 分，皆有電梯），沿橘園方向平路步行 5 分抵正門。' },
+          { label: '美泉宮 ➔ 卡爾教堂 ➔ 回民宿充電 1 小時', html: '搭 <span class="line-dot line-u4">🟢 U4</span> 直達 Karlsplatz 站（10 分鐘）；14:25 搭 <span class="line-dot line-u1">🔴 U1</span> 僅 2 站（4 分鐘）即返中央車站民宿休息換衣！' },
+          { label: '民宿 ➔ 16:00 美泉宮橘園音樂會（15:20 出發！）', html: '15:20 搭 U1 轉 U4 至 Schönbrunn 站，出站往西步行僅 <strong>3 分鐘</strong>即抵 <strong>Orangerie 橘園</strong>（15:40 報到進場最從容！）。' }
         ],
         stops: [
           {
-            id: 'd3-1', time: '08:25', cat: 'transit', badge: '🚇 07:30 起床出發', badgeClass: 'badge-primary',
-            title: '07:30 起床早餐 ➔ 08:25 從容出發 ➔ 08:50 美泉宮領中文導覽機',
-            note: '配合 07:30 起床不趕場！08:50 抵主宮殿掃 Palace Ticket (€42/人) 電子票、免費寄放大背包並領取「中文語音導覽機」。',
+            id: 'd3-1', time: '07:50', cat: 'transit', badge: '🎟️ 08:30 已購3張', badgeClass: 'badge-success',
+            title: '07:15 起床出發 ➔ 08:15 美泉宮報到領免費中文導覽機',
+            note: '今日配合已購妥之 <strong>08:30 首場門票（3 張）</strong> 提早 15 分起床！08:15 抵宮殿正門掃電子票、免費寄放大背包並領取「免費中文語音導覽機」（首場幾乎無團客！）。',
             map: 'Schonbrunn+Palace+Vienna',
-            connector: '🎧 <strong>09:00 準時進場：</strong>全程室內暖氣，單向參觀 40 間皇家廳堂約 75 分鐘。'
+            connector: '🎧 <strong>08:30 準時進場：</strong>全程室內暖氣，單向參觀 40 間皇家廳堂約 75 分鐘。'
           },
           {
-            id: 'd3-2', time: '09:00', cat: 'spot', badge: '🏰 皇宮核心', badgeClass: 'badge-gold',
+            id: 'd3-2', time: '08:30', cat: 'spot', badge: '🏰 皇宮首場(已訂)', badgeClass: 'badge-gold',
             title: '美泉宮 40 間廳堂精華路線（西翼 ➔ 國事大廳 ➔ 東翼）',
             note: '① 西翼：皇帝書房、簡樸鐵床臥室、茜茜公主體操更衣室 ➔ ② 中央：大畫廊、鏡廳 ➔ ③ 東翼：東方中國廳、最奢華百萬室 ➔ 出口還導覽機。',
             story: {
               title: '1,441 間房的「特蕾莎黃」夏宮：莫札特求婚與茜茜公主的悲喜',
-              history: '哈布斯堡皇室三百年來的夏日行宮，因園內湧出甘甜清泉（Schöner Brunnen）得名！全宮多達 <strong>1,441 個房間</strong>，外牆漆成瑪麗亞·特蕾莎女皇最愛的溫暖「美泉黃（Schönbrunner Gelb）」。1762 年，年僅 <strong>6 歲的莫札特</strong>在鏡廳演奏完畢，竟跳上女皇膝蓋親吻臉頰，還天真地向 7 歲的小公主瑪麗·安東妮（未來的法國斷頭皇后）求婚！',
-              highlights: '① <strong>反差萌：</strong>對比執政 68 年、每天凌晨 4 點睡在軍用鐵床起床辦公的皇帝臥室，與愛美健身、在房裡裝吊環的茜茜公主起居室；② <strong>大畫廊：</strong>1961 年甘迺迪與赫魯雪夫冷戰高峰會現場；③ <strong>百萬室：</strong>價值連城的紅木壁板鑲嵌波斯細密畫！',
-              parentLine: '「美泉宮總共有 1,441 間房！6 歲的莫札特當年就在裡面的鏡廳表演完，還跑去親女皇的臉，等一下中文導覽機都會把皇宮八卦講給你們聽！」'
+              history: '哈布斯堡皇室三百年來的夏日行宮，因園內湧出甘甜清泉（Schöner Brunnen）得名！全宮多達 <strong>1,441 個房間</strong>。1762 年，年僅 <strong>6 歲的莫札特</strong>在鏡廳演奏完畢，竟跳上女皇膝蓋親吻臉頰，還天真地向 7 歲的小公主瑪麗·安東妮（未來的法國斷頭皇后）求婚！1961 年美蘇冷戰甘迺迪與赫魯雪夫高峰會也在此舉行。',
+              architecture: '奧地利 <strong>盛期巴洛克與洛可可（Baroque & Rococo）</strong> 皇室夏宮典範！外牆漆成瑪麗亞·特蕾莎女皇欽定的溫暖「美泉黃（Schönbrunner Gelb）」搭配雪白灰泥線腳與墨綠百葉窗；室內大畫廊長 40 公尺，以大量純白灰泥、24K 金箔渦卷雕花、波希米亞水晶吊燈與錯視濕壁畫展現輕盈華麗的洛可可美學；東翼中國廳更罕見將東方黑漆屏風與青花瓷嵌進歐洲宮廷壁板！',
+              highlights: '① <strong>反差萌：</strong>對比執政 68 年、每天凌晨 4 點睡軍用鐵床起床辦公的皇帝臥室，與在房裡裝吊環健身的茜茜公主起居室；② <strong>百萬室：</strong>花梨木壁板鑲嵌 260 幅珍貴波斯與印度細密畫！',
+              parentLine: '「美泉宮總共有 1,441 間房，外牆這抹鵝黃色叫『特蕾莎黃』，是當年奧地利女皇的最愛！6 歲莫札特就是在裡面的鏡廳表演完還跑去親女皇的臉！」'
             },
             wcTip: '🚻 <strong>免費暖氣廁所：</strong>宮殿主館出入口處與大花園步道皆設有免費洗手間！',
             map: 'Schonbrunn+Palace+Vienna',
-            connector: '🚶 <strong>宮殿左側進入免費大花園：</strong>經海神噴泉平緩上坡漫步。'
+            connector: '🚶 <strong>09:45 出宮殿走進免費大花園經典環線（約 90 分鐘）：</strong>可參考上方地圖園區放大路線！'
           },
           {
-            id: 'd3-3', time: '10:15', cat: 'spot', badge: '🌿 全景花園', badgeClass: 'badge-primary',
-            title: '大花園 ＆ 凱旋門（Gloriette）皇宮全景平台',
-            note: '沿之字形緩坡慢走約 15–20 分鐘登頂凱旋門平台（冬季頂樓關，平台本身已能將整座美泉宮與維也納市景盡收眼底，10:15 陽光更暖和！）。',
+            id: 'd3-3', time: '09:45', cat: 'spot', badge: '🌿 大花園 5 景環線', badgeClass: 'badge-primary',
+            title: '美泉宮大花園環線：海王星噴泉 ➔ 凱旋門山頂 ➔ 羅馬廢墟 ➔ 美泉發源地 ➔ 方尖碑噴泉',
+            note: '<strong>經典免費步行環線（單程至凱旋門約 20 分 / 1.3km）：</strong>從宮殿後方穿過花壇 ➔ 經迷宮旁抵 <strong>① 海王星噴泉</strong> ➔ 沿之字緩坡登頂美泉宮最高點 <strong>② 凱旋門（Gloriette）</strong> 拍全景 ➔ 往東下山順遊 <strong>③ 羅馬廢墟（Roman Ruin）</strong> ➔ <strong>④ 美泉發源地（Fair Spring）</strong> ➔ <strong>⑤ 方尖碑噴泉（Obelisk Fountain）</strong> ➔ 穿皇太子花園旁回宮殿前庭！',
             story: {
-              title: '山頂上的和平紀念碑 ＆ 奧地利最強幾何軸線視角',
-              history: '山頂的 <strong>凱旋門（Gloriette）</strong> 建於 1775 年，是瑪麗亞·特蕾莎女皇為紀念七年戰爭勝利與祈願和平所建，過去更是法蘭茲·約瑟夫皇帝專屬的「山頂皇家早餐廳」！正中央由海神噴泉一路貫穿宮殿的筆直中軸線，是典型的巴洛克對稱美學巔峰。',
-              highlights: '① 站在凱旋門前平台回望：整座鵝黃色美泉宮與背後綿延的維也納城天際線一次入鏡！',
-              parentLine: '「上面那座凱旋門以前是皇帝專門上來吃早餐看風景的地方，從這裡往回拍整個黃色皇宮最氣派！」'
+              title: '法式幾何軸線園林：從海神群雕、山頂凱旋門到「刻意蓋成廢墟」的浪漫奇觀',
+              history: '1612 年馬蒂亞斯皇帝打獵時在此發現清冽湧泉，讚嘆「多麼美麗的泉水！（Welch\' schöner Brunnen!）」，這座泉亭 <strong>Fair Spring</strong> 就是整座美泉宮名字的真正起源！山頂的 <strong>凱旋門（Gloriette）</strong> 建於 1775 年，既是紀念七年戰爭勝利的和平紀念碑，過去更是法蘭茲·約瑟夫皇帝專屬的「山頂皇家早餐廳」！',
+              architecture: '典型 <strong>法式巴洛克幾何中軸園林（Baroque Formal Garden）</strong>：筆直視軸貫穿宮殿、海王星巴洛克神話群雕噴泉直達山頂 <strong>新古典主義凱旋門</strong>（高聳羅馬拱廊與雙翼柱廊，頂端立有哈布斯堡帝國雙頭鷹與地球儀）；東側的 <strong>羅馬廢墟（1778 年）</strong> 則是 18 世紀歐洲最流行的「人工廢墟美學」，故意將全新石柱與拱門雕成傾頹模樣，象徵帝國興衰與永恆秩序，旁邊的 <strong>方尖碑噴泉</strong> 則由四隻鍍金神龜馱起埃及式方尖碑，寓意哈布斯堡皇朝穩如磐石！',
+              highlights: '① 站在凱旋門前平台回望：整座鵝黃色美泉宮與背後維也納天際線一次入鏡；② 下山走東側順收羅馬廢墟＋美泉發源地，人少清幽超好拍！',
+              parentLine: '「美泉宮名字就是來自山腰這座『美麗的泉水』！上面凱旋門以前是皇帝吃早餐看風景的地方，東邊那座羅馬廢墟竟然是兩百多年前故意蓋成倒塌模樣的打卡造景喔！」'
             },
-            seniorTip: '🩺 若路面結薄冰或父母膝蓋微累，就在山下海神噴泉拍大景，或搭園內小火車（Panorama Train）輕鬆上山，切勿勉強！',
+            seniorTip: '🚂 <strong>爸媽省力小火車備案：</strong>若冬季結冰或膝蓋累，可直接搭園內環狀 <strong>觀光小火車（Panorama Train）</strong>，從站 1（宮殿前）輕鬆坐到 <strong>站 6（凱旋門山頂）</strong> 拍大景，再搭經站 7/8（方尖碑）➔ 站 9（橘園旁）下山！',
             map: 'Gloriette+Schonbrunn+Vienna',
-            connector: '🚶 <strong>緩步下山返回宮殿前庭：</strong>逛日間皇家聖誕市集吃午餐。'
+            connector: '🚶 <strong>11:15 返回宮殿前庭：</strong>逛日間皇家聖誕市集吃熱食午餐。'
           },
           {
-            id: 'd3-4', time: '11:25', cat: 'food', badge: '🎄 日間市集午餐', badgeClass: 'badge-accent',
+            id: 'd3-4', time: '11:15', cat: 'food', badge: '🎄 日間市集午餐', badgeClass: 'badge-accent',
             title: '美泉宮聖誕市集 ＆ 奧地利現煎小吃（收藏皇宮限定杯！）',
             note: '10:00–21:00｜品嚐現煎馬鈴薯餅（Kartoffelpuffer）、熱湯麵包碗、皇帝煎餅，收藏典雅的 <strong>美泉宮皇室限定馬克杯（Pfand €5）</strong>！',
             map: 'Schonbrunn+Palace+Vienna',
-            connector: '🚇 <strong>搭 <span class="line-dot line-u4">🟢 U4</span> 直達 Karlsplatz（僅 10 分鐘）：</strong>出站即見巴洛克圓頂教堂。'
+            connector: '🚇 <strong>12:30 搭 <span class="line-dot line-u4">🟢 U4</span> 直達 Karlsplatz（僅 10 分鐘）：</strong>出站即見巴洛克圓頂教堂。'
           },
           {
-            id: 'd3-5', time: '13:10', cat: 'spot', badge: '⛪ 巴洛克傑作', badgeClass: 'badge-primary',
+            id: 'd3-5', time: '12:45', cat: 'spot', badge: '⛪ 巴洛克傑作', badgeClass: 'badge-primary',
             title: '卡爾教堂（Karlskirche）＆ Art Advent 手作市集 ＆ 分離派會館',
             note: '週日觀光開放 11:45–19:15（€9.50 含透明電梯升穹頂）➔ 逛水池前 100% 原創手作＆有機市集（12:00–20:00）➔ 順拍金色圓頂分離派會館。',
             story: {
               title: '擊退黑死病的還願神殿 ＆ 維也納「黃金高麗菜」叛逆藝術屋',
-              history: '1713 年維也納爆發慘烈黑死病，皇帝查理六世向守護瘟疫病患的聖卡爾祈禱：「若瘟疫止息，必建全城最宏偉教堂！」隔年疫情真的退散，便有了這座融合希臘神廟三角門、羅馬圖拉真式螺旋雙柱與巴洛克綠穹頂的跨界傑作。步行 3 分鐘的 <strong>分離派會館（Secession）</strong> 則是 1897 年克林姆（《吻》的作者）等年輕藝術家反抗保守派所建，屋頂由 3,000 片鍍金月桂葉組成，被維也納人幽默暱稱為「黃金高麗菜」！',
-              highlights: '① 搭卡爾教堂透明電梯升上 32 公尺高空，超近距離仰看色彩鮮豔的巴洛克穹頂濕壁畫；② 逛全維也納唯一 100% 審查手作市集，搶收最不易撞款的 <strong>Art Advent 藝術家限量插畫杯</strong>！',
-              parentLine: '「這座大圓頂教堂是三百年前維也納躲過大瘟疫蓋來還願的，裡面有透明電梯可以直接升到屋頂近看壁畫；旁邊那顆金球當地人都笑叫它『黃金高麗菜』！」'
+              history: '1713 年維也納爆發慘烈黑死病，皇帝查理六世向守護瘟疫病患的聖卡爾祈禱：「若瘟疫止息，必建全城最宏偉教堂！」隔年疫情真的退散，便於 1716–1737 年建起這座還願聖殿。步行 3 分鐘的 <strong>分離派會館（Secession）</strong> 則是 1897 年克林姆（《吻》的作者）等年輕藝術家反抗保守學院派所建的獨立展覽館！',
+              architecture: '<strong>卡爾教堂</strong> 是建築大師 Fischer von Erlach 最具野心的「跨文明巴洛克」代表作：正面大膽結合 <strong>古希臘神廟六柱三角門廊</strong>、兩座高 33 公尺仿羅馬圖拉真柱的 <strong>螺旋浮雕紀功柱</strong>，與高達 72 公尺的 <strong>巴洛克橢圓銅綠巨型穹頂</strong>！而 <strong>分離派會館</strong> 則是維也納新藝術（Jugendstil）宣言建築：極簡純白幾何方塊上頂著由 <strong>3,000 片鍍金月桂葉</strong> 鏤空編織的金球，被當地人幽默暱稱為「黃金高麗菜」！',
+              highlights: '① 搭卡爾教堂透明電梯升上 32 公尺高空，超近距離仰看 Rottmayr 繪製的震撼穹頂濕壁畫；② 逛全維也納唯一 100% 審查手作市集，搶收 <strong>Art Advent 藝術家限量插畫杯</strong>！',
+              parentLine: '「這座大圓頂教堂是三百年前維也納躲過大瘟疫蓋來還願的，設計師把希臘神廟、羅馬石柱跟巴洛克大圓頂全部混搭在一起，裡面還有透明電梯可以直達屋頂看壁畫！」'
             },
             map: 'Karlskirche+Vienna',
-            connector: '☕ <strong>14:50 暖身充電時間：</strong>U1 僅 4 分鐘回民宿，或走 3 分進經典咖啡館！'
+            connector: '☕ <strong>14:25 回民宿充電 1 小時：</strong>U1 僅 4 分鐘即返中央車站，15:20 準時再出發赴 16:00 橘園音樂會！'
           },
           {
-            id: 'd3-6', time: '14:50', cat: 'food', badge: '☕ 孝親充電 1.5h', badgeClass: 'badge-success',
-            title: '回民宿小憩 或 Café Museum 暖氣下午茶',
-            note: '選項 A：搭 U1 兩站回民宿躺 1 小時、換最厚裝備＋重貼暖暖包；選項 B：步行 3 分入百年文人咖啡館 Café Museum 吹暖氣歇腳。',
-            seniorTip: '🔥 養足精神＆讓身體回暖，傍晚 17:00 看戶外燈光秀才不會凍到發抖！',
+            id: 'd3-6', time: '14:25', cat: 'food', badge: '☕ 回房充電 1h', badgeClass: 'badge-success',
+            title: '回民宿小憩換裝 或 Café Museum 暖氣歇腳（15:20 出發！）',
+            note: '搭 U1 僅 2 站（4 分鐘）回民宿躺 45 分鐘、換穿體面又保暖的裝備＋重貼鞋底與背部暖暖包，<strong>15:20 準時搭 U1 轉 U4 前往 Schönbrunn 站</strong>！',
+            seniorTip: '⏰ 16:00 橘園音樂會 15:30 開放進場，15:20 從民宿出門約 15:42 抵橘園門口，時間最從容不趕！',
             map: 'Cafe+Museum+Vienna',
-            connector: '🚇 <strong>16:30 搭 <span class="line-dot line-u4">🟢 U4</span> 返回 Schönbrunn 站：</strong>出站走 250m 至專屬入口 Meidlinger Tor。'
+            connector: '🚇 <strong>15:20 搭 U1 轉 <span class="line-dot line-u4">🟢 U4</span> 至 Schönbrunn 站：</strong>出站往西步行 3 分即達橘園 Orangery！'
           },
           {
-            id: 'd3-7', time: '17:00', cat: 'spot', badge: '🌹 5,000 朵玫瑰秀', badgeClass: 'badge-gold',
-            title: '美泉宮夜間「Imperial Lights」光影花園',
-            note: '持預訂之 17:00 / 17:30 場次門票（€13 起），由 Meidlinger Tor 入園漫步 1.3 公里光影步道（60–75 分鐘），欣賞逾 5,000 朵發光玫瑰花海（Meidlinger Senke）與皇家燈雕！',
-            photoTip: '📸 穿亮色或米白外套拍發光玫瑰花海超夢幻；戶外碎石步道請穿防滑鞋、手套戴好！',
+            id: 'd3-7', time: '16:00', cat: 'spot', badge: '🎻 已訂套票 €84', badgeClass: 'badge-success',
+            title: '美泉宮橘園（Schönbrunn Palace Orangery）古典音樂會',
+            note: '<strong>已訂購 €84/人 音樂會＋燈節套票！</strong>15:30 開放入場（建議 15:40 報到寄放厚外套），16:00–17:45（約 1 小時 45 分含中場休息）於全室內暖氣皇家大廳聆聽莫札特與小約翰·史特勞斯經典名曲！',
+            story: {
+              title: '1786 年莫札特親自「打擂台」的皇家音樂廳：歐洲最長巴洛克玻璃橘園',
+              history: '1786 年 2 月，約瑟夫二世皇帝為了款待貴賓，在美泉宮橘園舉辦了一場史上最傳奇的<strong>「音樂對決」</strong>——由 <strong>莫札特（Mozart）</strong> 與宮廷樂長 <strong>薩里耶利（Salieri）</strong> 在長廳兩端各搭舞台輪流首演歌劇較勁！從此橘園成為維也納最富歷史傳奇色彩的音樂殿堂，至今每晚由美泉宮室內樂團搭配聲樂家與芭蕾舞者重現皇室沙龍盛況！',
+              architecture: '建於 <strong>1754 年</strong>、全長高達 <strong>189 公尺</strong>，與法國凡爾賽宮並列歐洲現存最長的兩座 <strong>巴洛克皇家玻璃溫室</strong>！南向整排高大圓拱玻璃落地窗在冬日引入充足採光，地板下更暗藏 18 世紀當時最尖端的「地下煙道熱氣循環暖氣系統」，原本是為了保護皇帝從義大利運來的珍貴橘子樹安度維也納寒冬，挑高寬敞的拱頂也意外造就極為清澈飽滿的室內樂聲學效果！',
+              highlights: '① 曲目全是最耳熟能詳的莫札特《費加洛婚禮》、《魔笛》選段，以及壓軸的史特勞斯《藍色多瑙河》與全場拍手互動的《拉德茨基進行曲》，完全無語言隔閡，爸媽一定聽得拍手叫好！',
+              parentLine: '「這棟一百八十九公尺長的巴洛克大溫室以前是皇帝冬天種橘子樹的地方，1786 年莫札特本人就在這個大廳跟對手比賽演出！今天我們坐暖氣廳裡聽《藍色多瑙河》！」'
+            },
+            map: 'Orangerie+Schonbrunn+Vienna',
+            driver: { main: 'Orangerie Schönbrunn', sub: 'Schönbrunner Schloßstraße 47, 1130 Wien (16:00 Concert)', label: '🎻 美泉宮橘園音樂會' },
+            connector: '🚶 <strong>17:45 音樂會散場步行 2 分鐘：</strong>直接從橘園旁 Meidlinger Tor 無縫銜接燈光節！'
+          },
+          {
+            id: 'd3-8', time: '17:50', cat: 'spot', badge: '🌹 套票已含燈節', badgeClass: 'badge-gold',
+            title: '美泉宮夜間「Imperial Lights」5,000 朵玫瑰光影花園',
+            note: '<strong>已含於 €84 橘園套票內！</strong>音樂會結束後穿回大衣手套，直接由橘園旁 <strong>Meidlinger Tor</strong> 入園（開至 22:00），漫步 1.3 公里夢幻光影花園步道（約 60–75 分鐘），欣賞逾 5,000 朵發光玫瑰花海（Meidlinger Senke）與皇家聲光雕塑！',
+            photoTip: '📸 穿亮色或米白外套拍發光玫瑰花海超夢幻；戶外碎石步道請穿防滑鞋、手套毛帽戴好！',
             map: 'Meidlinger+Tor+Schonbrunn+Vienna',
-            connector: '🚇 <strong>搭 U4 轉 U1 返回 Wien Hbf. 中央車站：</strong>順吃熱晚餐＋逛週日唯一開門大超市！'
+            connector: '🚇 <strong>19:00 搭 U4 轉 U1 返回 Wien Hbf. 中央車站：</strong>順吃熱晚餐＋逛週日唯一開門大超市！'
           },
           {
-            id: 'd3-8', time: '19:00', cat: 'food', badge: '🛒 晚餐＆週日超市', badgeClass: 'badge-accent',
+            id: 'd3-9', time: '19:15', cat: 'food', badge: '🛒 晚餐＆週日超市', badgeClass: 'badge-accent',
             title: '中央車站晚餐 ＆ 週日照常營業 INTERSPAR 補貨',
             note: '於 Wien Hbf. 車站美食街吃暖呼呼晚餐，並到車站內 INTERSPAR 超市（06:00–23:00，週日照常開！）買明日早餐、水果與 Elephant 大象餅乾！',
             map: 'Wien+Hauptbahnhof'
@@ -3079,6 +3146,7 @@
             story: {
               title: '「倒放的四腳白餐桌」：11 位匈牙利國王的加冕聖城',
               history: '歷史上鄂圖曼帝國佔領布達佩斯長達 150 年，這座小城便成為匈牙利王國的臨時首都，包含瑪麗亞·特蕾莎在內共有 <strong>11 位國王與 8 位王后</strong>在此加冕！因四個角落各有一座方塔，當地人笑稱城堡像一張「倒過來的白色四腳餐桌」。1811 年曾因駐軍酒醉失火燒成廢墟長達 140 年，二戰後才依巴洛克原貌雪白重建！',
+              architecture: '坐落海拔 85 公尺小喀爾巴阡山岩盤上的 <strong>中歐文藝復興與巴洛克混合堡壘宮殿</strong>！正方形四翼環繞中庭、四角矗立四座對稱方塔（其中 13 世紀東南「王冠塔」曾存放匈牙利聖王冠！），雪白灰泥牆配紅陶瓦斜頂，從多瑙河對岸十公里外就能一眼認出！',
               highlights: '① 站在南側城牆一次眺望多瑙河、超前衛的「飛碟塔橋（UFO Bridge）」，天氣好時肉眼就能看見奧地利與匈牙利三國交界！② 城堡庭院常設有精緻的中世紀手作市集攤位。',
               parentLine: '「維也納跟這裡是全世界離最近的兩個首都，這座雪白城堡四個角像倒放的餐桌，站在城牆上一次就能看到奧、斯、匈三個國家！」'
             },
@@ -3093,6 +3161,7 @@
             story: {
               title: '塔頂 300 公斤金王冠、世界零公里 ＆ 微笑水溝工友 Čumil',
               history: '① <strong>聖馬丁主教座堂</strong> 85 公尺高的尖塔頂端，竟然放著一顆重達 <strong>300 公斤的鍍金聖伊什特萬王冠複製品</strong>，紀念當年的加冕榮光；② <strong>聖米歇爾門</strong>建於 1300 年，腳下銅盤刻著「零公里」到全球各大首都的距離；③ 1997 年誕生的 <strong>守望者銅像（Čumil）</strong> 象徵辛苦清完下水道的工友探頭歇口氣，據說摸摸他發亮的頭頂就能帶來好運！',
+              architecture: '<strong>聖馬丁主教座堂</strong> 為 14–15 世紀 <strong>哥德式加冕教堂</strong>，85 公尺尖塔頂端托舉重達 300 公斤的鍍金聖伊什特萬王冠複製品；<strong>聖米歇爾門</strong> 則是中世紀城牆唯一倖存的防禦石塔，18 世紀上半部加蓋優雅的 <strong>巴洛克銅綠洋蔥尖頂</strong>，一塔濃縮四百年建築演變！',
               highlights: '① 在老城廣場尋找靠在長椅背上的「拿破崙士兵銅像」與 1572 年羅蘭噴泉；② 蹲低跟微笑的 Čumil 合照（因為以前常被汽車撞到，市府還幫他豎了一塊專屬交通警告牌「Man at Work」超可愛！）。',
               parentLine: '「那個從水溝蓋探出頭笑嘻嘻的銅像叫『守望者』，因為太矮常被車撞到，政府還特別幫他立一塊『工作人員注意』的牌子！」'
             },
@@ -3114,6 +3183,7 @@
             story: {
               title: '「匈牙利高第」的奶油蛋糕傑作：玫瑰奇蹟聖女教堂',
               history: '正式名稱為聖伊麗莎白教堂，由被譽為「匈牙利高第」的建築鬼才 <strong>Ödön Lechner</strong> 於 <strong>1909–1913 年</strong>設計！整棟建築從外牆灰泥、藍色馬賽克磁磚到屋頂瓦片全是夢幻粉藍與雪白線條，獻給 13 世紀在布拉提斯拉瓦出生、曾偷拿宮中麵包救濟窮人卻奇蹟化作滿懷玫瑰的「匈牙利聖伊麗莎白」！',
+              architecture: '被譽為「匈牙利高第」的分離派大師 Ödön Lechner 打造的 <strong>匈牙利新藝術風格（Hungarian Secession）</strong> 夢幻代表！整棟建築刻意消除生硬直角，以圓潤有機曲線、粉藍灰泥外牆、彩釉馬賽克陶磚與 36.8 公尺圓柱形鐘樓營造童話糖霜質感！',
               highlights: '① 站在街角拍教堂圓潤無稜角的童話線條與高聳藍色尖塔，連教堂內部座椅都漆成浪漫天空藍！',
               parentLine: '「這棟像藍色奶油蛋糕的教堂蓋了一百多年，設計師號稱『匈牙利的高第』，紀念當年偷偷拿皇宮麵包去救窮人的善良公主！」'
             },
@@ -3128,6 +3198,7 @@
             story: {
               title: '擊退鄂圖曼名將的巴洛克勝利夏宮：水池雙宮倒影',
               history: '18 世紀初，拯救維也納免於被鄂圖曼大軍攻陷的傳奇統帥 <strong>歐根親王（Prince Eugene of Savoy）</strong> 建起這座分為「上宮（宴客）」與「下宮（居住）」的巴洛克夏宮；上宮如今更珍藏著奧地利國寶——克林姆金箔名畫《吻》！',
+              architecture: '建築大師 Johann Lucas von Hildebrandt 的 <strong>奧地利巴洛克夏宮巔峰</strong>！階梯式雙宮佈局巧妙利用天然緩坡，以鏡面大水池、對稱法式階梯花園與神話雕塑串聯上、下兩宮，屋頂採法式折線坡頂（Mansard Roof）配豐富山牆浮雕，是 18 世紀貴族建築教科書！',
               highlights: '① 晚上站在上美景宮大水池（Teichhof）前，整座金碧輝煌宮殿與聖誕樹完整倒映水面，順收 <strong>美景宮聖誕村限定杯</strong>；② 一路「下坡」散步穿過中軸花園去吃豬肋排最愜意！',
               parentLine: '「這座宮殿是三百年前幫奧地利打贏大勝仗的將軍蓋的夏宮，也是名畫《吻》的家，晚上打燈倒映在水池裡超美！」'
             },
@@ -3176,6 +3247,7 @@
             story: {
               title: '布達佩斯東站（Keleti）：向蒸汽機之父致敬的百年鐵道宮殿',
               history: '完工於 <strong>1884 年</strong>的新文藝復興式巨型車站，落成當時是全歐洲最現代化的車站之一！走出月台大門別忘了回頭看正門兩側雕像——分別是發明改良蒸汽機的 <strong>詹姆斯·瓦特</strong> 與鐵路之父 <strong>喬治·史蒂芬森</strong>，象徵匈牙利黃金時代的鐵道雄心！',
+              architecture: '1884 年落成的 <strong>新文藝復興歷史主義（Neo-Renaissance）</strong> 凱旋門式車站正面，內部則是 19 世紀工業革命最具代表性的 <strong>42 公尺大跨距鍛鐵玻璃拱頂大廳</strong>，展現奧匈帝國黃金時代的鋼鐵工藝美學！',
               highlights: '① 下車拍挑高 42 公尺的百年鐵骨玻璃穹頂大廳；② 先在車站紫色 BKK 售票機刷卡買好未來 5 天交通紙本票！',
               parentLine: '「這個 140 年老車站超氣派，大門那兩尊雕像就是發明蒸汽機跟火車頭的瓦特跟史蒂芬森喔！」'
             },
@@ -3205,6 +3277,7 @@
             story: {
               title: '《天方夜譚》走進現實：百年布達佩斯第一座摩登購物拱廊',
               history: '原址建於 1817 年，是匈牙利史上第一座仿巴黎廊街的「巴黎商場」，1913 年由銀行改建為如今的奇幻傑作！整座建築大膽融合<strong>摩爾阿拉伯風、威尼斯哥德式與匈牙利 Zsolnay 百年陶瓷</strong>，二戰砲火與冷戰歲月後沉睡數十年，歷經五年修復才在近年重新以凱悅奢華酒店之姿驚豔世界！',
+              architecture: '大膽融合 <strong>威尼斯哥德式尖拱、摩爾伊斯蘭幾何雕花與匈牙利新藝術</strong> 的百年精品拱廊！建築表面鑲嵌逾 <strong>25 萬塊匈牙利國寶 Zsolnay 彩釉陶瓷磚</strong>，中央六角彩色玻璃天頂（Luxfer Prism）即使在陰天也能將自然光折射成璀璨金光！',
               highlights: '① 抬頭仰望全城最華麗的<strong>六角彩色玻璃天頂（Hexagonal Glass Cupola）</strong>與超過 25 萬片手工陶瓷雕飾；② 順便使用五星級免費暖氣洗手間！',
               parentLine: '「這間不是皇宮喔，是一百多年前的精品百貨拱廊改建的！屋頂鑲了滿滿手工彩繪玻璃跟陶瓷，是布達佩斯最華麗的下午茶！」'
             },
@@ -3217,12 +3290,14 @@
             title: '匈牙利國家歌劇院《胡桃鉗》18:00（14 排黃金席）',
             note: '提前 40 分鐘進場寄放厚大衣、拍金箔階梯大廳；18:00 準時開演（約 20:30 散場），中場休息可至二樓陽台喝飲品伸展。',
             story: {
-              title: '皇帝不准蓋更大、建築師就貼滿 7 公斤純金箔做到「更奢華」！',
-              history: '1884 年落成時，奧匈帝國皇帝法蘭茲·約瑟夫一世出資贊助，但設下唯一條件：<strong>「規模不能超過維也納國家歌劇院！」</strong>匈牙利建築大師 Miklós Ybl 遵旨縮減了座位數，卻反手將整座劇院貼上 <strong>7 公斤 24K 純金箔</strong>與無數大理石雕像，皇帝開幕夜走進來竟驚嘆說：「我只說不能更大，但確實比維也納更美！」',
-              highlights: '① 聲學效果高居歐洲前三名，抬頭欣賞重達 3 噸的青銅巨型吊燈與希臘神話壁畫；② 聖誕節看柴可夫斯基《胡桃鉗》是布達佩斯人傳承百年的冬季儀式，無需懂外文也能完全沉醉！',
-              parentLine: '「當年皇帝規定這間歌劇院不能蓋得比維也納大，結果匈牙利人乾脆在裡面貼滿 7 公斤純金箔，讓皇帝進來都誇這裡更漂亮！」'
+              title: '貼滿 7 公斤純金箔的帝國劇院 ＆ 柴可夫斯基《胡桃鉗》兩幕奇幻童話',
+              history: '1884 年落成時，奧匈帝國皇帝法蘭茲·約瑟夫一世出資贊助，但設下唯一條件：<strong>「規模不能超過維也納國家歌劇院！」</strong>匈牙利建築大師 Miklós Ybl 遵旨縮減了座位數，卻反手將整座劇院貼滿 <strong>7 公斤 24K 純金箔</strong>與大理石雕像，皇帝開幕夜走進來竟驚嘆說：「我只說不能更大，但確實比維也納更美！」',
+              architecture: '典型 <strong>新文藝復興宮殿式劇院（Neo-Renaissance）</strong>：正面拱廊立有李斯特、貝多芬、莫札特等 16 位音樂巨匠雕像；內部採古典義大利 <strong>馬蹄形觀眾席</strong>（聲學效果高居全歐前三！）、三層鍍金紅絲絨包廂、重達 <strong>3 噸的青銅巨型水晶吊燈</strong>，穹頂更由名畫家 Károly Lotz 繪製奧林匹斯眾神天頂壁畫！',
+              synopsis: '<strong>【第一幕｜平安夜魔法與老鼠大戰】</strong>平安夜派對上，神秘教父送給小女孩克拉拉（Clara）一尊木頭胡桃鉗娃娃。午夜鐘響，客廳奇蹟般變大、聖誕樹長高參天！狡猾的鼠王率領老鼠大軍來襲，胡桃鉗復活率領錫兵激戰，危急時刻克拉拉勇敢丟出拖鞋砸暈鼠王！胡桃鉗解除魔咒變身英俊王子，牽著克拉拉飛入銀白森林，在漫天飛雪中起舞（名曲《雪花華爾滋》）。<br/><strong>【第二幕｜糖果王國華麗慶典】</strong>王子帶克拉拉抵達夢幻「糖果王國」，糖梅仙子為感謝克拉拉舉辦各國精靈舞會——依序獻上熱情的<strong>西班牙巧克力舞</strong>、神秘的<strong>阿拉伯咖啡舞</strong>、俏皮的<strong>中國茶舞</strong>、高難度飛躍的<strong>俄羅斯拐杖糖舞</strong>，壓軸在經典<strong>《花之圓舞曲》</strong>與<strong>《糖梅仙子雙人舞》</strong>達到最高潮，最後克拉拉在晨光中抱著胡桃鉗醒來，回味這場分不清真假的聖誕奇蹟！',
+              highlights: '① 開演前先在入口大廳拍 7 公斤金箔拱廊與大理石主梯；② 進場前花 1 分鐘唸上方兩幕劇情給爸媽聽，無須任何台詞就能完全沉醉世界級芭蕾饗宴！',
+              parentLine: '「當年皇帝規定這間歌劇院不能蓋得比維也納大，結果匈牙利人乾脆貼滿 7 公斤純金箔！等一下演的《胡桃鉗》講小女孩平安夜救了胡桃鉗王子、一起去糖果王國看各國仙子跳舞，完全沒台詞超好懂！」'
             },
-            seniorTip: '✨ 《胡桃鉗》是純音樂＋舞蹈芭蕾，完全沒有語言隔閡，爸媽看世界級殿堂演出一定感動萬分！',
+            seniorTip: '✨ 《胡桃鉗》是純音樂＋舞蹈芭蕾，搭配上方兩幕簡介，爸媽看世界級殿堂演出一定感動萬分！',
             map: 'Hungarian+State+Opera+Budapest',
             driver: { main: 'Magyar Állami Operaház', sub: 'Andrássy út 22, 1061 Budapest (18:00 Nutcracker)', label: '🩰 匈牙利國家歌劇院' },
             connector: '🚶 <strong>散場步行 6 分鐘：</strong>感受歐洲冠軍聖誕市集與戶外 3D 光雕！'
@@ -3261,6 +3336,7 @@
             story: {
               title: '七座尖塔訴說建國傳奇 ＆ 茜茜公主的彩色屋頂加冕教堂',
               history: '雪白童話般的 <strong>漁人堡</strong> 建於 1895–1902 年，中世紀時此處為魚市場，戰時則由英勇的「漁夫公會」負責死守這段城牆而得名！堡上 <strong>7 座圓錐尖塔</strong>象徵西元 896 年帶領匈牙利人（馬札爾人）來到喀爾巴阡盆地建國的 7 位部落首領。旁邊鋪滿七彩 Zsolnay 陶瓷瓦的 <strong>馬加什教堂</strong> 擁有逾 700 年歷史，1867 年法蘭茲·約瑟夫與茜茜公主便在此加冕為匈牙利國王與王后！',
+              architecture: '<strong>漁人堡</strong> 由建築師 Frigyes Schulek 採 <strong>新羅馬式（Neo-Romanesque）</strong> 白色石灰岩長廊、圓拱窗與 7 座圓錐童話尖塔打造；緊鄰的 <strong>馬加什教堂</strong> 則是 <strong>晚期哥德與新哥德式</strong> 融合，屋頂鋪滿色彩斑斕的菱格紋 <strong>Zsolnay 彩釉陶瓦</strong>，一白一彩形成全歐最經典的建築對比！',
               highlights: '① 站在漁人堡白色石拱門框裡拍對岸金光閃耀的國會大廈（全布達佩斯最紅明信片角度！）；② 找找廣場中央騎馬的開國國王聖伊什特萬銅像！',
               parentLine: '「這裡之所以叫漁人堡，是因為古時候打仗時是由旁邊魚市場的漁夫們自發守城！那七座像巫師帽的白色尖塔，代表建立匈牙利的七大部落喔！」'
             },
@@ -3376,6 +3452,7 @@
             story: {
               title: '1897 年「菜市場裡的巴黎鐵塔」＆ 橋頂神話神鳥 Turul',
               history: '建於 <strong>1897 年</strong>的中央市場是全城最大室內市場，宏偉的新哥德挑高鑄鐵桁架酷似車站，屋頂鋪滿匈牙利國寶 <strong>Zsolnay 彩釉陶瓦</strong>！旁邊翠綠色的 <strong>自由橋（Szabadság híd）</strong> 建於 1896 年建國千年慶典，皇帝法蘭茲·約瑟夫親手敲下最後一根純銀鉚釘！仔細看橋塔頂端，站著四隻張開雙翼、口銜寶劍的匈牙利創世神話巨鷹 <strong>「圖魯爾鳥（Turul）」</strong>！',
+              architecture: '<strong>中央市場</strong> 為 1897 年 <strong>新哥德式鑄鐵桁架市場建築</strong>，挑高鋼骨如大教堂般明亮、屋頂鋪滿 Zsolnay 幾何彩瓦；旁側 <strong>自由橋</strong> 則是 1896 年 <strong>新藝術風格（Art Nouveau）懸臂桁架鋼橋</strong>，仿吊橋優雅弧線漆成復古孔雀綠，四座橋塔頂端立有展翅青銅神鳥 Turul！',
               highlights: '① 市場大門口退後 20 步拍整個彩色幾何瓦片屋頂；② 站上自由橋拍復古綠色鋼拱與多瑙河兩岸風光！',
               parentLine: '「這座大市場跟旁邊的綠色鐵橋都是 130 年前慶祝匈牙利建國一千年蓋的，你看綠色橋頂上那隻展翅大鷹，就是匈牙利神話裡的守護神鳥！」'
             },
@@ -3436,6 +3513,7 @@
             story: {
               title: '慶祝建國千年的英雄史詩 ＆ 一秒看懂千年建築的「混搭城堡」',
               history: '① <strong>英雄廣場</strong> 1896 年為紀念匈牙利建國千年所建：中央 36 公尺石柱頂端的大天使加百列高舉聖伊什特萬王冠，傳說他曾在夢中賜冠開國！底座是 7 位騎馬的馬札爾部落首領，後方半圓柱廊則佇立著 14 位歷史國王與民族英雄；② 公園內的 <strong>沃伊達奇城堡（Vajdahunyad）</strong> 原本只是 1896 年博覽會的「紙板臨時展館」，因為把羅馬、哥德、文藝復興、巴洛克四種建築風合體得太美，市民捨不得拆才改用真石磚永久重建！',
+              architecture: '<strong>英雄廣場</strong> 採宏偉的 <strong>新古典紀念性半圓雙柱廊（Colonnade）</strong> 搭配 36 公尺科林斯式紀念柱；<strong>沃伊達奇城堡</strong> 則是獨一無二的 <strong>「四風格建築教科書」</strong>，一次將羅馬式、哥德式、文藝復興與巴洛克四種翼樓合體；<strong>塞切尼溫泉</strong> 則為優雅的 <strong>新巴洛克（Neo-Baroque）鵝黃宮殿浴場</strong>！',
               highlights: '① 走進沃伊達奇城堡中庭找那尊戴著兜帽、手握鐵筆的神秘黑袍雕像 <strong>「無名史官 Anonymus」</strong>，據說摸他的筆尖會變聰明、文思泉湧！② 看塞切尼溫泉在零度寒冬中熱氣騰騰的絕美奇景。',
               parentLine: '「英雄廣場是慶祝匈牙利建國一千年蓋的，旁邊這座童話城堡超有趣——本來只是展覽用的紙板模型，大家覺得太美捨不得拆，才改成真的石頭城堡！」'
             },
@@ -3452,17 +3530,19 @@
             connector: '🚶 <strong>15:05 悠閒散步前往多瑙河碼頭（約 15 分，或叫 Bolt 5 分鐘直達碼頭口！）。</strong>'
           },
           {
-            id: 'd8-4', time: '15:30', cat: 'spot', badge: '🚢 黃金藍調遊船', badgeClass: 'badge-gold',
-            title: '15:30 抵碼頭確認 Dock ➔ 16:20 多瑙河晚間觀光遊船',
-            note: '依 Klook 憑證標示之精確碼頭號 15:30 排隊！16:20 開船正好迎接 15:58 日落後的夢幻藍調與國會大廈金碧輝煌點燈！',
+            id: 'd8-4', time: '15:40', cat: 'spot', badge: '🚢 已訂 Legenda 遊船', badgeClass: 'badge-success',
+            title: '15:40 抵 Legenda City Cruises (Dock 7) ➔ 16:20 多瑙河藍調遊船',
+            note: '<strong>已訂購完成！集合地點：Legenda City Cruises（Dock 7, Jane Haining rakpart, 1052 Budapest，Marriott 飯店斜前方多瑙河堤岸）</strong>。15:40 報到登船，16:20 開船正好迎接 15:58 日落後的魔幻藍調與國會大廈金碧輝煌點燈！',
             story: {
               title: '「多瑙河珍珠」的誕生：布達（山）與佩斯（平原）的百年牽手',
               history: '在 1873 年以前，布達佩斯其實是兩座隔著多瑙河相望的城市：西岸山丘上的古老皇城 <strong>「布達 Buda」</strong>，與東岸商業繁華的平原 <strong>「佩斯 Pest」</strong>！直到 1849 年第一座永久石橋「賽切尼鏈子橋」通車，才把兩岸緊密連結成今天舉世聞名的「多瑙河明珠」！',
-              highlights: '① 船行經過 <strong>國會大廈</strong> 正前方時燈光倒映水面，是整趟 10 天旅程最令人屏息的瞬間！② 記得留意橋頭沒有舌頭的傳說石獅「鏈子橋」！',
-              parentLine: '「布達佩斯以前是兩座分開的城市，河這邊叫佩斯、山丘那邊叫布達，一百五十年前才合併成一個城市！等一下船開到國會大廈前面燈全部打亮，絕對美到想哭！」'
+              architecture: '多瑙河兩岸建築線於 1987 年被列入 <strong>UNESCO 世界文化遺產</strong>：從水面仰望能一次讀懂整部歐洲建築史——西岸是新巴洛克 <strong>布達皇宮</strong>、新羅馬式 <strong>漁人堡</strong> 與 <strong>蓋勒特山自由女神像</strong>；東岸則是新哥德式 <strong>國會大廈</strong> 與四座風格迥異的百年名橋（懸索鏈子橋、白色斜張伊麗莎白橋、綠色新藝術自由橋）！',
+              highlights: '① 船行經過 <strong>國會大廈</strong> 正前方時燈光倒映水面，是整趟 10 天旅程最令人屏息的瞬間！② Legenda 遊船備有耳機中文語音導覽，爸媽坐暖氣艙裡聽講解超享受！',
+              parentLine: '「布達佩斯以前是河兩岸兩座分開的城市，一百五十年前才合併！等一下船開到國會大廈前面燈光全亮倒映在多瑙河裡，絕對是這趟旅程最美的一幕！」'
             },
-            seniorTip: '🔥 <strong>搶室內暖氣靠窗位給父母！</strong>多瑙河上冬季寒風刺骨，坐室內喝熱飲賞景，想拍無反光美照再短暫走去甲板按快門！',
-            map: 'Vigado+ter+Budapest',
+            seniorTip: '🔥 <strong>搶船艙內靠窗暖氣位給父母！</strong>多瑙河上冬季寒風刺骨，坐室內喝熱飲賞景，想拍無反光美照再短暫走去甲板按快門！',
+            map: 'Legenda+City+Cruises+Dock+7+Budapest',
+            driver: { main: 'Legenda City Cruises — Dock 7', sub: 'Jane Haining rakpart, 1052 Budapest (16:20 Cruise)', label: '🚢 多瑙河遊船集合碼頭' },
             connector: '🚶 <strong>下船步行 8 分鐘：</strong>經過聖殿廣場賞免費戶外外牆光雕。'
           },
           {
@@ -3513,6 +3593,7 @@
             story: {
               title: '數字「96」的建國密碼 ＆ 多瑙河畔令人鼻酸的 60 雙鑄鐵鞋',
               history: '① <strong>國會大廈</strong>（1885–1904）耗時 19 年、動用 4,000 萬塊磚與 <strong>40 公斤黃金</strong>建成，總長 268 公尺、多達 691 個房間！建築高度刻意定為 <strong>96 公尺</strong>，紀念西元 896 年建國；② 河堤上 <strong>60 雙造型各異的鑄鐵男鞋、女鞋與小童鞋</strong>，紀念 1944–45 年冬天遭納粹箭十字黨逼迫脫下貴重皮鞋、綁在一起推入冰冷多瑙河處決的數千名無辜猶太平民，常有旅人放上鮮花與蠟燭致哀。',
+              architecture: '建築師 Imre Steindl 以倫敦西敏宮為靈感打造的 <strong>新哥德式（Neo-Gothic）＋新巴洛克中央穹頂</strong> 世紀巨作！對稱翼樓長達 268 公尺、立面林立 <strong>365 座哥德細尖塔</strong>、中央紅磚大穹頂精準高 <strong>96 公尺</strong>，內部動用 40 公斤黃金飾面，是歐洲最壯觀的國會殿堂！',
               highlights: '① 走近河畔之鞋靜默致意，仔細看竟有極小的孩童皮鞋，無比震撼人心；② 順遊自由廣場看美國前總統雷根銅像與二戰蘇軍紀念碑同框的歷史張力！',
               parentLine: '「國會大廈高度剛好 96 公尺，是紀念匈牙利西元 896 年建國；河邊這 60 雙鐵鞋是紀念二戰冬天被壞人逼著脫掉皮鞋推下河的無辜百姓，真的很令人鼻酸。」'
             },
@@ -3534,6 +3615,7 @@
             story: {
               title: '與國會「同高 96 公尺」的政教平衡 ＆ 千年不腐「聖右手」奇蹟',
               history: '耗時 54 年（1851–1905）完工的匈牙利最重要聖殿，高度與國會大廈<strong>完全一致同為 96 公尺</strong>，布達佩斯市中心至今仍規定建築不得高於 96 公尺，象徵「世俗權力與神聖信仰平起平坐」！教堂主祭壇後方小禮拜堂內，金碧輝煌的聖匣裡竟珍藏著建國國王聖伊什特萬逝世近千年卻奇蹟保存的木乃伊 <strong>「聖右手（Szent Jobb）」</strong>！',
+              architecture: '<strong>新古典主義（Neoclassical）</strong> 希臘十字對稱平面教堂！正門巨型三角楣飾與科林斯柱廊氣勢莊嚴，96 公尺高中央大穹頂由四根巨柱穩穩托舉，殿內大量運用超過 <strong>50 種匈牙利大理石</strong>、彩繪玻璃與馬賽克壁畫，氣派恢弘！',
               highlights: '① 投幣點亮聖匣燈光親眼瞻仰千年聖右手（可選擇參觀）；② 搭兩段電梯輕鬆登上 65 公尺高空環形露台，360 度俯瞰佩斯紅屋頂與對岸布達山！',
               parentLine: '「這座教堂跟早上看的國會大廈一模一樣高，都是 96 公尺，代表國家跟信仰一樣重要！裡面還供奉著一千年前開國國王的『聖右手』，等下我們搭電梯上屋頂看 360 度風景！」'
             },
@@ -3547,6 +3629,7 @@
             story: {
               title: '2026 浴火重生的自由山頂 ＆ 山洞裡的百年秘密修道院',
               history: '① 山丘以 11 世紀傳教卻被異教徒裝進釘桶推下山殉道的 <strong>聖蓋勒特主教</strong> 命名！山頂 1854 年由奧地利蓋來監視市民的堡壘 <strong>Citadella</strong>，歷經多年改造於 <strong>2026 年 3 月底全新完工重開</strong>，拆除了冰冷圍牆變身 6,000 平方公尺開放景觀花園！14 公尺高舉棕櫚葉的自由女神像已成為匈牙利獨立自由的永恆象徵；② 山腰的 <strong>岩洞教堂（Sziklatemplom）</strong> 建於天然溫泉溶洞內，冷戰共產時期曾遭水泥封牆長達 38 年，直到 1989 年重獲自由才鑿開重見天日！',
+              architecture: '<strong>Citadella</strong> 原為 1854 年奧地利帝國修建的 <strong>星形防禦石砌要塞</strong>，2026 年改建拆除封閉堡牆化作 6,000 平方公尺開放景觀花園；山腰 <strong>岩洞教堂</strong> 則是直接鑿建於 <strong>天然喀斯特溫泉溶洞</strong> 中的罕見地下石窟聖堂！',
               highlights: '① 15:45–16:15 藍調黃金 30 分鐘，從全新無遮擋觀景步道一次拍盡國會、鏈子橋、伊麗莎白橋與自由橋！',
               parentLine: '「這個山頂堡壘整修了好幾年，剛好今年 3 月才全新免費重開！站在自由女神像底下看整個多瑙河跟三座大橋點燈，是布達佩斯最棒的觀景台！」'
             },
@@ -3602,6 +3685,7 @@
             story: {
               title: '把大門鑰匙丟進多瑙河、宣誓「永遠不准關門」的百年宮殿咖啡館',
               history: '<strong>1894 年</strong>由美國紐約人壽保險公司斥資興建的義大利文藝復興宮殿！開幕當晚，布達佩斯的傳奇作家與詩人們太愛這座宛如凡爾賽宮的華麗大廳，傳說大文豪 Ferenc Molnár 竟帶頭搶過大門鑰匙衝到河邊<strong>直接丟進多瑙河</strong>，豪氣宣誓「這間咖啡館從今以後永遠不准打烊」！百年來這裡見證了整個匈牙利文學黃金時代！',
+              architecture: '極盡 19 世紀末美好年代（Belle Époque）奢華的 <strong>義大利文藝復興折衷主義（Italian Renaissance Eclectic）</strong> 室內宮殿！四層挑高大廳佈滿扭轉大理石螺旋柱、鍍金灰泥小天使浮雕、巨幅神話天頂壁畫與威尼斯吹製水晶吊燈！',
               highlights: '① 必抬頭欣賞滿室純金雕花、大理石螺旋柱與威尼斯水晶吊燈，現場常有優雅弦樂演奏；② 08:30 晨間入座最從容，免讓爸媽在午後寒風排長龍！',
               parentLine: '「這間被封為『全世界最美的咖啡館』已經開了一百三十年！當年開幕時作家們太愛這裡，還把大門鑰匙丟進多瑙河說永遠不准關門，今天特地帶爸媽早起來當一日皇室吃早餐！」'
             },
@@ -3616,6 +3700,7 @@
             story: {
               title: '全球「廢墟酒吧（Ruin Bar）」始祖：週日早晨變身最潮菜市場！',
               history: '2002 年，幾位年輕人租下猶太區二戰後荒廢多年的老舊公寓中庭，搬進二手老沙發、切半的東德老爺車 Trabant、舊浴缸與滿滿綠植，意外開創了紅遍全世界的 <strong>「布達佩斯廢墟酒吧（Romkocsma）」</strong> 文化，而 <strong>Szimpla Kert</strong> 正是全球第一家始祖！每逢週日早上 9 點，這裡搖身變成最友善的在地小農市集與現場木吉他演出空間！',
+              architecture: '保存 19 世紀末布達佩斯猶太區最具代表性的 <strong>「中庭迴廊式公寓（Gangos ház）」</strong> 格局（中央露天天井＋四面外露鍛鐵陽台走廊），以二手物件與塗鴉改造出享譽全球的廢墟再生空間美學！',
               highlights: '① 帶爸媽在光天化日下安全感受世界知名的廢墟藝術中庭與塗鴉老爺車，完全不用晚上擠夜店；② 可試吃在地蜂蜜、松露醬與手工果乾當特色伴手禮！',
               parentLine: '「布達佩斯最有名的文化叫『廢墟酒吧』，這間就是全世界第一家老祖宗！平常晚上是年輕人夜店，但只有星期天早上會變成超熱鬧的農夫市集，剛好就在我們飯店旁邊帶你們來開眼界！」'
             },
@@ -3629,6 +3714,7 @@
             story: {
               title: '洋蔥雙塔摩爾風奇蹟 ＆ 銀葉刻滿姓名的「生命之樹」',
               history: '落成於 <strong>1859 年</strong>，可同時容納近 3,000 人！設計融合伊斯蘭北非摩爾式洋蔥圓頂與紅白條紋磚牆，更是猶太復國主義之父赫茨爾（Theodor Herzl）的出生地。二戰期間這裡被迫成為布達佩斯猶太隔離區的邊界，後院的銀色垂柳雕塑 <strong>「生命之樹（Tree of Life）」</strong> 由好萊塢影星湯尼·寇蒂斯捐建，每一片垂下的銀色柳葉上都刻著一位大屠殺罹難者的姓名！',
+              architecture: '維也納建築師 Ludwig Förster 設計的 <strong>摩爾復興式（Moorish Revival）</strong> 經典！紅白相間橫條紋磚牆、北非阿拉伯風格雙洋蔥圓頂（高 43.6 公尺）與精緻玫瑰窗，內部更罕見結合管風琴與三廊殿堂結構！',
               highlights: '① 紅白相間的摩爾雙塔與玫瑰窗外觀極為壯觀；② 若不購票入內，15 分鐘打卡拍大景即可把精華留給接下來的鏈子橋與布達皇宮衛兵交接！',
               parentLine: '「這是全歐洲最大的猶太會堂，建於清朝咸豐年間！後院有一棵銀色垂柳雕像，每一片葉子上都刻著二戰罹難者的名字。」'
             },
@@ -3642,6 +3728,7 @@
             story: {
               title: '「沒舌頭石獅」傳說、匈牙利版許願池 ＆ 12:00 正午總統府甩槍大秀',
               history: '① <strong>塞切尼鏈子橋（1849 年通車）</strong>是多瑙河首座永久石橋，民間流傳橋頭四隻石獅因雕刻師忘了雕舌頭而氣得跳河，其實獅子舌頭只是藏在嘴裡下方從地面看不到啦！② <strong>布達皇宮（Buda Castle）</strong> 曾是七百年匈牙利國王居所，庭院內的 <strong>馬提亞斯狩獵噴泉</strong> 雕刻著國王與少女伊隆卡的淒美愛情傳說，被譽為「布達佩斯許願池」；③ 隔壁 <strong>桑多爾宮（Sándor Palace）</strong> 為匈牙利總統府，每日僅 <strong>12:00 正午</strong> 演出最隆重的花式操槍與軍鼓交接儀式！',
+              architecture: '<strong>塞切尼鏈子橋</strong> 為 1849 年蘇格蘭工程師打造的 <strong>鑄鐵鍛鏈懸索橋</strong>，兩座新古典凱旋門式石砌橋塔守護多瑙河；<strong>布達皇宮</strong> 則為氣勢磅礴的 <strong>新巴洛克（Neo-Baroque）</strong> 300 公尺臨河長廊與 61 公尺藍綠銅質大穹頂，庭院馬提亞斯噴泉則是精雕細琢的新巴洛克青銅群雕！',
               highlights: '① 搭 1870 年建造、世界第二古老的 <strong>布達城堡纜車（Sikló）</strong> 或旁側 Várkert Bazár <strong>免費透明景觀電梯</strong>，免爬陡梯輕鬆登頂；② 11:45 站好位置看 12:00 帥氣衛兵操槍秀，並拍城堡大鵬展翅的圖魯爾巨鷹雕像！',
               parentLine: '「前幾天我們去的是城堡北邊的漁人堡，今天帶爸媽走百年鏈子橋搭電梯上南邊真正的『布達大皇宮』，剛好趕上中午 12 點總統府最帥的花式甩槍衛兵交接！」'
             },
@@ -3657,6 +3744,7 @@
             story: {
               title: '布達佩斯香榭麗舍大道 ＆ 腳下 1896 年歐洲大陸第一條地鐵！',
               history: '建於 <strong>1872 年</strong>、全長 2.3 公里的林蔭豪宅大道，筆直連接市中心與英雄廣場，整條街與地底下於 <strong>1896 年通車的黃線 M1（歐洲大陸第一條電氣化地鐵，僅次於倫敦！）</strong>一同被列入 UNESCO 世界文化遺產！轉角林蔭的 <strong>李斯特廣場</strong> 則紀念「鋼琴之王」法蘭茲·李斯特！',
+              architecture: '19 世紀仿巴黎奧斯曼都會更新計畫打造的 <strong>新文藝復興林蔭大道</strong>，兩側三層石砌豪宅立面高度統一、雕花陽台錯落，地底更藏著 1896 年世界第二古老的淺層明挖式地鐵（M1）木構釉磚月台！',
               highlights: '① 在 Menza 感受 70 年代復古溫暖設計與水準極高的現代匈牙利料理；② 飯後步行 3 分鐘搭 M1 百年地鐵回市中心掃貨！',
               parentLine: '「我們現在走的這條豪宅林蔭大道，跟腳底下那條 130 年老黃線地鐵，兩個一起被聯合國列為世界文化遺產喔！」'
             },
@@ -3704,8 +3792,8 @@
     const VOUCHERS_DATA = [
       { id: 'vch-rjx', day: 'Day 5 · 12/22', stub: 'ÖBB<br/>火車票', stubClass: 'stub-slate', title: 'RJX 269 維也納 ➔ 布達佩斯', desc: '09:40 Wien Hbf. ➔ 12:35 Budapest Keleti（已購票，存 QR Code 截圖免查票找半天）' },
       { id: 'vch-opera', day: 'Day 5 · 12/22', stub: '歌劇院<br/>14 排', stubClass: 'stub-wine', title: '匈牙利國家歌劇院《胡桃鉗》電子票', desc: '18:00 開演（已訂票 14 排，建議 17:20 入場寄放外套）' },
-      { id: 'vch-palace', day: 'Day 3 · 12/20', stub: '美泉宮<br/>09:00', stubClass: 'stub-gold', title: '美泉宮 Palace Ticket ＆ 夜間燈光秀門票', desc: '09:00 早場皇宮門票 ＋ 17:00/17:30 Imperial Lights 玫瑰秀門票' },
-      { id: 'vch-cruise', day: 'Day 8 · 12/25', stub: '多瑙河<br/>16:20', stubClass: 'stub-slate', title: 'Klook 多瑙河藍調觀光遊船憑證', desc: '12/25 16:20 班次（務必放大核對 Dock 碼頭編號，15:30 抵達！）' },
+      { id: 'vch-palace', day: 'Day 3 · 12/20', stub: '美泉宮<br/>08:30+16:00', stubClass: 'stub-gold', title: '美泉宮 08:30 (3張) ＋ 16:00 橘園音樂會＆燈節套票 (€84)', desc: '皆已訂購！把 08:30 皇宮門票與 16:00 Orangery 音樂會＋Imperial Lights 套票 QR Code 截圖一起存在這裡' },
+      { id: 'vch-cruise', day: 'Day 8 · 12/25', stub: 'Legenda<br/>16:20', stubClass: 'stub-slate', title: '多瑙河 16:20 遊船憑證（Legenda City Cruises Dock 7）', desc: '已訂購！集合地點 Jane Haining rakpart Dock 7，15:40 報到登船！' },
       { id: 'vch-stay', day: '全程住宿', stub: 'Airbnb<br/>門禁密碼', stubClass: '', title: '維也納＆布達佩斯 Airbnb 入住資訊／密碼截圖', desc: '存好房東電話、大門密碼與鑰匙盒照片，離線沒網路也能順利開門進房！' }
     ];
 
@@ -3912,8 +4000,9 @@
       'd3-4': [{ src: 'images/d3-4.jpg', cap: '美泉宮前庭聖誕樹＆市集' }],
       'd3-5': [{ src: 'images/d3-5.jpg', cap: '卡爾教堂水池倒影' }, { src: 'images/extra-secession.jpg', cap: '金色圓頂分離派會館' }],
       'd3-6': [{ src: 'images/d3-6.jpg', cap: '經典文人 Café Museum' }],
-      'd3-7': [{ src: 'images/d3-7.jpg', cap: '夜間光影花園散策示意' }],
-      'd3-8': [{ src: 'images/d3-8.jpg', cap: 'Wien Hbf. 中央車站商場與週日超市' }],
+      'd3-7': [{ src: 'images/d3-orangery.jpg', cap: '美泉宮橘園（Orangerie Schönbrunn）古典音樂廳' }],
+      'd3-8': [{ src: 'images/d3-7.jpg', cap: 'Imperial Lights 5,000 朵玫瑰夜間光影花園' }],
+      'd3-9': [{ src: 'images/d3-8.jpg', cap: 'Wien Hbf. 中央車站商場與週日超市' }],
 
       'd4-1': [{ src: 'images/d4-1.jpg', cap: '布拉提斯拉瓦主車站' }],
       'd4-2': [{ src: 'images/d4-2.jpg', cap: '布拉提斯拉瓦雪白城堡' }],
@@ -4130,12 +4219,14 @@
           const storyHtml = s.story ? `
             <details class="story-guide">
               <summary>
-                <span>📖 景點故事＆導覽：${escapeHtml(s.story.title)}</span>
+                <span>🎙️ 專業導遊深度導覽：${escapeHtml(s.story.title)}</span>
                 <span class="story-chev"><span class="story-label-open">展開</span><span class="story-label-close">收合</span><span class="story-arrow">▼</span></span>
               </summary>
               <div class="story-body">
-                <div><span class="story-row-label">🏛️ 歷史與冷知識：</span>${s.story.history}</div>
-                <div><span class="story-row-label">👀 現場必看亮點：</span>${s.story.highlights}</div>
+                <div><span class="story-row-label">📜 歷史脈絡與人物故事：</span>${s.story.history}</div>
+                ${s.story.architecture ? `<div><span class="story-row-label">🏛️ 建築風格與工藝特色：</span>${s.story.architecture}</div>` : ''}
+                ${s.story.synopsis ? `<div class="pro-tip" style="margin:3px 0;"><strong>🩰 《胡桃鉗》兩幕劇情簡介（入場前先看懂！）：</strong><br/>${s.story.synopsis}</div>` : ''}
+                <div><span class="story-row-label">👀 導遊帶看必拍亮點：</span>${s.story.highlights}</div>
                 <div class="story-quote">💬 <strong>跟爸媽這樣介紹：</strong>${s.story.parentLine}</div>
               </div>
             </details>
@@ -4448,15 +4539,16 @@
       'd2-8': { lat: 48.21080, lng: 16.35780, short: '市政廳愛心樹', mode: 'transit' },
       'd2-9': { lat: 48.20150, lng: 16.36710, short: 'Leberkäse 晚餐', mode: 'transit' },
 
-      // Day 3: Schönbrunn & Karlskirche
-      'd3-1': { lat: 48.18580, lng: 16.31350, short: '美泉宮報到', mode: 'walk' },
+      // Day 3: Schönbrunn 08:30 + Park Loop + Karlskirche + 16:00 Orangery Concert + Imperial Lights
+      'd3-1': { lat: 48.18580, lng: 16.31350, short: '08:30 美泉宮報到', mode: 'walk' },
       'd3-2': { lat: 48.18450, lng: 16.31220, short: '美泉宮 40 廳堂', mode: 'walk' },
-      'd3-3': { lat: 48.17780, lng: 16.30780, short: '凱旋門全景', mode: 'walk' },
-      'd3-4': { lat: 48.18530, lng: 16.31200, short: '美泉宮市集', mode: 'transit' },
+      'd3-3': { lat: 48.17780, lng: 16.30780, short: '大花園＆凱旋門', mode: 'walk' },
+      'd3-4': { lat: 48.18530, lng: 16.31200, short: '美泉宮市集午餐', mode: 'transit' },
       'd3-5': { lat: 48.19830, lng: 16.37180, short: '卡爾教堂＆市集', mode: 'walk' },
-      'd3-6': { lat: 48.20100, lng: 16.36770, short: 'Café Museum/回房', mode: 'transit' },
-      'd3-7': { lat: 48.18460, lng: 16.31830, short: '5,000 朵玫瑰秀', mode: 'transit' },
-      'd3-8': { lat: 48.18510, lng: 16.37640, short: '中央車站週日超市', mode: 'walk' },
+      'd3-6': { lat: 48.20100, lng: 16.36770, short: '回房充電 1h', mode: 'transit' },
+      'd3-7': { lat: 48.18560, lng: 16.31770, short: '16:00 橘園音樂會', mode: 'walk' },
+      'd3-8': { lat: 48.18430, lng: 16.31930, short: '17:50 玫瑰燈節', mode: 'transit' },
+      'd3-9': { lat: 48.18510, lng: 16.37640, short: '中央車站週日超市', mode: 'walk' },
 
       // Day 4: Bratislava & Belvedere / Salm Bräu
       'd4-1': { lat: 48.18510, lng: 16.37640, short: 'Wien Hbf 出發', mode: 'transit' },
@@ -4495,7 +4587,7 @@
       'd8-1': { lat: 47.49695, lng: 19.06063, short: 'Airbnb 聖誕早餐', mode: 'transit' },
       'd8-2': { lat: 47.51490, lng: 19.07780, short: '英雄廣場＆公園', mode: 'transit' },
       'd8-3': { lat: 47.49660, lng: 19.06370, short: 'Bors 午餐/回房', mode: 'walk' },
-      'd8-4': { lat: 47.49580, lng: 19.04780, short: '16:20 藍調遊船', mode: 'walk' },
+      'd8-4': { lat: 47.49410, lng: 19.04891, short: 'Legenda Dock 7 遊船', mode: 'walk' },
       'd8-5': { lat: 47.50090, lng: 19.05400, short: '聖殿戶外光雕', mode: 'walk' },
       'd8-6': { lat: 47.49695, lng: 19.06063, short: '聖誕自煮晚餐', mode: 'walk' },
 
@@ -4524,8 +4616,8 @@
         { label: '✈️ 含機場全路線', ids: null }
       ],
       day3: [
-        { label: '🗺️ 美泉宮↔市區全圖', ids: null },
-        { label: '🏰 美泉宮園區放大', ids: ['d3-1','d3-2','d3-3','d3-4','d3-7'] }
+        { label: '🏰 美泉宮園區 5 景環線', ids: ['d3-1','d3-2','d3-3','d3-4','d3-7','d3-8'] },
+        { label: '🗺️ 美泉宮↔市區全圖', ids: null }
       ],
       day4: [
         { label: '🇸🇰 布拉提斯拉瓦市區', ids: ['d4-2','d4-3','d4-4','d4-5'] },
@@ -4725,6 +4817,28 @@
         markerMap[s.id] = mk;
       });
 
+      // Day 3 Bonus: Draw Schönbrunn Park 5-Landmark Scenic Walking Loop (matching uploaded park map!)
+      if (d.key === 'day3') {
+        const parkLoop = [
+          { lat: 48.1845, lng: 16.3122, name: '宮殿後花園' },
+          { lat: 48.1818, lng: 16.3112, name: '迷宮旁' },
+          { lat: 48.1806, lng: 16.3106, name: '海王星噴泉' },
+          { lat: 48.1778, lng: 16.3078, name: '凱旋門山頂' },
+          { lat: 48.1795, lng: 16.3143, name: '羅馬廢墟' },
+          { lat: 48.1804, lng: 16.3156, name: '美泉發源地' },
+          { lat: 48.1793, lng: 16.3178, name: '方尖碑噴泉' },
+          { lat: 48.1843, lng: 16.3193, name: 'Meidlinger Tor' }
+        ];
+        L.polyline(parkLoop.map(p => [p.lat, p.lng]), {
+          color: '#A98344', weight: 3.2, opacity: 0.9, dashArray: '4, 6'
+        }).addTo(layerGroup);
+        [parkLoop[2], parkLoop[4], parkLoop[5], parkLoop[6]].forEach(p => {
+          L.circleMarker([p.lat, p.lng], {
+            radius: 5, color: '#FAF7F1', weight: 1.5, fillColor: '#A98344', fillOpacity: 0.95
+          }).bindTooltip(p.name, { permanent: true, direction: 'right', offset: [6, 0], className: 'park-mini-tip' }).addTo(layerGroup);
+        });
+      }
+
       const fitStops = subsetIds ? allStops.filter(s => subsetIds.includes(s.id)) : allStops;
       const bounds = L.latLngBounds(fitStops.map(s => [s.lat, s.lng]));
       map.fitBounds(bounds, { padding: [30, 30], maxZoom: 15 });
@@ -4917,7 +5031,7 @@
       const results = [];
       DAYS_DATA.forEach(d => {
         d.stops.forEach(s => {
-          const storyTxt = s.story ? (s.story.title + ' ' + s.story.history + ' ' + s.story.highlights + ' ' + s.story.parentLine) : '';
+          const storyTxt = s.story ? (s.story.title + ' ' + s.story.history + ' ' + (s.story.architecture || '') + ' ' + (s.story.synopsis || '') + ' ' + s.story.highlights + ' ' + s.story.parentLine) : '';
           const hay = (s.title + ' ' + (s.note || '') + ' ' + storyTxt + ' ' + (s.proTip || '') + ' ' + (s.seniorTip || '') + ' ' + (s.wcTip || '') + ' ' + (s.connector || '')).toLowerCase();
           if (hay.includes(q)) {
             results.push({
