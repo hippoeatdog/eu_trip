@@ -22,14 +22,15 @@
 
 1. **維也納（12/18 – 12/22，4 晚）**：[Airbnb - Humboldtgasse 25, 1100 Wien](https://www.google.com/maps/search/?api=1&query=Humboldtgasse+25,+1100+Wien)
    * 維也納中央車站（Wien Hbf.）南側步行約 6–8 分鐘；**極大優勢**：奧地利週日一般超市全關，但車站內的 **INTERSPAR 超市每日 06:00–23:00 營業（含週日！）**。
-   * ⚠️ **Day 1 行李提醒**：Airbnb 多無前台，務必出發前先詢問房東 09:45 能否提前放行李；若不行，**直接寄放於 Wien Hbf. 車站大型寄物櫃（約 €3.5–€4.5/櫃）**，免去拖行李來回白跑一趟！
+   * ⚠️ **Day 1 行李規則（確定不可提前放 Airbnb！）**：抵達 Wien Hbf. 後**直接將大行李寄放於 Wien Hbf. 車站地下層大型寄物櫃（約 €3.5–€4.5/櫃）**，免去拖行李來回白跑一趟！下午 14:30 回車站領行李再步行 6–8 分鐘辦理入住！
 2. **布達佩斯（12/22 – 12/26，4 晚）**：[Airbnb - Wesselényi utca 8, 1077 Budapest](https://www.google.com/maps/search/?api=1&query=Wesselenyi+utca+8,+1077+Budapest)
-   * 猶太區核心，近 Astoria 站、猶太會堂與 SPAR 超市；⚠️ **12/22 抵達東站後切勿搭地鐵至 Astoria（無電梯至路面，全是超陡電扶梯＋樓梯），強烈建議直接叫 Bolt 計程車（約 8–10 分鐘，全車約 2,200–2,800 HUF ≈ 台幣 $200）直達門口！**
+   * 猶太區核心，近 Astoria 站、猶太會堂與 SPAR 超市；⚠️ **確定不可提前寄放行李，14:00 準時開始 Check-in！** 12/22 抵達東站買好 BKK 票卡後，切勿搭無電梯地鐵至 Astoria，**直接叫 Bolt 計程車（約 8–10 分鐘、台幣 \$200）直達民宿旁餐廳吃 13:15 熱午餐，14:00 準時進房最零折返！**
 3. **布達佩斯（12/26 – 12/27，1 晚）**：[Moxy Budapest Downtown](https://www.google.com/maps/search/?api=1&query=Moxy+Budapest+Downtown)（地址：`Kazinczy utca 48, 1075 Budapest`）
    * 距前一站 Airbnb 步行約 **6–8 分鐘（約 550 公尺）**，24 小時櫃台可隨時寄放行李、空間新潮有暖氣，退房日整理戰利品超安心。
 
 ### 已固定／已預訂行程總覽
 
+* **12/19（六）12:30**：維也納 [Plachutta Wollzeile](https://www.google.com/maps/search/?api=1&query=Plachutta+Wollzeile+Wien) 皇室清燉牛肉鍋午餐（**⚠️ 已訂位並付訂金，務必準時到場！**）
 * **12/21（一）18:45**：維也納 [薩爾姆釀造啤酒餐廳（Salm Bräu）](https://www.google.com/maps/search/?api=1&query=Salm+Brau+Rennweg+8+Wien) 晚餐（已訂位）
 * **12/22（二）09:40 – 12:35**：ÖBB 火車 `RJX 269`（[Wien Hbf.](https://www.google.com/maps/search/?api=1&query=Wien+Hauptbahnhof) ➔ [Budapest Keleti](https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+palyaudvar)，已購票）
 * **12/22（二）18:00**：[匈牙利國家歌劇院](https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest)《胡桃鉗》芭蕾舞劇（14 排，已訂票）
@@ -153,12 +154,12 @@
 > 🩺 **今日體力調節策略**：剛下 16.5 小時紅眼班機，**絕不趕場！** 行李優先寄放中央車站省力、14:30 就讓父母進房躺平補眠 2 小時，晚上吃熱騰騰的越南牛肉河粉暖胃最解鄉愁與時差！
 
 * **08:20** 抵達 [維也納國際機場](https://www.google.com/maps/search/?api=1&query=Vienna+International+Airport) ➔ 入境領行李（約 45–60 分）➔ 買「7 天維也納交通卡」＋「€2.30 機場延伸票」➔ 搭 **ÖBB Railjet** 15 分鐘直達 [Wien Hbf.](https://www.google.com/maps/search/?api=1&query=Wien+Hauptbahnhof)。
-* **09:45 行李安置**：若房東確認可提前寄放，步行 6–8 分至 [Humboldtgasse 25](https://www.google.com/maps/search/?api=1&query=Humboldtgasse+25,+1100+Wien)；**若不行，直接寄放 Wien Hbf. 地下層大型行李寄物櫃（免拖行李來回走）**。
+* **09:45 行李直接寄放 Wien Hbf. 寄物櫃**：因維也納 Airbnb **確定不可提前寄放行李**，抵站後直接寄放 **Wien Hbf. 地下層大型寄物櫃（約 €3.5–€4.5/櫃）**，零折返最省力！
 * **10:30 舊城區悠閒散步＆聖史蒂芬市集**：
   * 從中央車站搭 **地鐵 U1（紅線）** 僅 3 站（6 分鐘）直達 `Stephansplatz` 站（出口有電梯）。
   * 參觀 [聖史蒂芬大教堂](https://www.google.com/maps/search/?api=1&query=St.+Stephen's+Cathedral+Vienna)（免費區參觀），11:00 逛教堂旁 [Stephansplatz 聖誕市集](https://www.google.com/maps/search/?api=1&query=Stephansplatz+Christmas+Market+Vienna)（幫爸媽點杯熱果茶 Kinderpunsch 暖手）。
-  * **🧸 Jellycat 尋寶 1**：順逛旁邊步行 2 分鐘的 [Steffl Kaufhaus 百貨](https://www.google.com/maps/search/?api=1&query=Steffl+Kaufhaus+Karntner+Str+19+Wien)（順便使用百貨乾淨暖氣廁所！）與巷內 [Aichinger, Bernhard & Comp](https://www.google.com/maps/search/?api=1&query=Aichinger+Bernhard+Weihburggasse+16+Wien)。
-* **12:30 舊城區名店輕食午餐＆甜點**：
+  * **🧸 Jellycat 尋寶 1（快閃 30 分鐘內搞定！）**：順逛旁邊步行 2 分鐘的 [Steffl Kaufhaus 百貨](https://www.google.com/maps/search/?api=1&query=Steffl+Kaufhaus+Karntner+Str+19+Wien)（順便使用百貨乾淨暖氣廁所！）與巷內 [Aichinger, Bernhard & Comp](https://www.google.com/maps/search/?api=1&query=Aichinger+Bernhard+Weihburggasse+16+Wien)。
+* **12:05 舊城區名店輕食午餐＆甜點**：
   * [Buffet Trzesniewski](https://www.google.com/maps/search/?api=1&query=Buffet+Trzesniewski+Dorotheergasse+1+Wien) 經典塗醬小麵包（多種口味點 4–6 片分食）＋轉角 [Brioche und Brösel](https://www.google.com/maps/search/?api=1&query=Brioche+und+Brosel+Wien) 合吃酥炸肉排漢堡。
   * 對面 [德梅爾咖啡店（Demel）](https://www.google.com/maps/search/?api=1&query=Cafe+Demel+Kohlmarkt+14+Wien) 外帶窗口刷卡買熱騰騰的**皇帝煎餅（Kaiserschmarrn）**（僅收刷卡），若有座位也可入內喝杯熱維也納咖啡＋蘋果派讓父母坐著休息。
 * **14:30 返回 Airbnb 辦理 Check-in 與補眠（超重要！）**：搭 U1 回中央車站（若有寄物櫃順便取行李）➔ 進房 [Humboldtgasse 25](https://www.google.com/maps/search/?api=1&query=Humboldtgasse+25,+1100+Wien) 洗臉換厚衣，**讓父母徹底平躺小睡 2 小時恢復體力**。
@@ -182,16 +183,17 @@
   * 順路於 `Schottentor` 公園拍隔壁 99 公尺純白哥德雙塔**沃蒂夫教堂外觀**（純拍外觀、**不入內看付費燈光秀**，白天拍純白尖塔反而最清楚壯觀！）。
 * **10:00 老維也納傳統市集**：平路步行 6 分鐘至 [弗雷永廣場（Freyung）](https://www.google.com/maps/search/?api=1&query=Altwiener+Christkindlmarkt+Freyung+Wien) 逛 1772 年老市集（10:00 剛開市人潮最少、工藝品最精緻）。
 * **11:45 準時卡位：[安可鐘（Ankeruhr）](https://www.google.com/maps/search/?api=1&query=Ankeruhr+Hoher+Markt+Wien) 12:00 整點音樂表演**：步行 8 分鐘至 Hoher Markt 廣場，11:50 前站在橋下視野佳處，欣賞 12 位歷史人物銅像伴隨管風琴登場（約 12 分鐘）。
-* **12:20 舊城區午餐**：周邊享用維也納傳統午餐（推薦 [Figlmüller Bäckerstraße](https://www.google.com/maps/search/?api=1&query=Figlmuller+Backerstrasse+Wien) 百年炸豬排［須預約］，或免排隊的 [Café Diglas](https://www.google.com/maps/search/?api=1&query=Cafe+Diglas+Wollzeile+Wien) / [Plachutta Wollzeile](https://www.google.com/maps/search/?api=1&query=Plachutta+Wollzeile+Wien) 皇室清燉牛肉湯 Tafelspitz——清湯牛肉超受台灣父母歡迎！）。
-* **13:45 [奧地利國家圖書館（Prunksaal）](https://www.google.com/maps/search/?api=1&query=Austrian+National+Library+State+Hall+Wien)**（週六 10:00–18:00）：欣賞全球最美巴洛克皇家圖書大廳（全室內暖氣，步行輕鬆，參觀約 45 分鐘）。
-* **14:45 經典咖啡午茶歇腳（坐滿 1 小時養足體力！）**：
+* **12:30 🥩 已訂位＆已付訂金必去午餐：[Plachutta Wollzeile](https://www.google.com/maps/search/?api=1&query=Plachutta+Wollzeile+Wien)**（⚠️ **已付訂金，12:12 看完安可鐘立刻步行 6 分鐘準時報到！**）：
+  * 維也納最傳奇的皇室清燉牛肉鍋（Tafelspitz）名店，滾燙清甜的牛骨高湯配嫩牛肉與蘋果辣根醬，超受台灣父母歡迎！
+* **14:00 [奧地利國家圖書館（Prunksaal）](https://www.google.com/maps/search/?api=1&query=Austrian+National+Library+State+Hall+Wien)**（週六 10:00–18:00）：欣賞全球最美巴洛克皇家圖書大廳（全室內暖氣，步行輕鬆，參觀約 45 分鐘）。
+* **15:00 經典咖啡午茶歇腳（坐滿 1 小時養足體力！）**：
   * 步行 5 分鐘至 [薩赫酒店（Café Sacher）](https://www.google.com/maps/search/?api=1&query=Cafe+Sacher+Wien) 品嚐正宗薩赫蛋糕（⚠️ **週六無預約排隊常達 45–90 分鐘！若未訂到位，切勿讓爸媽站冷風排隊**，可直接去側門外帶店買盒裝蛋糕，並改去正對面的百年 [Café Mozart](https://www.google.com/maps/search/?api=1&query=Cafe+Mozart+Vienna) 或 [Gerstner K.u.K. Hofzuckerbäcker](https://www.google.com/maps/search/?api=1&query=Gerstner+Karntner+Strasse+Wien) 華麗二樓坐沙發喝咖啡！）。
   * 順吃歌劇院旁知名 [Bitzinger 街頭烤香腸（Würstelstand）](https://www.google.com/maps/search/?api=1&query=Bitzinger+Wurstelstand+Albertina+Wien) 起司香腸（Käsekrainer）合吃解饞。
-* **16:15 🧸 Jellycat 尋寶 2 & 3**：薩赫酒店步行 2 分鐘即達 [Mimi Baby & Junior](https://www.google.com/maps/search/?api=1&query=Mimi+Baby+Junior+Krugerstrasse+10+Wien)（週六開至 17:00）；再搭 Tram 49 一站至 [Herr und Frau Klein](https://www.google.com/maps/search/?api=1&query=Herr+und+Frau+Klein+Kirchengasse+7+Wien)（週六開至 18:00，由原 Day 1 移至此，從容不趕關門！）。
-* **17:45 [市政廳廣場聖誕市集（Rathausplatz）](https://www.google.com/maps/search/?api=1&query=Vienna+Christmas+World+Rathausplatz)**：搭 Tram 1 / D 直達 `Rathausplatz/Burgtheater`，悠閒欣賞全維也納最大聖誕樹、公園愛心樹（Herzerlbaum）燈海與溜冰場、收藏 2026 年度彩繪瓷杯，不用趕 20:00 進無暖氣教堂！
-* **19:15 市政廳周邊暖心晚餐 ➔ 早點返房休息**：
-  * 逛完市集就近於百年名店 [**Café Landtmann**](https://www.google.com/maps/search/?api=1&query=Cafe+Landtmann+Vienna)（佛洛伊德最愛、暖氣舒適）或道地高 CP 值 [**Centimeter am Rathaus**](https://www.google.com/maps/search/?api=1&query=Centimeter+Lenaugasse+Wien) 享用維也納熱湯與晚餐。
-  * **20:30** 搭 **Tram D 直達中央車站** 回民宿泡澡早睡，養足精神迎接明日美泉宮！
+* **16:15 🧸 Jellycat 尋寶 2 & 3（30 分鐘內快閃逛完！）**：薩赫酒店步行 2 分鐘即達 [Mimi Baby & Junior](https://www.google.com/maps/search/?api=1&query=Mimi+Baby+Junior+Krugerstrasse+10+Wien)（週六開至 17:00）；再搭 Tram 49 一站至 [Herr und Frau Klein](https://www.google.com/maps/search/?api=1&query=Herr+und+Frau+Klein+Kirchengasse+7+Wien)（週六開至 18:00，快閃掃貨超有效率！）。
+* **17:15 [市政廳廣場聖誕市集（Rathausplatz）](https://www.google.com/maps/search/?api=1&query=Vienna+Christmas+World+Rathausplatz)**：提早於藍調時段搭 Tram 1 / D 直達 `Rathausplatz/Burgtheater`，悠閒欣賞全維也納最大聖誕樹、公園愛心樹（Herzerlbaum）燈海與溜冰場、收藏 2026 年度彩繪瓷杯！
+* **18:45 維也納國民平價美食晚餐（Leberkäse / Schnitzel Burger）➔ 早點返房休息**：
+  * 避開高價觀光雷店，改吃維也納在地人最愛的平價連鎖美食：**[Leberkäse-Pepi](https://www.google.com/maps/search/?api=1&query=Leberkase-Pepi+Wien)** 現切熱騰騰起司／辣椒厚肉糕堡（Leberkäse Semmel，約 €4–€6！）、或 **Schnitzel Burger / 酥炸豬排堡（Schnitzelsemmel）** 配市集熱湯，好吃省錢又道地！
+  * **20:00** 搭 **Tram D 直達中央車站** 回民宿泡澡早睡，養足精神迎接明日美泉宮！
 
 ---
 
@@ -261,10 +263,10 @@
 > 2. **補齊午餐與散場輕晚餐**：原行程漏排午晚餐，避免爸媽在 2.5 小時芭蕾舞劇中餓肚子！
 
 * **07:30 起床整裝 ➔ 08:45** 退房步行至 [Wien Hbf.](https://www.google.com/maps/search/?api=1&query=Wien+Hauptbahnhof)（車站內麵包店買三明治、熱咖啡與水果帶上火車當早午餐點心！）➔ 搭乘已預訂的 **ÖBB RJX 269（09:40 – 12:35）** 前往 [布達佩斯東站 Budapest-Keleti](https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+palyaudvar)。
-* **12:45 購買 BKK 交通票卡 ➔ Bolt 直達民宿放行李**：
+* **12:45 購買 BKK 交通票卡 ➔ Bolt 直達民宿旁吃熱午餐（14:00 才可入住、不能提前放行李！）**：
   * 下車先於東站紫色 **BKK 自動售票機** 刷卡買齊所有紙本票卡：**3 張 72h 卡（5,750 HUF×3）＋ 3 張 24h 卡（2,750 HUF×3，12/26 用）＋ 1 組 10 次券（4,500 HUF）**（注意 72h 卡設定 12/22 13:30 生效，24h 卡設定 **12/26 09:15** 生效，可用到 12/27 09:15！）。
-  * 直接叫 **Bolt 計程車** 10 分鐘直達 [Wesselényi utca 8](https://www.google.com/maps/search/?api=1&query=Wesselenyi+utca+8,+1077+Budapest) 放行李／辦理入住（確認 Airbnb 提前放行李時間，若 15:00 才進房可先於周邊寄存或寄放合作點）。
-* **13:30 猶太區熱騰騰午餐**：在民宿周邊輕鬆吃熱食補體力（推薦步行 3 分鐘的平價匈牙利家常菜 [**Drum Cafe Langosh & Gulash Bar**](https://www.google.com/maps/search/?api=1&query=Drum+Cafe+Budapest) 或 [**Gettó Gulyás**](https://www.google.com/maps/search/?api=1&query=Getto+Gulyas+Budapest)，喝碗熱呼呼匈牙利牛肉湯 Gulyás 暖胃！）。
+  * 因布達佩斯 Airbnb **確定不能提前放行李且 14:00 開始 Check-in**，直接叫 **Bolt 計程車** 10 分鐘直達 `Wesselényi utca 8` 旁步行 2 分鐘的 [**Drum Cafe Langosh & Gulash Bar**](https://www.google.com/maps/search/?api=1&query=Drum+Cafe+Budapest)（或 [**Gettó Gulyás**](https://www.google.com/maps/search/?api=1&query=Getto+Gulyas+Budapest)）吃 **13:15 熱騰騰匈牙利牛肉湯午餐**（行李放座位旁），吃飽走 2 分鐘剛好 **14:00 準時進房**，零寄物費、零折返！
+* **14:00 準時辦理 Airbnb Check-in**：進入 [Wesselényi utca 8](https://www.google.com/maps/search/?api=1&query=Wesselenyi+utca+8,+1077+Budapest) 放行李、上廁所稍作梳洗整理！
 * **15:00 華麗宮殿下午茶（純拍照＋喝咖啡休息）**：步行 6 分鐘至 [Párisi Udvar Hotel Budapest（凱悅臻選飯店）](https://www.google.com/maps/search/?api=1&query=Parisi+Udvar+Hotel+Budapest) 一樓咖啡廳，在金碧輝煌的六角彩色玻璃穹頂下喝咖啡歇腳、拍網美全家福（回民宿稍作梳洗換上 Smart Casual 服裝，厚大衣可寄放歌劇院衣帽間）。
 * **17:20 提前抵達 [匈牙利國家歌劇院](https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest)**（搭地鐵 M1 或步行 12 分鐘）：
   * 提早入場欣賞華麗金箔大廳與寄放外套，**18:00 準時欣賞聖誕經典《胡桃鉗》芭蕾舞劇**（14 排黃金視角，約 20:30 散場；中場休息可至陽台吧台喝飲料伸展筋骨）。
@@ -428,4 +430,4 @@
    * **Day 2 下午 Café Sacher** 訂位（聖誕前黃金週六無預約必排 1 小時；若訂不到直接採用 Café Mozart / Gerstner 備案）。
    * **Day 8 12/25 確認 Bors GasztroBár 聖誕午餐公告**（12/25 晚餐已改民宿自煮免訂位，記得 12/23 超市買齊 12/24＆12/25 兩晚食材！）。
    * **Day 10 12:50 Menza 午餐訂位**（李斯特廣場人氣名店，週日先訂好免等！New York Café 08:30 現場候位免預約）。
-   * **兩間 Airbnb 提前寄放行李確認**：發訊確認 12/18 09:45（維也納）與 12/22 13:00（布達佩斯）能否提前放行李。
+   * **兩間 Airbnb 大門自助密碼與入住指南確認**：出發前收妥維也納與布達佩斯（14:00 Check-in）自助密碼並截圖存進離線憑證庫（兩間皆確定無法提前寄放行李，已規劃車站寄物櫃＆先吃午餐完美銜接）。
