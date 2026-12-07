@@ -7,6 +7,8 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>2026 奧匈斯聖誕慢活十日深度行程手冊｜3 人家庭版</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <style>
     :root {
       /* Editorial Central European Christmas Palette (Matches Uploaded Reference) */
@@ -1471,6 +1473,218 @@
       border: 2px solid #C6A468;
     }
     .lightbox-svg-stage svg { width: 170px; height: 185px; display: block; margin: 0 auto; }
+
+    /* ==================== DAILY INTERACTIVE ROUTE MAP ==================== */
+    .day-map-card {
+      background: var(--surface-pure);
+      border: 1px solid var(--gold-bright);
+      border-radius: var(--radius);
+      padding: 13px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow);
+    }
+    .day-map-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .day-map-title {
+      font-family: var(--font-serif);
+      font-size: 1em;
+      font-weight: 800;
+      color: var(--text);
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .day-map-canvas {
+      width: 100%;
+      height: 290px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border-strong);
+      overflow: hidden;
+      background: var(--surface-alt);
+      position: relative;
+      z-index: 1;
+    }
+    .map-preset-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .map-preset-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.77em;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+    .map-preset-btn.active {
+      background: #18352B;
+      color: #FAF6EE;
+      border-color: #18352B;
+    }
+    [data-theme="dark"] .map-preset-btn.active {
+      background: #C6A468;
+      color: #12241D;
+      border-color: #DFC798;
+    }
+    .map-legend-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+      font-size: 0.75em;
+      color: var(--text-secondary);
+    }
+    .map-legend-items {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .map-legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 3px;
+      vertical-align: middle;
+    }
+    .map-stop-pills {
+      display: flex;
+      gap: 5px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-top: 8px;
+      padding-bottom: 2px;
+    }
+    .map-stop-pills::-webkit-scrollbar { display: none; }
+    .map-stop-pill {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 0.76em;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.14s, border-color 0.14s;
+    }
+    .map-stop-pill:active, .map-stop-pill.active-pill {
+      background: var(--gold-soft);
+      border-color: var(--gold-bright);
+    }
+    .map-pill-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      color: #FFF;
+      font-size: 10.5px;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .map-num-pin {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      color: #FAF7F1;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #FAF7F1;
+      box-shadow: 0 2px 7px rgba(15, 30, 24, 0.45);
+      line-height: 1;
+    }
+    .map-dir-arrow {
+      font-size: 11px;
+      font-weight: 900;
+      color: #6D222D;
+      text-shadow: 0 0 3px #FAF7F1, 0 0 3px #FAF7F1;
+      line-height: 1;
+      pointer-events: none;
+    }
+    [data-theme="dark"] .map-dir-arrow {
+      color: #E6CA94;
+      text-shadow: 0 0 3px #10201B, 0 0 3px #10201B;
+    }
+    [data-theme="dark"] .leaflet-tile-pane {
+      filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(88%) saturate(85%);
+    }
+    .leaflet-tile-pane {
+      filter: sepia(12%) saturate(92%) contrast(98%);
+    }
+    .leaflet-popup-content-wrapper {
+      background: #FAF7F1 !important;
+      color: #18352B !important;
+      border: 1.5px solid #C6A468 !important;
+      border-radius: 11px !important;
+      box-shadow: 0 6px 20px rgba(24, 53, 43, 0.25) !important;
+    }
+    .leaflet-popup-tip { background: #FAF7F1 !important; }
+    .leaflet-popup-content {
+      margin: 9px 11px !important;
+      font-family: var(--font-sans) !important;
+      font-size: 12.5px !important;
+      line-height: 1.45 !important;
+      min-width: 175px;
+    }
+    .map-pop-actions {
+      display: flex;
+      gap: 5px;
+      margin-top: 7px;
+      flex-wrap: wrap;
+    }
+    .map-pop-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid #C9BA9F;
+      background: #F3EDE2;
+      color: #18352B !important;
+    }
+    .map-pop-btn.primary {
+      background: #18352B;
+      color: #FAF6EE !important;
+      border-color: #18352B;
+    }
+    #mapFullscreenCanvas {
+      width: 100%;
+      height: 68vh;
+      min-height: 360px;
+      border-radius: 11px;
+      border: 1.5px solid var(--gold-bright);
+      overflow: hidden;
+      z-index: 1;
+    }
   </style>
 </head>
 <body>
@@ -1563,6 +1777,18 @@
           </div>
         </div>
         <div class="overview-grid" id="overviewGrid"></div>
+        <details class="transit-summary" style="margin-top:11px;margin-bottom:0;" ontoggle="if(this.open) initOverviewMap()">
+          <summary>
+            <span>🗺️ 三國跨城十日總覽地圖（維也納 ↔ 斯洛伐克 ➔ 布達佩斯）</span>
+            <span class="summary-chevron">▼</span>
+          </summary>
+          <div style="padding:10px 12px 12px;border-top:1px solid var(--border);">
+            <div id="overviewMapCanvas" class="day-map-canvas" style="height:230px;"></div>
+            <div style="font-size:0.78em;color:var(--text-secondary);margin-top:7px;">
+              💡 點上方任一天數卡片（D01–D10）即可查看<strong>該日每一個景點的詳細街區編號路線圖</strong>與一鍵 Google Maps 導航！
+            </div>
+          </div>
+        </details>
       </div>
 
       <!-- Flights -->
@@ -2306,6 +2532,19 @@
         <div style="font-size:13px;color:#E5DFD3;line-height:1.5;margin:8px 0 12px;" id="lbCaption">--</div>
         <button class="btn btn-gold" type="button" onclick="closeModal('photoLightboxModal')" style="width:100%;">✕ 關閉大圖</button>
       </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: FULLSCREEN ROUTE MAP ==================== -->
+  <div class="modal-backdrop" id="mapFullscreenModal" onclick="closeModalOnBackdrop(event, 'mapFullscreenModal')">
+    <div class="modal-card" style="max-width:680px;padding:13px;">
+      <div class="card-header" style="margin-bottom:8px;">
+        <h3 class="card-title" id="fsMapTitle">🗺️ 當日路線全螢幕地圖</h3>
+        <button class="btn btn-outline btn-sm" type="button" onclick="closeModal('mapFullscreenModal')">✕ 關閉</button>
+      </div>
+      <div class="map-preset-bar" id="fsMapPresets"></div>
+      <div id="mapFullscreenCanvas"></div>
+      <div class="map-stop-pills" id="fsMapPills"></div>
     </div>
   </div>
 
@@ -3945,6 +4184,28 @@
 
             <div class="route-strip">${routeHtml}</div>
 
+            <div class="day-map-card">
+              <div class="day-map-head">
+                <h3 class="day-map-title">🗺️ Day ${d.num} 地圖路線圖</h3>
+                <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                  <button class="btn btn-gold btn-sm" type="button" onclick="openFullscreenMap('${d.key}')">⛶ 放大全螢幕</button>
+                  <a class="btn btn-outline btn-sm" href="${buildGoogleMapsDayRouteUrl(d.key)}" target="_blank" rel="noopener">🧭 Google 路線</a>
+                </div>
+              </div>
+              <div class="map-preset-bar" id="map-presets-${d.key}"></div>
+              <div class="day-map-canvas" id="map-canvas-${d.key}"></div>
+              <div class="map-legend-row">
+                <div class="map-legend-items">
+                  <span><span class="map-legend-dot" style="background:#6D222D;"></span>景點市集</span>
+                  <span><span class="map-legend-dot" style="background:#A98344;"></span>美食午茶</span>
+                  <span><span class="map-legend-dot" style="background:#5E437A;"></span>購物採買</span>
+                  <span><span class="map-legend-dot" style="background:#18352B;"></span>交通住宿</span>
+                </div>
+                <span style="font-size:0.95em;">實線步行 · 虛線搭車</span>
+              </div>
+              <div class="map-stop-pills" id="map-pills-${d.key}"></div>
+            </div>
+
             ${d.alert ? `<div class="alert-box" style="margin-top:0;margin-bottom:12px;">${d.alert}</div>` : ''}
 
             <div class="card">
@@ -4164,6 +4425,453 @@
       `).join('');
     }
 
+    /* ==================== DAILY INTERACTIVE ROUTE MAPS (EXACT GPS FOR ALL 70 STOPS) ==================== */
+    const STOP_COORDS = {
+      // Day 1: Vienna Arrival
+      'd1-1': { lat: 48.11030, lng: 16.56970, short: 'VIE 機場', mode: 'transit' },
+      'd1-2': { lat: 48.18510, lng: 16.37640, short: 'Wien Hbf 寄物', mode: 'transit' },
+      'd1-3': { lat: 48.20850, lng: 16.37310, short: '聖史蒂芬教堂', mode: 'walk' },
+      'd1-4': { lat: 48.20630, lng: 16.37170, short: 'Steffl Jellycat', mode: 'walk' },
+      'd1-5': { lat: 48.20860, lng: 16.36720, short: 'Demel 皇帝煎餅', mode: 'transit' },
+      'd1-6': { lat: 48.17985, lng: 16.37788, short: '維也納 Airbnb', mode: 'transit' },
+      'd1-7': { lat: 48.20126, lng: 16.36861, short: 'Viet Thao 河粉', mode: 'walk' },
+      'd1-8': { lat: 48.20380, lng: 16.35780, short: '特蕾莎＆Spittelberg', mode: 'walk' },
+
+      // Day 2: Classic Vienna
+      'd2-1': { lat: 48.21320, lng: 16.36000, short: '維也納大學/雙塔', mode: 'walk' },
+      'd2-2': { lat: 48.21170, lng: 16.36560, short: '弗雷永老市集', mode: 'walk' },
+      'd2-3': { lat: 48.21080, lng: 16.37410, short: '安可鐘 12:00', mode: 'walk' },
+      'd2-4': { lat: 48.20755, lng: 16.37876, short: 'Plachutta 牛肉鍋', mode: 'walk' },
+      'd2-5': { lat: 48.20610, lng: 16.36660, short: '國家圖書館', mode: 'walk' },
+      'd2-6': { lat: 48.20390, lng: 16.36940, short: '薩赫午茶/香腸', mode: 'walk' },
+      'd2-7': { lat: 48.20360, lng: 16.37200, short: 'Jellycat 雙店', mode: 'transit' },
+      'd2-8': { lat: 48.21080, lng: 16.35780, short: '市政廳愛心樹', mode: 'transit' },
+      'd2-9': { lat: 48.20150, lng: 16.36710, short: 'Leberkäse 晚餐', mode: 'transit' },
+
+      // Day 3: Schönbrunn & Karlskirche
+      'd3-1': { lat: 48.18580, lng: 16.31350, short: '美泉宮報到', mode: 'walk' },
+      'd3-2': { lat: 48.18450, lng: 16.31220, short: '美泉宮 40 廳堂', mode: 'walk' },
+      'd3-3': { lat: 48.17780, lng: 16.30780, short: '凱旋門全景', mode: 'walk' },
+      'd3-4': { lat: 48.18530, lng: 16.31200, short: '美泉宮市集', mode: 'transit' },
+      'd3-5': { lat: 48.19830, lng: 16.37180, short: '卡爾教堂＆市集', mode: 'walk' },
+      'd3-6': { lat: 48.20100, lng: 16.36770, short: 'Café Museum/回房', mode: 'transit' },
+      'd3-7': { lat: 48.18460, lng: 16.31830, short: '5,000 朵玫瑰秀', mode: 'transit' },
+      'd3-8': { lat: 48.18510, lng: 16.37640, short: '中央車站週日超市', mode: 'walk' },
+
+      // Day 4: Bratislava & Belvedere / Salm Bräu
+      'd4-1': { lat: 48.18510, lng: 16.37640, short: 'Wien Hbf 出發', mode: 'transit' },
+      'd4-2': { lat: 48.14210, lng: 17.10000, short: '布拉提斯拉瓦城堡', mode: 'walk' },
+      'd4-3': { lat: 48.14270, lng: 17.10910, short: '老城＆守望者', mode: 'walk' },
+      'd4-4': { lat: 48.14350, lng: 17.10860, short: '老城廣場市集', mode: 'walk' },
+      'd4-5': { lat: 48.14340, lng: 17.11690, short: '藍色教堂', mode: 'transit' },
+      'd4-6': { lat: 48.19150, lng: 16.38090, short: '上美景宮聖誕村', mode: 'walk' },
+      'd4-7': { lat: 48.19650, lng: 16.38030, short: 'Salm Bräu 豬肋排', mode: 'walk' },
+
+      // Day 5: Vienna -> Budapest & Nutcracker
+      'd5-1': { lat: 48.18510, lng: 16.37640, short: 'Wien Hbf RJX269', mode: 'transit' },
+      'd5-2': { lat: 47.49790, lng: 19.05950, short: 'Drum Cafe 午餐', mode: 'walk' },
+      'd5-3': { lat: 47.49695, lng: 19.06063, short: '布達佩斯 Airbnb', mode: 'walk' },
+      'd5-4': { lat: 47.49300, lng: 19.05480, short: 'Párisi Udvar', mode: 'walk' },
+      'd5-5': { lat: 47.50270, lng: 19.05830, short: '國家歌劇院胡桃鉗', mode: 'walk' },
+      'd5-6': { lat: 47.50090, lng: 19.05400, short: '聖殿市集光雕', mode: 'walk' },
+
+      // Day 6: Buda Castle Hill & Markets
+      'd6-1': { lat: 47.50220, lng: 19.03480, short: '漁人堡＆馬加什', mode: 'walk' },
+      'd6-2': { lat: 47.49660, lng: 19.03320, short: 'Déryné 麵包', mode: 'walk' },
+      'd6-3': { lat: 47.49810, lng: 19.03230, short: 'Csészényi 咖啡', mode: 'transit' },
+      'd6-4': { lat: 47.50741, lng: 19.03386, short: 'Róma Ételbár', mode: 'transit' },
+      'd6-5': { lat: 47.50533, lng: 19.06660, short: 'Best Lángos', mode: 'transit' },
+      'd6-6': { lat: 47.49570, lng: 19.05820, short: 'SPAR 兩晚採買', mode: 'walk' },
+      'd6-7': { lat: 47.49670, lng: 19.05070, short: 'Odu＆弗洛斯馬提', mode: 'walk' },
+
+      // Day 7: Christmas Eve Markets & Tram 2
+      'd7-1': { lat: 47.49695, lng: 19.06063, short: 'Airbnb 早餐', mode: 'transit' },
+      'd7-2': { lat: 47.51770, lng: 19.06040, short: 'Lehel 菜市場', mode: 'transit' },
+      'd7-3': { lat: 47.48700, lng: 19.05840, short: '中央市場＆自由橋', mode: 'transit' },
+      'd7-4': { lat: 47.49580, lng: 19.04880, short: '2 號多瑙河電車', mode: 'walk' },
+      'd7-5': { lat: 47.49695, lng: 19.06063, short: '平安夜自煮大餐', mode: 'walk' },
+
+      // Day 8: Christmas Day Heroes Sq & Danube Cruise
+      'd8-1': { lat: 47.49695, lng: 19.06063, short: 'Airbnb 聖誕早餐', mode: 'transit' },
+      'd8-2': { lat: 47.51490, lng: 19.07780, short: '英雄廣場＆公園', mode: 'transit' },
+      'd8-3': { lat: 47.49660, lng: 19.06370, short: 'Bors 午餐/回房', mode: 'walk' },
+      'd8-4': { lat: 47.49580, lng: 19.04780, short: '16:20 藍調遊船', mode: 'walk' },
+      'd8-5': { lat: 47.50090, lng: 19.05400, short: '聖殿戶外光雕', mode: 'walk' },
+      'd8-6': { lat: 47.49695, lng: 19.06063, short: '聖誕自煮晚餐', mode: 'walk' },
+
+      // Day 9: Boxing Day Moxy, Parliament, Basilica, Gellért Hill, Kiskakukk
+      'd9-1': { lat: 47.49925, lng: 19.06070, short: '換宿 Moxy', mode: 'transit' },
+      'd9-2': { lat: 47.50710, lng: 19.04570, short: '國會＆河岸鐵鞋', mode: 'walk' },
+      'd9-3': { lat: 47.50420, lng: 19.05100, short: '聖殿周邊午餐', mode: 'walk' },
+      'd9-4': { lat: 47.50090, lng: 19.05400, short: '聖殿電梯登頂', mode: 'transit' },
+      'd9-5': { lat: 47.48670, lng: 19.04660, short: '蓋勒特山日落', mode: 'transit' },
+      'd9-6': { lat: 47.51551, lng: 19.04916, short: 'Kiskakukk 鴨腿', mode: 'transit' },
+
+      // Day 10: Route B Packed Finale -> BUD Airport
+      'd10-1': { lat: 47.49925, lng: 19.06070, short: 'Moxy 寄行李', mode: 'walk' },
+      'd10-2': { lat: 47.49865, lng: 19.07079, short: 'New York Café', mode: 'walk' },
+      'd10-3': { lat: 47.49700, lng: 19.06330, short: 'Szimpla 週日市集', mode: 'walk' },
+      'd10-4': { lat: 47.49590, lng: 19.06060, short: '菸草街會堂', mode: 'walk' },
+      'd10-5': { lat: 47.49660, lng: 19.03940, short: '鏈子橋＆布達皇宮', mode: 'transit' },
+      'd10-6': { lat: 47.50430, lng: 19.06420, short: '安德拉什＆Menza', mode: 'transit' },
+      'd10-7': { lat: 47.49800, lng: 19.05220, short: '瓦茨街最後掃貨', mode: 'transit' },
+      'd10-8': { lat: 47.43690, lng: 19.25560, short: 'BUD 機場 2B', mode: 'transit' }
+    };
+
+    const DAY_MAP_PRESETS = {
+      day1: [
+        { label: '🏙️ 維也納市區放大', ids: ['d1-2','d1-3','d1-4','d1-5','d1-6','d1-7','d1-8'] },
+        { label: '✈️ 含機場全路線', ids: null }
+      ],
+      day3: [
+        { label: '🗺️ 美泉宮↔市區全圖', ids: null },
+        { label: '🏰 美泉宮園區放大', ids: ['d3-1','d3-2','d3-3','d3-4','d3-7'] }
+      ],
+      day4: [
+        { label: '🇸🇰 布拉提斯拉瓦市區', ids: ['d4-2','d4-3','d4-4','d4-5'] },
+        { label: '🇦🇹 上美景宮＆晚餐', ids: ['d4-1','d4-6','d4-7'] },
+        { label: '🚄 維也納↔斯國全圖', ids: null }
+      ],
+      day5: [
+        { label: '🇭🇺 布達佩斯市區放大', ids: ['d5-2','d5-3','d5-4','d5-5','d5-6'] },
+        { label: '🚄 跨國火車全圖', ids: null }
+      ],
+      day6: [
+        { label: '🗺️ 布達＆佩斯全圖', ids: null },
+        { label: '🏰 布達山城放大', ids: ['d6-1','d6-2','d6-3','d6-4'] }
+      ],
+      day10: [
+        { label: '🇭🇺 布達佩斯市區滿載圖', ids: ['d10-1','d10-2','d10-3','d10-4','d10-5','d10-6','d10-7'] },
+        { label: '✈️ 含 BUD 機場全圖', ids: null }
+      ]
+    };
+
+    const MAP_CAT_COLORS = {
+      spot: '#6D222D',
+      food: '#A98344',
+      shop: '#5E437A',
+      transit: '#18352B'
+    };
+
+    const dayMapInstances = {};
+    let fsMapInstance = null;
+    let overviewMapInstance = null;
+
+    function getMapTileUrl() {
+      return 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+    }
+
+    function buildGoogleMapsDayRouteUrl(dayKey) {
+      const d = DAYS_DATA.find(x => x.key === dayKey);
+      if (!d) return 'https://www.google.com/maps';
+      // Pick core city stops (exclude distant cross-country / airport origin if too many)
+      const presets = DAY_MAP_PRESETS[dayKey];
+      const targetIds = (presets && presets[0].ids) ? presets[0].ids : d.stops.map(s => s.id);
+      const pts = targetIds.map(id => STOP_COORDS[id]).filter(Boolean);
+      if (pts.length < 2) return 'https://www.google.com/maps';
+      const fmt = p => `${p.lat.toFixed(5)},${p.lng.toFixed(5)}`;
+      const origin = fmt(pts[0]);
+      const destination = fmt(pts[pts.length - 1]);
+      const middle = pts.slice(1, -1).slice(0, 8).map(fmt).join('|');
+      return `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(destination)}${middle ? '&waypoints=' + encodeURIComponent(middle) : ''}&travelmode=transit`;
+    }
+
+    function haversineKm(a, b) {
+      const toRad = x => x * Math.PI / 180;
+      const dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
+      const s = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
+      return 6371 * 2 * Math.atan2(Math.sqrt(s), Math.sqrt(1 - s));
+    }
+
+    function renderOfflineSvgMap(container, d, subsetIds) {
+      const stops = d.stops
+        .map((s, idx) => ({ ...s, num: idx + 1, coord: STOP_COORDS[s.id] }))
+        .filter(s => s.coord && (!subsetIds || subsetIds.includes(s.id)));
+      if (!stops.length) return;
+      const lats = stops.map(s => s.coord.lat), lngs = stops.map(s => s.coord.lng);
+      const minLat = Math.min(...lats), maxLat = Math.max(...lats);
+      const minLng = Math.min(...lngs), maxLng = Math.max(...lngs);
+      const padLat = Math.max((maxLat - minLat) * 0.22, 0.004);
+      const padLng = Math.max((maxLng - minLng) * 0.22, 0.005);
+      const W = 400, H = 260;
+      const proj = c => {
+        const x = 32 + ((c.lng - (minLng - padLng)) / ((maxLng + padLng) - (minLng - padLng))) * (W - 64);
+        const y = H - 28 - ((c.lat - (minLat - padLat)) / ((maxLat + padLat) - (minLat - padLat))) * (H - 56);
+        return [x, y];
+      };
+      const pts = stops.map(s => ({ ...s, xy: proj(s.coord) }));
+      let lines = '';
+      for (let i = 0; i < pts.length - 1; i++) {
+        const [x1, y1] = pts[i].xy, [x2, y2] = pts[i + 1].xy;
+        const dashed = pts[i].coord.mode === 'transit' ? 'stroke-dasharray="6 5"' : '';
+        lines += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#6D222D" stroke-width="2.5" ${dashed} opacity="0.82"/>`;
+      }
+      const dots = pts.map(p => {
+        const [x, y] = p.xy;
+        const col = MAP_CAT_COLORS[p.cat] || '#18352B';
+        return `<g style="cursor:pointer" onclick="scrollToStopCard('${p.id}')">
+          <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11" fill="${col}" stroke="#FAF7F1" stroke-width="2"/>
+          <text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="middle" fill="#FAF7F1" font-size="10" font-weight="900">${p.num}</text>
+          <text x="${x.toFixed(1)}" y="${(y - 14).toFixed(1)}" text-anchor="middle" fill="#18352B" font-size="9.5" font-weight="800">${escapeHtml(p.coord.short)}</text>
+        </g>`;
+      }).join('');
+      container.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:100%;background:#F4EFE4;">
+        <text x="12" y="18" font-size="10" font-weight="800" fill="#A98344">OFFLINE ROUTE MAP · 離線向量路線圖</text>
+        ${lines}${dots}
+      </svg>`;
+    }
+
+    function scrollToStopCard(stopId) {
+      closeModal('mapFullscreenModal');
+      const el = document.getElementById('stop-' + stopId);
+      if (el) {
+        el.classList.remove('hidden-by-filter');
+        el.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
+        window.scrollTo({ left: 0 });
+        el.classList.add('pulse-focus');
+        setTimeout(() => el.classList.remove('pulse-focus'), 3000);
+      }
+    }
+
+    function populateMapInto(containerEl, d, presetIdx, existingRecord) {
+      const presets = DAY_MAP_PRESETS[d.key];
+      const activePreset = presets ? (presets[presetIdx || 0] || presets[0]) : null;
+      const subsetIds = activePreset ? activePreset.ids : null;
+
+      if (typeof L === 'undefined') {
+        renderOfflineSvgMap(containerEl, d, subsetIds);
+        return null;
+      }
+
+      let map, tileLayer, layerGroup;
+      if (existingRecord && existingRecord.map) {
+        map = existingRecord.map;
+        tileLayer = existingRecord.tileLayer;
+        layerGroup = existingRecord.layerGroup;
+        layerGroup.clearLayers();
+      } else {
+        containerEl.innerHTML = '';
+        map = L.map(containerEl, { zoomControl: false, scrollWheelZoom: false, attributionControl: false });
+        L.control.zoom({ position: 'bottomright' }).addTo(map);
+        tileLayer = L.tileLayer(getMapTileUrl(), { maxZoom: 19 }).addTo(map);
+        L.control.attribution({ prefix: false, position: 'bottomleft' }).addAttribution('© OpenStreetMap').addTo(map);
+        layerGroup = L.layerGroup().addTo(map);
+      }
+
+      // Build ordered stops & offset exact duplicate coordinates slightly so stacked stops stay clickable
+      const seenCoordCount = {};
+      const allStops = d.stops.map((s, idx) => {
+        const base = STOP_COORDS[s.id];
+        if (!base) return null;
+        const k = `${base.lat.toFixed(4)},${base.lng.toFixed(4)}`;
+        const dup = seenCoordCount[k] || 0;
+        seenCoordCount[k] = dup + 1;
+        const angle = dup * 2.2;
+        const offset = dup === 0 ? 0 : 0.00038;
+        return {
+          ...s, num: idx + 1,
+          lat: base.lat + Math.sin(angle) * offset,
+          lng: base.lng + Math.cos(angle) * offset,
+          short: base.short, mode: base.mode
+        };
+      }).filter(Boolean);
+
+      // Draw polylines between consecutive stops
+      for (let i = 0; i < allStops.length - 1; i++) {
+        const a = allStops[i], b = allStops[i + 1];
+        const dist = haversineKm(a, b);
+        const isTransit = a.mode === 'transit' || dist > 1.8;
+        L.polyline([[a.lat, a.lng], [b.lat, b.lng]], {
+          color: isTransit ? '#18352B' : '#6D222D',
+          weight: isTransit ? 3.2 : 3.8,
+          opacity: 0.85,
+          dashArray: isTransit ? '7, 7' : null
+        }).addTo(layerGroup);
+
+        // Add subtle directional arrowhead at midpoint when points are visually separated
+        if (dist > 0.14) {
+          const midLat = (a.lat + b.lat) / 2;
+          const midLng = (a.lng + b.lng) / 2;
+          const deg = Math.atan2((b.lng - a.lng) * Math.cos(midLat * Math.PI / 180), b.lat - a.lat) * 180 / Math.PI - 90;
+          L.marker([midLat, midLng], {
+            interactive: false,
+            icon: L.divIcon({
+              className: '',
+              html: `<div class="map-dir-arrow" style="transform:rotate(${deg.toFixed(1)}deg);">➤</div>`,
+              iconSize: [14, 14], iconAnchor: [7, 7]
+            })
+          }).addTo(layerGroup);
+        }
+      }
+
+      // Draw numbered markers
+      const markerMap = {};
+      allStops.forEach(s => {
+        const bg = MAP_CAT_COLORS[s.cat] || '#18352B';
+        const icon = L.divIcon({
+          className: '',
+          html: `<div class="map-num-pin" style="background:${bg};">${s.num}</div>`,
+          iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -14]
+        });
+        const popupHtml = `
+          <div style="font-weight:900;color:#6D222D;font-size:11.5px;">#${s.num} · ${escapeHtml(s.time)} · ${escapeHtml(s.badge)}</div>
+          <div style="font-weight:800;margin-top:3px;color:#18352B;">${escapeHtml(s.title)}</div>
+          <div class="map-pop-actions">
+            ${s.map ? `<a class="map-pop-btn primary" href="${gmapUrl(s.map)}" target="_blank" rel="noopener">📍 Google 導航</a>` : ''}
+            <button class="map-pop-btn" type="button" onclick="scrollToStopCard('${s.id}')">⬇️ 看行程卡片</button>
+          </div>
+        `;
+        const mk = L.marker([s.lat, s.lng], { icon }).bindPopup(popupHtml, { maxWidth: 235, autoPanPadding: [24, 24] }).addTo(layerGroup);
+        markerMap[s.id] = mk;
+      });
+
+      const fitStops = subsetIds ? allStops.filter(s => subsetIds.includes(s.id)) : allStops;
+      const bounds = L.latLngBounds(fitStops.map(s => [s.lat, s.lng]));
+      map.fitBounds(bounds, { padding: [30, 30], maxZoom: 15 });
+      setTimeout(() => {
+        map.invalidateSize();
+        map.fitBounds(bounds, { padding: [30, 30], maxZoom: 15 });
+      }, 120);
+
+      return { map, tileLayer, layerGroup, markerMap, allStops, presetIdx: presetIdx || 0 };
+    }
+
+    function renderMapControlsForDay(dayKey, presetIdx, pillsElId, presetsElId, isFs) {
+      const d = DAYS_DATA.find(x => x.key === dayKey);
+      if (!d) return;
+      const presets = DAY_MAP_PRESETS[dayKey];
+      const presetsEl = document.getElementById(presetsElId);
+      if (presetsEl) {
+        if (presets && presets.length > 1) {
+          presetsEl.style.display = 'flex';
+          presetsEl.innerHTML = presets.map((pr, idx) => `
+            <button class="map-preset-btn ${idx === presetIdx ? 'active' : ''}" type="button"
+              onclick="${isFs ? `switchFsMapPreset('${dayKey}', ${idx})` : `switchDayMapPreset('${dayKey}', ${idx})`}">${pr.label}</button>
+          `).join('');
+        } else {
+          presetsEl.style.display = 'none';
+          presetsEl.innerHTML = '';
+        }
+      }
+      const pillsEl = document.getElementById(pillsElId);
+      if (pillsEl) {
+        pillsEl.innerHTML = d.stops.map((s, idx) => {
+          const c = STOP_COORDS[s.id];
+          if (!c) return '';
+          const col = MAP_CAT_COLORS[s.cat] || '#18352B';
+          return `<button class="map-stop-pill" type="button" onclick="focusMapStop('${dayKey}','${s.id}',${isFs ? 'true' : 'false'},this)">
+            <span class="map-pill-num" style="background:${col};">${idx + 1}</span>
+            <span>${escapeHtml(s.time)} ${escapeHtml(c.short)}</span>
+          </button>`;
+        }).join('');
+      }
+    }
+
+    function ensureDayMap(dayKey) {
+      const d = DAYS_DATA.find(x => x.key === dayKey);
+      const canvas = document.getElementById('map-canvas-' + dayKey);
+      if (!d || !canvas) return;
+      if (dayMapInstances[dayKey] && dayMapInstances[dayKey].map) {
+        setTimeout(() => dayMapInstances[dayKey].map.invalidateSize(), 80);
+        return;
+      }
+      renderMapControlsForDay(dayKey, 0, 'map-pills-' + dayKey, 'map-presets-' + dayKey, false);
+      const rec = populateMapInto(canvas, d, 0, null);
+      if (rec) dayMapInstances[dayKey] = rec;
+    }
+
+    function switchDayMapPreset(dayKey, presetIdx) {
+      const d = DAYS_DATA.find(x => x.key === dayKey);
+      const canvas = document.getElementById('map-canvas-' + dayKey);
+      if (!d || !canvas) return;
+      renderMapControlsForDay(dayKey, presetIdx, 'map-pills-' + dayKey, 'map-presets-' + dayKey, false);
+      const rec = populateMapInto(canvas, d, presetIdx, dayMapInstances[dayKey]);
+      if (rec) dayMapInstances[dayKey] = rec;
+    }
+
+    function focusMapStop(dayKey, stopId, isFs, pillEl) {
+      const rec = isFs ? fsMapInstance : dayMapInstances[dayKey];
+      if (!rec || !rec.map || !rec.markerMap[stopId]) {
+        scrollToStopCard(stopId);
+        return;
+      }
+      const mk = rec.markerMap[stopId];
+      rec.map.flyTo(mk.getLatLng(), Math.max(rec.map.getZoom(), 15), { duration: 0.45 });
+      setTimeout(() => mk.openPopup(), 260);
+      if (pillEl && pillEl.parentElement) {
+        pillEl.parentElement.querySelectorAll('.map-stop-pill').forEach(p => p.classList.remove('active-pill'));
+        pillEl.classList.add('active-pill');
+      }
+    }
+
+    function openFullscreenMap(dayKey) {
+      const d = DAYS_DATA.find(x => x.key === dayKey);
+      if (!d) return;
+      document.getElementById('fsMapTitle').textContent = `🗺️ Day ${d.num} (${d.date}) ${d.city} 路線全圖`;
+      openModal('mapFullscreenModal');
+      const presetIdx = dayMapInstances[dayKey]?.presetIdx || 0;
+      renderMapControlsForDay(dayKey, presetIdx, 'fsMapPills', 'fsMapPresets', true);
+      setTimeout(() => {
+        const canvas = document.getElementById('mapFullscreenCanvas');
+        if (fsMapInstance && fsMapInstance.map) {
+          fsMapInstance.map.remove();
+          fsMapInstance = null;
+        }
+        fsMapInstance = populateMapInto(canvas, d, presetIdx, null);
+      }, 80);
+    }
+
+    function switchFsMapPreset(dayKey, presetIdx) {
+      const d = DAYS_DATA.find(x => x.key === dayKey);
+      const canvas = document.getElementById('mapFullscreenCanvas');
+      if (!d || !canvas) return;
+      renderMapControlsForDay(dayKey, presetIdx, 'fsMapPills', 'fsMapPresets', true);
+      fsMapInstance = populateMapInto(canvas, d, presetIdx, fsMapInstance);
+    }
+
+    function initOverviewMap() {
+      const el = document.getElementById('overviewMapCanvas');
+      if (!el || typeof L === 'undefined') return;
+      if (overviewMapInstance && overviewMapInstance.map) {
+        setTimeout(() => overviewMapInstance.map.invalidateSize(), 100);
+        return;
+      }
+      const map = L.map(el, { zoomControl: false, scrollWheelZoom: false, attributionControl: false });
+      L.control.zoom({ position: 'bottomright' }).addTo(map);
+      const tileLayer = L.tileLayer(getMapTileUrl(), { maxZoom: 18 }).addTo(map);
+      L.control.attribution({ prefix: false, position: 'bottomleft' }).addAttribution('© OpenStreetMap').addTo(map);
+      const cities = [
+        { num: '1', lat: 48.2085, lng: 16.3731, col: '#18352B', title: '🇦🇹 維也納 Vienna (D01–D05)', sub: '4 晚｜聖史蒂芬・美泉宮・8 大聖誕市集', tab: 'tab-day1' },
+        { num: '2', lat: 48.1421, lng: 17.1000, col: '#A98344', title: '🇸🇰 布拉提斯拉瓦 Bratislava (D04)', sub: '一日遊｜城堡俯瞰・老城・藍色教堂', tab: 'tab-day4' },
+        { num: '3', lat: 47.5009, lng: 19.0540, col: '#6D222D', title: '🇭🇺 布達佩斯 Budapest (D05–D10)', sub: '5 晚｜歌劇院・漁人堡・多瑙河遊船・路線B', tab: 'tab-day5' }
+      ];
+      L.polyline([[48.2085,16.3731],[48.1421,17.1000]], { color: '#A98344', weight: 3.5, dashArray: '6,6' }).addTo(map);
+      L.polyline([[48.2085,16.3731],[47.5009,19.0540]], { color: '#6D222D', weight: 3.8, dashArray: '8,6' }).addTo(map);
+      cities.forEach(c => {
+        const icon = L.divIcon({
+          className: '',
+          html: `<div class="map-num-pin" style="background:${c.col};width:28px;height:28px;font-size:12.5px;">${c.num}</div>`,
+          iconSize: [28,28], iconAnchor: [14,14], popupAnchor: [0,-15]
+        });
+        L.marker([c.lat, c.lng], { icon }).bindPopup(`
+          <div style="font-weight:900;color:#18352B;">${c.title}</div>
+          <div style="font-size:11.5px;color:#555E58;margin-top:2px;">${c.sub}</div>
+          <div class="map-pop-actions"><button class="map-pop-btn primary" type="button" onclick="switchTab('${c.tab}')">📅 查看此城市行程</button></div>
+        `).addTo(map);
+      });
+      const b = L.latLngBounds(cities.map(c => [c.lat, c.lng]));
+      map.fitBounds(b, { padding: [32, 32] });
+      setTimeout(() => { map.invalidateSize(); map.fitBounds(b, { padding: [32, 32] }); }, 120);
+      overviewMapInstance = { map, tileLayer };
+    }
+
+    function updateAllMapTiles() {
+      const url = getMapTileUrl();
+      Object.values(dayMapInstances).forEach(r => r?.tileLayer?.setUrl(url));
+      fsMapInstance?.tileLayer?.setUrl(url);
+      overviewMapInstance?.tileLayer?.setUrl(url);
+    }
+
     /* ==================== TAB SWITCHING & COPY DAY ==================== */
     function switchTab(tabId, skipScrollTop) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === tabId));
@@ -4173,6 +4881,10 @@
         if (active) btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
       });
       localStorage.setItem(LS_PREFIX + 'active_tab', tabId);
+      if (tabId && tabId.startsWith('tab-day')) {
+        const dayKey = tabId.replace('tab-', '');
+        setTimeout(() => ensureDayMap(dayKey), 40);
+      }
       if (!skipScrollTop) window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
     }
 
@@ -4687,6 +5399,7 @@
     function applyTheme(t) {
       document.documentElement.setAttribute('data-theme', t);
       document.getElementById('themeToggleBtn').textContent = t === 'dark' ? '☀️' : '🌙';
+      if (typeof updateAllMapTiles === 'function') updateAllMapTiles();
     }
     function toggleTheme() {
       const cur = document.documentElement.getAttribute('data-theme') || 'light';
