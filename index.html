@@ -1283,6 +1283,194 @@
       transition: transform 0.1s, border-color 0.15s;
     }
     .overview-tile:active { transform: scale(0.98); border-color: var(--gold-bright); }
+
+    /* ==================== EDITORIAL PHOTO & MUG VISUALS ==================== */
+    .cover-hero-frame {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--gold-bright);
+      margin-bottom: 12px;
+      cursor: pointer;
+      background: #18352B;
+    }
+    .cover-hero-frame img {
+      width: 100%;
+      height: 196px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .cover-hero-frame:active img { transform: scale(1.02); }
+    .cover-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(24,53,43,0.08) 25%, rgba(16,36,29,0.82) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 12px 14px;
+      color: #FCF9F2;
+    }
+    .cover-hero-kicker {
+      font-family: var(--font-serif);
+      font-size: 10px;
+      letter-spacing: 1.8px;
+      color: #E5CFA0;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .cover-hero-cap {
+      font-family: var(--font-serif);
+      font-size: 1.04em;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    /* Timeline Stop Photos */
+    .stop-photo-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      margin: 8px 0 6px;
+    }
+    .stop-photo-grid.multi-2 { grid-template-columns: 1fr 1fr; }
+    .stop-photo-grid.multi-3 { grid-template-columns: 1fr 1fr 1fr; }
+    .stop-photo-wrap {
+      position: relative;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      cursor: pointer;
+    }
+    .stop-photo-wrap img {
+      width: 100%;
+      height: 158px;
+      object-fit: cover;
+      display: block;
+    }
+    .stop-photo-grid.multi-2 .stop-photo-wrap img { height: 122px; }
+    .stop-photo-grid.multi-3 .stop-photo-wrap img { height: 98px; }
+    .stop-photo-cap {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 18px 8px 5px;
+      background: linear-gradient(180deg, transparent 0%, rgba(15, 32, 26, 0.82) 100%);
+      color: #FAF6EE;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+    }
+    .stop-photo-cap span:first-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* Market Card Banner Photo */
+    .market-photo-wrap {
+      position: relative;
+      height: 146px;
+      overflow: hidden;
+      background: #18352B;
+      cursor: pointer;
+      border-bottom: 2px solid var(--gold-bright);
+    }
+    .market-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .market-photo-badge {
+      position: absolute;
+      right: 8px; bottom: 8px;
+      background: rgba(24, 53, 43, 0.84);
+      color: #F2DFBA;
+      border: 1px solid rgba(198, 164, 104, 0.55);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* Collectible Mug Visual Shelf & Inline Illustration */
+    .mug-shelf {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 4px 2px 8px;
+      margin-bottom: 10px;
+    }
+    .mug-shelf::-webkit-scrollbar { display: none; }
+    .mug-shelf-item {
+      flex: 0 0 104px;
+      background: var(--surface-pure);
+      border: 1px solid var(--gold-bright);
+      border-radius: 11px;
+      padding: 8px 6px 7px;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: transform 0.12s;
+    }
+    .mug-shelf-item:active { transform: scale(0.96); }
+    .mug-shelf-item svg { width: 68px; height: 74px; display: block; margin: 0 auto 4px; }
+    .mug-shelf-name { font-size: 11px; font-weight: 800; color: var(--text); line-height: 1.25; }
+    .mug-shelf-tag { font-size: 9.8px; color: var(--wine); font-weight: 700; margin-top: 2px; }
+
+    .mug-flex {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .mug-svg-box {
+      flex: 0 0 82px;
+      background: var(--surface-pure);
+      border: 1px solid rgba(198, 164, 104, 0.65);
+      border-radius: 10px;
+      padding: 6px 4px 4px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .mug-svg-box svg { width: 68px; height: 74px; display: block; margin: 0 auto; }
+    .mug-svg-zoom { font-size: 9.5px; font-weight: 800; color: var(--gold); margin-top: 2px; }
+
+    /* Photo & Mug Lightbox */
+    .lightbox-card {
+      background: #142620;
+      color: #FAF6EE;
+      border: 2px solid #C6A468;
+      border-radius: 16px;
+      padding: 14px;
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+    }
+    .lightbox-card img {
+      max-width: 100%;
+      max-height: 64vh;
+      object-fit: contain;
+      border-radius: 10px;
+      display: block;
+      margin: 8px auto;
+      border: 1px solid rgba(223, 199, 152, 0.35);
+    }
+    .lightbox-svg-stage {
+      background: #FAF7F1;
+      border-radius: 12px;
+      padding: 18px;
+      margin: 10px auto;
+      max-width: 260px;
+      border: 2px solid #C6A468;
+    }
+    .lightbox-svg-stage svg { width: 170px; height: 185px; display: block; margin: 0 auto; }
   </style>
 </head>
 <body>
@@ -1366,6 +1554,13 @@
         <div class="card-header">
           <h2 class="card-title">🗺️ 十日深度慢活行程總覽</h2>
           <span class="badge badge-gold">VIENNA · BRATISLAVA · BUDAPEST</span>
+        </div>
+        <div class="cover-hero-frame" onclick="openPhotoLightbox('images/hero-budapest.jpg', '布達佩斯・漁人堡與馬加什教堂', '2026 奧匈斯聖誕慢活十日家庭手冊｜點選下方任一天數展開完整實景圖文與故事導覽')">
+          <img src="images/hero-budapest.jpg" alt="布達佩斯漁人堡" />
+          <div class="cover-hero-overlay">
+            <div class="cover-hero-kicker">THE CENTRAL EUROPEAN CHRISTMAS CHRONICLE · 2026</div>
+            <div class="cover-hero-cap">奧地利・斯洛伐克・匈牙利 聖誕實景與故事手冊</div>
+          </div>
         </div>
         <div class="overview-grid" id="overviewGrid"></div>
       </div>
@@ -1679,6 +1874,8 @@
           <span class="badge badge-success" id="marketProgress">0 / 11 已逛</span>
         </div>
         <div class="progress-wrap"><div class="progress-fill" id="marketBar" style="width:0%"></div></div>
+        <div style="font-size:0.8em;font-weight:800;color:var(--gold);margin-bottom:4px;">🎨 2026 限定馬克杯樣式全陣容一覽（左右滑動・點擊放大看細節）：</div>
+        <div class="mug-shelf" id="mugShelf"></div>
         <div class="pro-tip" style="margin-top:0;margin-bottom:10px;">
           ☕ <strong>馬克杯蒐集＆退押金秘訣：</strong>點熱紅酒（Glühwein）或給爸媽的<strong>無酒精熱果茶（Kinderpunsch）</strong>時會另收 <strong>Pfand 杯子押金（維也納 €4–5、布拉提斯拉瓦 €2–4）</strong>。想帶回家收藏就請店員換個乾淨新杯直接帶走（或自備輕便擦手巾＆氣泡袋），不收藏就還回任一攤位退現金！
         </div>
@@ -2089,6 +2286,18 @@
         <button class="btn btn-outline btn-sm" type="button" onclick="quickMoney('EUR', 42)">€42 (美泉宮)</button>
         <button class="btn btn-outline btn-sm" type="button" onclick="quickMoney('HUF', 2500)">2,500 Ft (100E/Bolt)</button>
         <button class="btn btn-outline btn-sm" type="button" onclick="quickMoney('HUF', 5750)">5,750 Ft (布市72h)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PHOTO & MUG LIGHTBOX ==================== -->
+  <div class="modal-backdrop" id="photoLightboxModal" onclick="closeModalOnBackdrop(event, 'photoLightboxModal')">
+    <div class="modal-card" style="background:transparent;border:none;box-shadow:none;padding:0;max-width:520px;">
+      <div class="lightbox-card">
+        <div style="font-family:var(--font-serif);font-size:16px;font-weight:900;color:#E5CFA0;" id="lbTitle">--</div>
+        <div id="lbMedia"></div>
+        <div style="font-size:13px;color:#E5DFD3;line-height:1.5;margin:8px 0 12px;" id="lbCaption">--</div>
+        <button class="btn btn-gold" type="button" onclick="closeModal('photoLightboxModal')" style="width:100%;">✕ 關閉大圖</button>
       </div>
     </div>
   </div>
@@ -3398,6 +3607,201 @@
       }
     }
 
+    /* ==================== VERIFIED PHOTOS & 11 BESPOKE MUG ILLUSTRATIONS ==================== */
+    const STOP_PHOTOS = {
+      'd1-1': [{ src: 'images/d1-1.jpg', cap: '維也納國際機場 (VIE)' }],
+      'd1-2': [{ src: 'images/d1-2.jpg', cap: '維也納中央車站 (Wien Hbf.)' }],
+      'd1-3': [{ src: 'images/d1-3.jpg', cap: '聖史蒂芬大教堂與彩瓦屋頂' }],
+      'd1-4': [{ src: 'images/d1-4.jpg', cap: 'Steffl 百貨（Kärntner Str. 19）' }],
+      'd1-5': [{ src: 'images/d1-5.jpg', cap: 'Demel 百年皇室甜點店' }, { src: 'images/d1-6.jpg', cap: '現煎熱騰騰皇帝煎餅' }],
+      'd1-6': [{ src: 'images/d3-8.jpg', cap: '中央車站周邊返房補眠充電' }],
+      'd1-7': [{ src: 'images/d1-7.jpg', cap: '暖胃越南牛肉河粉示意' }],
+      'd1-8': [{ src: 'images/d1-8.jpg', cap: '瑪麗亞·特蕾莎廣場' }, { src: 'images/d2-7.jpg', cap: 'Spittelberg 文青巷弄市集' }],
+
+      'd2-1': [{ src: 'images/d2-1.jpg', cap: '維也納大學主樓' }],
+      'd2-2': [{ src: 'images/d2-2.jpg', cap: '1772 弗雷永老維也納聖誕市集' }],
+      'd2-3': [{ src: 'images/d2-3.jpg', cap: '安可鐘（Ankeruhr）' }],
+      'd2-4': [{ src: 'images/d2-4.jpg', cap: '維也納經典清燉牛肉 Tafelspitz' }],
+      'd2-5': [{ src: 'images/d2-5.jpg', cap: '奧地利國家圖書館巴洛克穹頂' }],
+      'd2-6': [{ src: 'images/d2-6.jpg', cap: '正宗薩赫蛋糕配無糖鮮奶油' }],
+      'd2-7': [{ src: 'images/d2-7.jpg', cap: 'Spittelberg 選物與工藝巷弄' }],
+      'd2-8': [{ src: 'images/d2-8.jpg', cap: '市政廳廣場聖誕市集' }],
+      'd2-9': [{ src: 'images/d2-9.jpg', cap: '99 公尺雙塔沃蒂夫教堂' }],
+
+      'd3-1': [{ src: 'images/d3-1.jpg', cap: '美泉宮（Schloss Schönbrunn）' }],
+      'd3-2': [{ src: 'images/d3-2.jpg', cap: '美泉宮鍍金洛可可大畫廊' }],
+      'd3-3': [{ src: 'images/d3-3.jpg', cap: '山頂凱旋門（Gloriette）' }],
+      'd3-4': [{ src: 'images/d3-4.jpg', cap: '美泉宮前庭聖誕樹＆市集' }],
+      'd3-5': [{ src: 'images/d3-5.jpg', cap: '卡爾教堂水池倒影' }, { src: 'images/extra-secession.jpg', cap: '金色圓頂分離派會館' }],
+      'd3-6': [{ src: 'images/d3-6.jpg', cap: '經典文人 Café Museum' }],
+      'd3-7': [{ src: 'images/d3-7.jpg', cap: '夜間光影花園散策示意' }],
+      'd3-8': [{ src: 'images/d3-8.jpg', cap: 'Wien Hbf. 中央車站商場與週日超市' }],
+
+      'd4-1': [{ src: 'images/d4-1.jpg', cap: '布拉提斯拉瓦主車站' }],
+      'd4-2': [{ src: 'images/d4-2.jpg', cap: '布拉提斯拉瓦雪白城堡' }],
+      'd4-3': [{ src: 'images/d4-3.jpg', cap: '微笑「守望者 Čumil」銅像' }],
+      'd4-4': [{ src: 'images/d4-4.jpg', cap: '老城廣場聖誕市集' }, { src: 'images/mug-bratislava.jpg', cap: '斯洛伐克傳統 Lokše 薯泥薄餅' }],
+      'd4-5': [{ src: 'images/d4-5.jpg', cap: '童話奶油藍「藍色教堂」' }],
+      'd4-6': [{ src: 'images/d4-6.jpg', cap: '上美景宮水池夜景倒影' }],
+      'd4-7': [{ src: 'images/d4-7.jpg', cap: 'Salm Bräu 百年銅釜自釀酒槽' }],
+
+      'd5-1': [{ src: 'images/d5-2.jpg', cap: 'ÖBB Railjet 跨國高鐵' }, { src: 'images/d5-1.jpg', cap: '布達佩斯東站 Keleti' }],
+      'd5-2': [{ src: 'images/d10-1.jpg', cap: '布達佩斯猶太區住宿街景' }],
+      'd5-3': [{ src: 'images/d5-3.jpg', cap: '滾燙匈牙利紅椒牛肉湯 Gulyás' }],
+      'd5-4': [{ src: 'images/d5-4.jpg', cap: 'Párisi Udvar 華麗玻璃穹頂' }],
+      'd5-5': [{ src: 'images/d5-5.jpg', cap: '匈牙利國家歌劇院' }],
+      'd5-6': [{ src: 'images/d5-6.jpg', cap: '聖伊什特萬聖殿聖誕光門' }],
+
+      'd6-1': [{ src: 'images/hero-budapest.jpg', cap: '漁人堡童話尖塔' }, { src: 'images/d6-1.jpg', cap: '彩色屋頂馬加什教堂' }],
+      'd6-2': [{ src: 'images/d6-2.jpg', cap: '法式奶油可頌＆手作麵包' }],
+      'd6-3': [{ src: 'images/d6-3.jpg', cap: '精品手沖與拉花拿鐵' }],
+      'd6-4': [{ src: 'images/d6-4.jpg', cap: '匈牙利家常紅椒燉雞麵疙瘩' }],
+      'd6-5': [{ src: 'images/d6-5.jpg', cap: '現炸蒜香起司酸奶油 Lángos' }],
+      'd6-6': [{ src: 'images/d6-6.jpg', cap: '布達佩斯 SPAR 平安夜食材大採買' }],
+      'd6-7': [{ src: 'images/d6-7.jpg', cap: '弗洛斯馬提廣場聖誕市集' }],
+
+      'd7-1': [{ src: 'images/d7-1.jpg', cap: '民宿烤熱可頌與咖啡早餐' }],
+      'd7-2': [{ src: 'images/d7-2.jpg', cap: 'Lehel 市民菜市場' }],
+      'd7-3': [{ src: 'images/d7-3.jpg', cap: '布達佩斯中央市場' }, { src: 'images/extra-liberty-bridge.jpg', cap: '復古綠色自由橋' }],
+      'd7-4': [{ src: 'images/d7-4.jpg', cap: '世界最美 2 號黃色景觀電車' }],
+      'd7-5': [{ src: 'images/d7-5.jpg', cap: '溫馨平安夜家庭燭光大餐示意' }],
+
+      'd8-1': [{ src: 'images/d8-1.jpg', cap: '1896 百年世界遺產黃線地鐵 M1' }],
+      'd8-2': [{ src: 'images/d8-2.jpg', cap: '英雄廣場' }, { src: 'images/d8-3.jpg', cap: '沃伊達奇城堡' }, { src: 'images/extra-szechenyi.jpg', cap: '塞切尼溫泉宮殿' }],
+      'd8-3': [{ src: 'images/d8-6.jpg', cap: '猶太區節日熱食聚落' }],
+      'd8-4': [{ src: 'images/d8-4.jpg', cap: '多瑙河藍調夜遊・鏈子橋＆國會' }],
+      'd8-5': [{ src: 'images/d8-5.jpg', cap: '聖伊什特萬聖殿聖誕夜景' }],
+      'd8-6': [{ src: 'images/d8-6.jpg', cap: '猶太區溫暖餐酒館＆庭院' }],
+
+      'd9-1': [{ src: 'images/d10-1.jpg', cap: 'Kazinczy 街區 Moxy 飯店周邊' }],
+      'd9-2': [{ src: 'images/d9-1.jpg', cap: '匈牙利國會大廈' }, { src: 'images/d9-2.jpg', cap: '多瑙河畔之鞋' }, { src: 'images/d9-3.jpg', cap: '自由廣場' }],
+      'd9-3': [{ src: 'images/d6-4.jpg', cap: '聖殿周邊溫暖匈牙利午餐' }],
+      'd9-4': [{ src: 'images/d9-4.jpg', cap: '聖伊什特萬聖殿華麗大穹頂' }],
+      'd9-5': [{ src: 'images/d9-5.jpg', cap: '2026 重開蓋勒特山自由女神像' }],
+      'd9-6': [{ src: 'images/d9-6.jpg', cap: '百年名店慢烤脆皮鴨腿＆紫甘藍' }],
+
+      'd10-1': [{ src: 'images/d10-1.jpg', cap: '猶太區晨間漫步' }],
+      'd10-2': [{ src: 'images/d10-2.jpg', cap: '歐洲最大菸草街猶太會堂' }],
+      'd10-3': [{ src: 'images/d10-3.jpg', cap: '世界遺產安德拉什林蔭大道' }],
+      'd10-4': [{ src: 'images/d10-4.jpg', cap: '路線B：世界最美 New York Café' }, { src: 'images/extra-terror.jpg', cap: '路線A：恐怖之屋博物館' }],
+      'd10-5': [{ src: 'images/d10-5.jpg', cap: '匈牙利國寶 Tokaji 貴腐甜白酒' }],
+      'd10-6': [{ src: 'images/d10-6.jpg', cap: '布達佩斯機場 2B 航廈入口' }]
+    };
+
+    const MARKET_PHOTOS = {
+      'mkt-1': 'images/d1-3.jpg',
+      'mkt-2': 'images/d1-8.jpg',
+      'mkt-3': 'images/d2-7.jpg',
+      'mkt-4': 'images/d2-2.jpg',
+      'mkt-5': 'images/d2-8.jpg',
+      'mkt-6': 'images/d3-4.jpg',
+      'mkt-7': 'images/mkt-karlsplatz.jpg',
+      'mkt-8': 'images/mkt-belvedere.jpg',
+      'mkt-9': 'images/d4-4.jpg',
+      'mkt-10': 'images/d5-6.jpg',
+      'mkt-11': 'images/d6-7.jpg'
+    };
+
+    const MUG_SPECS = {
+      'mkt-1':  { short: '聖史蒂芬', tag: '紅玻璃靴杯', shape: 'boot',    c1: '#B91C2E', c2: '#7A0E1B', rim: '#FDE8E8', accent: '#FFFFFF', label: 'WIEN', motif: 'spire' },
+      'mkt-2':  { short: '特蕾莎',   tag: '20週年皇室杯', shape: 'classic', c1: '#7B2130', c2: '#4D111C', rim: '#E6C98B', accent: '#F2DCAA', label: '20th', motif: 'crown' },
+      'mkt-3':  { short: 'Spittelberg', tag: '文青圓陶杯', shape: 'artisan', c1: '#B76D45', c2: '#7F4224', rim: '#F3DFC1', accent: '#FAF0DE', label: 'ART', motif: 'leaf' },
+      'mkt-4':  { short: '弗雷永',   tag: '1772 復古杯', shape: 'classic', c1: '#234268', c2: '#142942', rim: '#F2E7CF', accent: '#F8EED8', label: '1772', motif: 'star' },
+      'mkt-5':  { short: '市政廳',   tag: '愛心年度杯', shape: 'heart',   c1: '#9E1B2B', c2: '#680E19', rim: '#FAF3E6', accent: '#FFCDD2', label: '2026', motif: 'heart' },
+      'mkt-6':  { short: '美泉宮',   tag: '皇宮典藏杯', shape: 'imperial',c1: '#D8AD4C', c2: '#9E7422', rim: '#FFF6DC', accent: '#4A2E07', label: 'WIEN', motif: 'palace' },
+      'mkt-7':  { short: '卡爾教堂', tag: '藝術家限量杯', shape: 'artisan', c1: '#356B5E', c2: '#1E443B', rim: '#EFE4C8', accent: '#F7D77E', label: 'ART', motif: 'dome' },
+      'mkt-8':  { short: '上美景宮', tag: '宮殿靴子杯', shape: 'boot',    c1: '#274C3E', c2: '#163127', rim: '#E5CFA0', accent: '#F4DFB0', label: '2026', motif: 'palace' },
+      'mkt-9':  { short: '布拉提',   tag: '斯國環保杯', shape: 'eco',     c1: '#1E5B70', c2: '#123A49', rim: '#EBF5F8', accent: '#F6DCA1', label: 'SK', motif: 'castle' },
+      'mkt-10': { short: '聖殿廣場', tag: '浮雕重磅杯', shape: 'heavy',   c1: '#EFE5D1', c2: '#C9B694', rim: '#B4883E', accent: '#6D222D', label: '2026', motif: 'dome' },
+      'mkt-11': { short: '弗洛斯馬提', tag: '松綠金字杯', shape: 'heavy', c1: '#1B4436', c2: '#0F2A21', rim: '#D8B774', accent: '#F0D597', label: 'BUD', motif: 'star' }
+    };
+
+    function renderMugSvg(mktId) {
+      const m = MUG_SPECS[mktId] || MUG_SPECS['mkt-5'];
+      const gid = 'g-' + mktId + '-' + Math.floor(Math.random() * 9999);
+      const steam = `
+        <path d="M36 16 Q32 10 37 5" fill="none" stroke="#C6A468" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+        <path d="M47 14 Q43 8 48 3" fill="none" stroke="#C6A468" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+        <path d="M58 16 Q54 10 59 5" fill="none" stroke="#C6A468" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+      `;
+      let motifSvg = '';
+      if (m.motif === 'heart') {
+        motifSvg = `<path d="M46 66 C46 66 33 57 33 49 C33 44 37 41 41 41 C44 41 46 43 46 45 C46 43 48 41 51 41 C55 41 59 44 59 49 C59 57 46 66 46 66 Z" fill="${m.accent}" opacity="0.95"/>`;
+      } else if (m.motif === 'spire') {
+        motifSvg = `<path d="M46 37 L50 56 L42 56 Z M38 56 L54 56 L54 64 L38 64 Z" fill="${m.accent}" opacity="0.9"/>`;
+      } else if (m.motif === 'crown') {
+        motifSvg = `<path d="M35 58 L37 46 L42 52 L46 44 L50 52 L55 46 L57 58 Z" fill="${m.accent}" opacity="0.92"/>`;
+      } else if (m.motif === 'palace') {
+        motifSvg = `<path d="M33 60 L33 50 L46 44 L59 50 L59 60 Z M43 60 L43 53 L49 53 L49 60 Z" fill="${m.accent}" opacity="0.88"/>`;
+      } else if (m.motif === 'dome') {
+        motifSvg = `<path d="M36 58 Q46 40 56 58 Z M46 42 L46 37 M44 39 L48 39" fill="${m.accent}" stroke="${m.accent}" stroke-width="1.5" opacity="0.92"/>`;
+      } else if (m.motif === 'castle') {
+        motifSvg = `<path d="M35 60 L35 46 L40 46 L40 50 L52 50 L52 46 L57 46 L57 60 Z" fill="${m.accent}" opacity="0.92"/>`;
+      } else if (m.motif === 'leaf') {
+        motifSvg = `<path d="M46 42 Q56 49 46 61 Q36 49 46 42 Z" fill="${m.accent}" opacity="0.88"/>`;
+      } else {
+        motifSvg = `<polygon points="46,41 49,49 57,49 50,54 53,62 46,57 39,62 42,54 35,49 43,49" fill="${m.accent}" opacity="0.92"/>`;
+      }
+
+      if (m.shape === 'boot') {
+        return `<svg viewBox="0 0 100 108" aria-label="${m.short} 馬克杯示意圖">
+          <defs>
+            <linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="${m.c1}"/><stop offset="100%" stop-color="${m.c2}"/>
+            </linearGradient>
+          </defs>
+          ${steam}
+          <path d="M62 32 C78 32 78 58 62 58" fill="none" stroke="${m.c1}" stroke-width="6.5" stroke-linecap="round"/>
+          <path d="M31 24 L63 24 L63 67 C63 72 67 74 74 77 C81 80 82 91 72 93 L34 93 C28 93 26 88 26 82 L26 29 C26 26 28 24 31 24 Z" fill="url(#${gid})" stroke="${m.rim}" stroke-width="2"/>
+          <ellipse cx="47" cy="24" rx="16" ry="4" fill="${m.rim}" opacity="0.9"/>
+          <path d="M33 32 L33 78" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.28"/>
+          ${motifSvg}
+          <text x="47" y="84" text-anchor="middle" font-size="10" font-weight="900" fill="${m.accent}" font-family="Georgia,serif">${m.label}</text>
+        </svg>`;
+      }
+      if (m.shape === 'eco') {
+        return `<svg viewBox="0 0 100 108" aria-label="${m.short} 馬克杯示意圖">
+          <defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${m.c1}"/><stop offset="100%" stop-color="${m.c2}"/></linearGradient></defs>
+          ${steam}
+          <path d="M26 25 L68 25 L62 90 C62 93 58 95 47 95 C36 95 32 93 32 90 Z" fill="url(#${gid})" stroke="${m.rim}" stroke-width="2"/>
+          <ellipse cx="47" cy="25" rx="21" ry="4.5" fill="${m.rim}"/>
+          <path d="M33 33 L37 84" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.22"/>
+          ${motifSvg}
+          <text x="47" y="81" text-anchor="middle" font-size="10.5" font-weight="900" fill="${m.accent}" font-family="Georgia,serif">${m.label}</text>
+        </svg>`;
+      }
+      const rxBody = m.shape === 'heavy' ? '14' : (m.shape === 'artisan' ? '18' : '9');
+      return `<svg viewBox="0 0 100 108" aria-label="${m.short} 馬克杯示意圖">
+        <defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${m.c1}"/><stop offset="100%" stop-color="${m.c2}"/></linearGradient></defs>
+        ${steam}
+        <path d="M68 35 C87 35 87 74 68 74" fill="none" stroke="${m.c1}" stroke-width="7.5" stroke-linecap="round"/>
+        <path d="M68 39 C82 39 82 70 68 70" fill="none" stroke="${m.rim}" stroke-width="1.5" opacity="0.5"/>
+        <rect x="22" y="25" width="48" height="66" rx="${rxBody}" fill="url(#${gid})" stroke="${m.rim}" stroke-width="2.2"/>
+        <ellipse cx="46" cy="26" rx="22" ry="4.5" fill="${m.rim}"/>
+        ${m.shape === 'imperial' ? `<rect x="26" y="89" width="40" height="6" rx="3" fill="${m.rim}"/>` : ''}
+        <path d="M29 36 L29 80" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.22"/>
+        ${motifSvg}
+        <text x="46" y="81" text-anchor="middle" font-size="10" font-weight="900" fill="${m.accent}" font-family="Georgia,serif">${m.label}</text>
+      </svg>`;
+    }
+
+    function openPhotoLightbox(src, title, caption) {
+      document.getElementById('lbTitle').textContent = title || '景點實景照片';
+      document.getElementById('lbMedia').innerHTML = `<img src="${src}" alt="${escapeHtml(title || '')}" />`;
+      document.getElementById('lbCaption').textContent = caption || '';
+      openModal('photoLightboxModal');
+    }
+
+    function openMugLightbox(mktId) {
+      const m = MARKETS_DATA.find(x => x.id === mktId);
+      const spec = MUG_SPECS[mktId];
+      if (!m || !spec) return;
+      document.getElementById('lbTitle').textContent = `☕ ${m.name}｜${spec.tag}`;
+      document.getElementById('lbMedia').innerHTML = `<div class="lightbox-svg-stage">${renderMugSvg(mktId)}</div>`;
+      document.getElementById('lbCaption').innerHTML = m.mug2026 + `<br/><span style="font-size:0.86em;color:#DFC798;">（示意圖為該市集代表性造型與配色，實際圖案以現場 2026 當批供應為準）</span>`;
+      openModal('photoLightboxModal');
+    }
+
     /* ==================== RENDER DYNAMIC CONTENT ==================== */
     function renderOverviewGrid() {
       const el = document.getElementById('overviewGrid');
@@ -3430,6 +3834,19 @@
             ? `<button class="btn btn-warn btn-sm" type="button" onclick="openFullscreenCard(${JSON.stringify(s.driver.main).replace(/"/g, '&quot;')}, ${JSON.stringify(s.driver.sub).replace(/"/g, '&quot;')}, ${JSON.stringify(s.driver.label).replace(/"/g, '&quot;')})">🚕 給司機看</button>`
             : '';
 
+          const photos = STOP_PHOTOS[s.id] || [];
+          const gridClass = photos.length >= 3 ? 'multi-3' : (photos.length === 2 ? 'multi-2' : '');
+          const photosHtml = photos.length ? `
+            <div class="stop-photo-grid ${gridClass}">
+              ${photos.map(ph => `
+                <div class="stop-photo-wrap" onclick="openPhotoLightbox(${JSON.stringify(ph.src).replace(/"/g, '&quot;')}, ${JSON.stringify(ph.cap).replace(/"/g, '&quot;')}, ${JSON.stringify('Day ' + d.num + ' · ' + s.time + '｜' + s.title).replace(/"/g, '&quot;')})">
+                  <img src="${ph.src}" alt="${escapeHtml(ph.cap)}" loading="lazy" />
+                  <div class="stop-photo-cap"><span>${escapeHtml(ph.cap)}</span><span>🔍</span></div>
+                </div>
+              `).join('')}
+            </div>
+          ` : '';
+
           const storyHtml = s.story ? `
             <details class="story-guide">
               <summary>
@@ -3454,6 +3871,7 @@
                 <button class="visit-toggle" type="button" onclick="toggleVisited('${s.id}','${d.key}')">${isVisited ? '✅ 已造訪' : '✓ 未完成'}</button>
               </div>
               <div class="stop-title">${s.title}</div>
+              ${photosHtml}
               ${s.note ? `<div class="stop-note">${s.note}</div>` : ''}
               ${storyHtml}
               ${s.proTip ? `<div class="pro-tip">${s.proTip}</div>` : ''}
@@ -3535,26 +3953,60 @@
     }
 
     function renderMarketsAndShopping() {
+      // Top 11-Mug Showcase Shelf
+      const shelf = document.getElementById('mugShelf');
+      if (shelf) {
+        shelf.innerHTML = MARKETS_DATA.map(m => {
+          const sp = MUG_SPECS[m.id];
+          return `
+            <div class="mug-shelf-item" onclick="openMugLightbox('${m.id}')">
+              ${renderMugSvg(m.id)}
+              <div class="mug-shelf-name">${sp.short}</div>
+              <div class="mug-shelf-tag">${sp.tag}</div>
+            </div>
+          `;
+        }).join('');
+      }
+
       const mBox = document.getElementById('marketsList');
       const flagMap = { AT: '🇦🇹 維也納', SK: '🇸🇰 布拉提斯拉瓦', HU: '🇭🇺 布達佩斯' };
       mBox.innerHTML = MARKETS_DATA.map((m, idx) => {
         const checked = localStorage.getItem(LS_PREFIX + m.id) === '1';
+        const mPhoto = MARKET_PHOTOS[m.id];
         return `
-          <div class="market-card" data-country="${m.country}" style="padding:13px;">
-            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
-              <div>
-                <span class="badge badge-primary">${flagMap[m.country]}</span>
-                <span class="badge badge-gold">${m.day}</span>
-                <div style="font-family:var(--font-serif);font-size:1.02em;font-weight:800;margin-top:5px;color:var(--text);">${idx + 1}. ${m.name}</div>
-                <div style="font-size:0.8em;color:var(--wine);font-weight:700;margin-top:2px;">🕒 ${m.hours}</div>
+          <div class="market-card" data-country="${m.country}">
+            ${mPhoto ? `
+              <div class="market-photo-wrap" onclick="openPhotoLightbox('${mPhoto}', ${JSON.stringify(m.name).replace(/"/g, '&quot;')}, ${JSON.stringify('🕒 ' + m.hours + '｜' + m.day).replace(/"/g, '&quot;')})">
+                <img src="${mPhoto}" alt="${escapeHtml(m.name)}" loading="lazy" />
+                <span class="market-photo-badge">🔍 實景大圖</span>
               </div>
-              <button class="visit-toggle" style="${checked ? 'background:var(--success-bg);color:var(--success);border-color:var(--success);' : ''}" onclick="toggleSimpleCheck('${m.id}')">${checked ? '✅ 已逛' : '✓ 未逛'}</button>
-            </div>
-            <div class="highlight-box">✨ <strong>2026 市集亮點：</strong>${m.highlight2026}</div>
-            <div class="mug-box">☕ <strong>限定馬克杯樣式：</strong>${m.mug2026}</div>
-            <div class="btn-row" style="margin-top:8px;">
-              <a class="btn btn-outline btn-sm" href="${gmapUrl(m.map)}" target="_blank" rel="noopener">📍 地圖</a>
-              <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('${m.tab}')">📅 前往行程</button>
+            ` : ''}
+            <div style="padding:13px;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+                <div>
+                  <span class="badge badge-primary">${flagMap[m.country]}</span>
+                  <span class="badge badge-gold">${m.day}</span>
+                  <div style="font-family:var(--font-serif);font-size:1.02em;font-weight:800;margin-top:5px;color:var(--text);">${idx + 1}. ${m.name}</div>
+                  <div style="font-size:0.8em;color:var(--wine);font-weight:700;margin-top:2px;">🕒 ${m.hours}</div>
+                </div>
+                <button class="visit-toggle" style="${checked ? 'background:var(--success-bg);color:var(--success);border-color:var(--success);' : ''}" onclick="toggleSimpleCheck('${m.id}')">${checked ? '✅ 已逛' : '✓ 未逛'}</button>
+              </div>
+              <div class="highlight-box">✨ <strong>2026 市集亮點：</strong>${m.highlight2026}</div>
+              <div class="mug-box">
+                <div class="mug-flex">
+                  <div class="mug-svg-box" onclick="openMugLightbox('${m.id}')">
+                    ${renderMugSvg(m.id)}
+                    <div class="mug-svg-zoom">🔍 看杯款</div>
+                  </div>
+                  <div style="flex:1;min-width:0;">
+                    ☕ <strong>限定馬克杯樣式：</strong>${m.mug2026}
+                  </div>
+                </div>
+              </div>
+              <div class="btn-row" style="margin-top:8px;">
+                <a class="btn btn-outline btn-sm" href="${gmapUrl(m.map)}" target="_blank" rel="noopener">📍 地圖</a>
+                <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('${m.tab}')">📅 前往行程</button>
+              </div>
             </div>
           </div>
         `;
