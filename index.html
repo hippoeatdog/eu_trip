@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-font="large">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -439,6 +439,52 @@
     .badge-warn { background: var(--warning-bg); color: var(--warning); border: 1px solid var(--warning-border); }
     .badge-success { background: var(--success-bg); color: var(--success); }
     .badge-purple { background: var(--purple-soft); color: var(--purple); }
+    .badge-wc {
+      background: #DFF2E9;
+      color: #145A3E;
+      border: 1px solid #74B598;
+      font-weight: 800;
+    }
+    [data-theme="dark"] .badge-wc {
+      background: rgba(16, 185, 129, 0.22);
+      color: #A7F3D0;
+      border-color: rgba(110, 231, 183, 0.5);
+    }
+    .supermarket-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      background: var(--surface-pure);
+      border: 1px dashed var(--border-strong);
+      font-size: 0.82em;
+    }
+    .supermarket-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    .mkt-callout-tip {
+      background: #FCFBF8 !important;
+      border: 1.5px solid #6D222D !important;
+      color: #18352B !important;
+      font-family: var(--font-sans) !important;
+      font-size: 10px !important;
+      line-height: 1.28 !important;
+      font-weight: 900 !important;
+      padding: 1.5px 6px !important;
+      border-radius: 999px !important;
+      box-shadow: 0 2px 7px rgba(24, 53, 43, 0.28) !important;
+      white-space: nowrap !important;
+    }
+    .mkt-callout-tip.home-callout {
+      background: #18352B !important;
+      border-color: #C6A468 !important;
+      color: #FAF6EE !important;
+    }
+    #marketsMapCanvas {
+      height: 340px;
+    }
 
     /* Progress Bar */
     .progress-wrap {
@@ -1834,7 +1880,7 @@
               <div style="text-align:right;"><div class="flight-time">17:40</div><div class="flight-airport">TPE 台北 (12/28)</div></div>
             </div>
             <div class="alert-box alert-danger" style="margin-top:8px;">
-              🚨 <strong>歐盟最後離境國退稅提醒：</strong>維也納＆布達佩斯所有退稅品全在 <strong>BUD 布達佩斯機場</strong> 蓋章！有退稅務必 <strong>15:45</strong> 從 Moxy 出發（先去 2A/2B 入境層海關驗貨蓋章，再去 2B 托運行李！）。
+              🚨 <strong>歐盟最後離境國退稅提醒：</strong>維也納＆布達佩斯所有退稅品全在 <strong>BUD 布達佩斯機場</strong> 蓋章！<strong>有退稅最晚 15:30 必抵 Moxy 取行李、15:45 準時出發</strong>（無退稅最晚 16:00 取行李、16:15 出發）！
             </div>
           </div>
         </div>
@@ -1862,7 +1908,16 @@
             步行 6–8 分鐘達 Wien Hbf. 中央車站！車站內 <strong>INTERSPAR 超市週日照常開 (06:00–23:00)</strong>。
           </div>
           <div class="senior-tip" style="margin-top:6px;">
-            🧳 <strong>Day 1 確定規則：</strong>維也納 Airbnb <strong>不可提前寄放行李</strong>！抵中央車站直接寄放 <strong>Wien Hbf. 地下層大型寄物櫃 (€3.5–4.5)</strong>，14:30 領行李走 6–8 分直接進房！
+            🧳 <strong>Day 1 確定規則：</strong>維也納 Airbnb <strong>不可提前寄放行李</strong>！抵中央車站直接寄放 <strong>Wien Hbf. 地下層大型寄物櫃 (€3.5–4.5)</strong>，14:00 領行李走 6–8 分直接進房！
+          </div>
+          <div class="supermarket-box">
+            <strong>🛒 維也納住宿附近超市（點擊直接導航）：</strong>
+            <div class="supermarket-links">
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Keplerplatz+13+1100+Wien" target="_blank" rel="noopener">🛒 SPAR (走4分)</a>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=HOFER+Favoritenstrasse+81+1100+Wien" target="_blank" rel="noopener">🛒 HOFER 平價 (走5分)</a>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=BILLA+Favoritenstrasse+97+1100+Wien" target="_blank" rel="noopener">🛒 BILLA (走5分)</a>
+              <a class="btn btn-success btn-sm" href="https://www.google.com/maps/search/?api=1&query=INTERSPAR+Wien+Hauptbahnhof" target="_blank" rel="noopener">🌟 INTERSPAR 車站(週日開! 06-23)</a>
+            </div>
           </div>
           <div class="btn-row">
             <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Humboldtgasse+25,+1100+Wien" target="_blank" rel="noopener">📍 Google Maps</a>
@@ -1878,10 +1933,19 @@
           </div>
           <div style="font-size:0.9em;font-weight:700;margin-top:4px;color:var(--text);">Wesselényi utca 8, 1077 Budapest</div>
           <div style="font-size:0.83em;color:var(--text-secondary);margin-top:3px;">
-            猶太區核心，步行 2 分鐘有 SPAR 超市，<strong>12/24 平安夜＆ 12/25 聖誕夜連兩晚自煮</strong>超方便！
+            猶太區核心，步行 2–4 分鐘有兩家 SPAR 與 24H 超市，<strong>12/24 平安夜＆ 12/25 聖誕夜連兩晚自煮</strong>超方便！
           </div>
           <div class="senior-tip" style="margin-top:6px;">
-            🚕 <strong>Day 5 確定規則：</strong>布達佩斯 Airbnb <strong>不可提前放行李、14:00 準時 Check-in</strong>！且 Astoria 地鐵無電梯，抵東站直接叫 <strong>Bolt (~2,500 Ft)</strong> 去民宿旁吃 13:15 熱午餐，14:00 準時進房零折返！
+            🚕 <strong>Day 5 確定規則：</strong>布達佩斯 Airbnb <strong>不可提前放行李、14:00 開始 Check-in</strong>！抵東站直接叫 <strong>Bolt (~2,500 Ft)</strong> 去隔壁 1 分鐘已訂位的 <strong>13:30 Gettó Gulyás</strong> 吃熱午餐，吃完走 1 分進房零折返！
+          </div>
+          <div class="supermarket-box">
+            <strong>🛒 布達佩斯 Airbnb 附近超市（點擊直接導航）：</strong>
+            <div class="supermarket-links">
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Supermarket+Karoly+korut+20+Budapest" target="_blank" rel="noopener">🛒 SPAR Károly (走2分)</a>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest" target="_blank" rel="noopener">🛒 SPAR Klauzál 生鮮齊 (走4分)</a>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Roni+ABC+Wesselenyi+utca+18+Budapest" target="_blank" rel="noopener">🌙 Roni ABC 24H (走2分)</a>
+              <a class="btn btn-success btn-sm" href="https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest" target="_blank" rel="noopener">🌟 Lidl 大型平價 (走8分)</a>
+            </div>
           </div>
           <div class="btn-row">
             <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Wesselenyi+utca+8,+1077+Budapest" target="_blank" rel="noopener">📍 Google Maps</a>
@@ -1899,6 +1963,15 @@
           <div style="font-size:0.83em;color:var(--text-secondary);margin-top:3px;">
             距前一站 Airbnb 平路步行約 <strong>6–8 分鐘（550m）</strong>，24H 櫃台隨時寄放行李超省心！
           </div>
+          <div class="supermarket-box">
+            <strong>🛒 Moxy 飯店附近超市（Day 10 週日照常開！）：</strong>
+            <div class="supermarket-links">
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest" target="_blank" rel="noopener">🛒 SPAR Klauzál (走3分)</a>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Roni+ABC+Kazinczy+utca+24+Budapest" target="_blank" rel="noopener">🌙 Roni ABC 24H (走2分)</a>
+              <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Erzsebet+korut+24+Budapest" target="_blank" rel="noopener">🛒 City SPAR (走5分)</a>
+              <a class="btn btn-success btn-sm" href="https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest" target="_blank" rel="noopener">🌟 Lidl 補貨大象餅乾 (走8分)</a>
+            </div>
+          </div>
           <div class="btn-row">
             <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=Moxy+Budapest+Downtown" target="_blank" rel="noopener">📍 Google Maps</a>
             <button class="btn btn-outline btn-sm" type="button" onclick="openFullscreenCard('Moxy Budapest Downtown', 'Kazinczy utca 48, 1075 Budapest, Hungary\n布達佩斯 Moxy 飯店', '🇭🇺 請載我們到這裡 (Kérem, vigyen ide)')">🚕 給司機看</button>
@@ -1910,7 +1983,7 @@
       <!-- Confirmed Bookings -->
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title">✅ 已固定／已預訂重要行程（8 項）</h2>
+          <h2 class="card-title">✅ 已固定／已預訂重要行程（9 項）</h2>
           <span class="badge badge-success">核心全數搞定</span>
         </div>
         <ul class="note-list">
@@ -1940,7 +2013,7 @@
             <span class="note-icon">🎻</span>
             <div style="flex:1;">
               <strong>12/20 (日) 16:00｜美泉宮橘園音樂會＋Imperial Lights 燈節套票（已訂購・€84/人）</strong><br/>
-              <span style="font-size:0.85em;color:var(--text-secondary);">Schönbrunn Palace Orangery（15:30 開放入場、16:00–17:45 音樂會 ➔ 17:50 無縫逛燈節！）</span>
+              <span style="font-size:0.85em;color:var(--text-secondary);">Schönbrunn Palace Orangery（⚠️ <strong>C 區自由入座，務必 15:15 提早到門口排隊搶 C 區最前排！</strong>15:30 開門）</span>
               <div class="btn-row" style="margin-top:5px;">
                 <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Orangerie+Schonbrunn+Vienna" target="_blank" rel="noopener">📍 橘園地圖</a>
                 <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day3')">查看 D03</button>
@@ -1966,6 +2039,17 @@
               <div class="btn-row" style="margin-top:5px;">
                 <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day5')">查看 D05</button>
                 <button class="btn btn-gold btn-sm" type="button" onclick="switchTab('tab-markets')">🎫 憑證庫</button>
+              </div>
+            </div>
+          </li>
+          <li class="note-item">
+            <span class="note-icon">🍲</span>
+            <div style="flex:1;">
+              <strong>12/22 (二) 13:30｜布達佩斯 Gettó Gulyás 午餐（已訂位！）</strong><br/>
+              <span style="font-size:0.85em;color:var(--text-secondary);">Wesselényi utca 18（距民宿僅 1 分鐘！正宗匈牙利燉肉＆紅椒牛肉湯）</span>
+              <div class="btn-row" style="margin-top:5px;">
+                <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Getto+Gulyas+Budapest" target="_blank" rel="noopener">📍 地圖</a>
+                <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day5')">查看 D05</button>
               </div>
             </div>
           </li>
@@ -2139,6 +2223,23 @@
           <span class="day-meta-pill">🥾 2026 紅玻璃靴杯回歸</span>
           <span class="day-meta-pill">🍷 Pfand 押金 €4–5</span>
           <span class="day-meta-pill">🍲 布達佩斯 Daily Meal</span>
+        </div>
+      </div>
+
+      <!-- Christmas Markets Map (Speech-Bubble Callouts Matching Uploaded Reference!) -->
+      <div class="day-map-card">
+        <div class="day-map-head">
+          <h3 class="day-map-title">🗺️ 我們會去的 11 大聖誕市集分佈總圖</h3>
+          <span class="badge badge-gold">含車站＆住宿相對位置</span>
+        </div>
+        <div class="map-preset-bar" id="mktMapCityBar">
+          <button class="map-preset-btn active" type="button" onclick="renderMarketsMap('AT', this)">🇦🇹 維也納 (8 大市集)</button>
+          <button class="map-preset-btn" type="button" onclick="renderMarketsMap('SK', this)">🇸🇰 布拉提斯拉瓦 (1)</button>
+          <button class="map-preset-btn" type="button" onclick="renderMarketsMap('HU', this)">🇭🇺 布達佩斯 (2)</button>
+        </div>
+        <div id="marketsMapCanvas" class="day-map-canvas" style="height:310px;"></div>
+        <div style="font-size:0.78em;color:var(--text-secondary);margin-top:7px;">
+          💡 紅框白底氣泡為<strong>本次會造訪的聖誕市集（含造訪天數）</strong>、深松綠為<strong>中央車站／住宿點</strong>，點任一地標直接看限定杯款與導航！
         </div>
       </div>
 
@@ -2686,7 +2787,7 @@
       {
         id: 'mkt-2', country: 'AT', day: 'Day 1 (12/18)', tab: 'tab-day1',
         name: '瑪麗亞·特蕾莎廣場 (Maria-Theresien-Platz)', hours: '11:00–21:00',
-        highlight2026: '🎉 <strong>2025 停辦一年後、2026 盛大回歸慶祝 20 週年！</strong>座落於藝術史＆自然史兩座對稱皇室博物館之間，圍繞女皇雕像，夜色點燈氣勢全城最強。',
+        highlight2026: '🎉 <strong>2025 因廣場整修＆招標停辦一年後，2026/11/20–12/26 盛大回歸！</strong>座落於藝術史＆自然史兩座對稱皇室博物館之間、環繞女皇雕像，夜色點燈氣勢全城最強，70+ 木屋工藝攤超好逛！',
         mug2026: '👑 <strong>20 週年皇室典雅陶瓷杯 ＆ 精選攤位紅玻璃靴杯</strong>，搭配雙博物館剪影與女皇廣場字樣，端莊好拍！（押金約 €5）',
         map: 'Maria-Theresien-Platz+Christmas+Market+Vienna'
       },
@@ -2735,9 +2836,9 @@
       {
         id: 'mkt-9', country: 'SK', day: 'Day 4 (12/21)', tab: 'tab-day4',
         name: '布拉提斯拉瓦老城廣場＆城堡市集 (Hlavné námestie)', hours: '10:00–22:00',
-        highlight2026: '物價比維也納親民 3 成、濃濃在地人情味！必吃現煎 <strong>Lokše 薯泥薄餅</strong>（鴨肝／罌粟籽）、炭烤豬肉堡與溫潤蜂蜜酒（Medovina）；城堡廣場更有中世紀手作市集。',
+        highlight2026: '物價比維也納親民 3 成、濃濃在地人情味！必吃 <strong>斯洛伐克傳統酸菜湯（Kapustnica）</strong>、<strong>熱蜂蜜酒（Teplá medovina）</strong>、現煎 <strong>Lokše 薯泥薄餅</strong> 與炭烤豬肉堡（Cigánska pečienka）！',
         mug2026: '🇸🇰 <strong>「斯洛伐克年度環保主題紀念杯」</strong>，全面推行環保押金循環制，官方主場攤位推出印有當年度冬季插畫與斯國徽飾的專屬杯款！（押金 €2–4）',
-        map: 'Hlavne+namestie+Bratislava'
+        map: 'https://maps.app.goo.gl/DAxQgcU7CtcMWDbm6'
       },
       {
         id: 'mkt-10', country: 'HU', day: 'Day 5 & Day 8', tab: 'tab-day5',
@@ -2760,10 +2861,10 @@
       {
         key: 'day1', tabId: 'tab-day1', num: 1, date: '12/18 (五)', flag: '🇦🇹', city: '維也納 Vienna',
         bannerClass: 'day-banner-at1', temp: '-1°C ~ 4°C', sunset: '~16:02',
-        shortTitle: '抵達維也納・舊城區・補眠・Viet Thao 河粉・Spittelberg',
-        title: '抵達維也納・舊城區慢遊・補眠・河粉暖胃',
-        route: ['✈️ VIE 機場', '🧳 車站寄行李', '⛪ 聖史蒂芬教堂', '🧸 Jellycat 1', '🥞 Demel', '🛌 回房補眠 2h', '🍜 Viet Thao', '🎄 雙聖誕市集'],
-        alert: '🩺 <strong>今日體力調節策略：</strong>剛下 16.5 小時紅眼班機，<strong>絕不趕場！</strong>行李優先寄放中央車站省力、14:30 讓父母進房躺平補眠 2 小時；原訂趕 19:00 關門的 Herr und Frau Klein 已移至 Day 2 下午從容逛！',
+        shortTitle: '抵達維也納・舊城・平躺 1h・霍夫堡＆格拉本點燈・Viet Thao・雙市集',
+        title: '抵達維也納・舊城美食・平躺 1h 充電・霍夫堡點燈・河粉暖胃',
+        route: ['✈️ VIE 機場', '🧳 車站寄物櫃', '⛪ 聖史蒂芬', '🧸 Jellycat', '🥞 舊城三名店', '🛌 平躺 1h', '✨ 霍夫堡＆格拉本點燈', '🍜 Viet Thao', '🎄 雙聖誕市集'],
+        alert: '🩺 <strong>今日體力調節策略：</strong>剛下紅眼機，抵中央車站直接寄物櫃（Airbnb 不可提前放）➔ 14:15 進房<strong>平躺 1 小時快速回血</strong>，15:50 趁 16:02 日落黃金時刻加碼拍<strong>霍夫堡＆格拉本大街巨型黃金吊燈點燈</strong>，再吃熱騰騰越南河粉！',
         notes: [
           { icon: '🚄', html: '<strong>機場 ➔ 市區省錢法：</strong>先買「7 天維也納交通卡」（推薦 3 張紙本 €28.90/人統一保管），再於 ÖBB 售票機加買 <strong>€2.30 機場延伸票</strong> 搭 Railjet 15 分鐘直達中央車站！' },
           { icon: '🍜', html: '<strong>晚餐：</strong>Viet Thao Restaurant（週五 17:00 開門，<strong>強烈建議事前訂位</strong>，熱騰騰越南牛肉河粉最解長輩舟車勞頓！）' },
@@ -2816,45 +2917,64 @@
             connector: '🚶 <strong>步行 4 分鐘：</strong>轉進 Dorotheergasse 巷弄吃百年名店輕食。'
           },
           {
-            id: 'd1-5', time: '12:05', cat: 'food', badge: '🥞 午餐＆午茶', badgeClass: 'badge-accent',
-            title: 'Buffet Trzesniewski・Brioche und Brösel・Demel 皇帝煎餅',
-            note: 'Trzesniewski 點 4–6 片塗醬小麵包分食 ➔ 轉角合吃炸肉排漢堡 ➔ 對面 Demel 外帶窗口刷卡買熱騰騰皇帝煎餅（僅收刷卡）或入內喝咖啡。',
+            id: 'd1-5', time: '12:05', cat: 'food', badge: '🥞 舊城三名店', badgeClass: 'badge-accent',
+            title: 'Trzesniewski 總店・Brioche und Brösel 肉排漢堡・Demel 皇帝煎餅',
+            note: '<strong>3 店精準位置（都在大教堂步行 3–4 分圈！）：</strong><br/>① <strong>Buffet Trzesniewski 總店</strong>（<code>Dorotheergasse 1</code>，Graben 旁）：百年 22 種塗醬小麵包點 4–6 片分食。<br/>② <strong>Brioche und Brösel</strong>（<code>Rotenturmstraße 11</code>，大教堂北側 3 分）：百年炸豬排 Figlmüller 旗下街頭名店，3 人合吃酥炸肉排布里歐修漢堡！<br/>③ <strong>Café Demel</strong>（<code>Kohlmarkt 14</code>，Trzesniewski 走 3 分）：外帶窗口刷卡買熱騰騰皇帝煎餅！',
             story: {
               title: '百年「不能說名字」小麵包與茜茜公主的皇室甜點屋',
               history: '<strong>Trzesniewski</strong> 自 1902 年開業，創辦人刻意保留波蘭姓氏，還幽默自嘲「難念到沒人會念、但吃過就忘不了」，百多年來靠 22 種手工抹醬征服全城；對面 <strong>Demel（創立於 1786 年）</strong> 則是正牌哈布斯堡皇室御用甜點師（k.u.k. Hofzuckerbäcker），傳說重視身材的茜茜公主每次都偷偷派僕人來買「紫羅蘭糖霜」解饞！',
               highlights: '① <strong>皇帝煎餅（Kaiserschmarrn）</strong>相傳是御廚幫法蘭茲·約瑟夫皇帝煎鬆餅時不小心弄破，靈機一動扯成小塊撒糖粉配李子醬，沒想到皇帝大讚從此流傳百年！② 透過 Demel 透明玻璃廚窗可看到師傅手工拉製極薄蘋果派皮。',
               parentLine: '「這個撕得碎碎、撒滿糖粉的皇帝煎餅，原本是皇宮廚師做壞的鬆餅，結果皇帝一吃驚為天人，變成奧地利國寶甜點！」'
             },
-            proTip: '💳 Demel 外帶窗口<strong>只收刷卡不收現金</strong>；若爸媽覺得累，優先進咖啡廳坐著喝熱飲！',
-            map: 'Cafe+Demel+Kohlmarkt+14+Wien',
-            connector: '🚇 <strong>回住宿補眠：</strong>搭 <span class="line-dot line-u1">🔴 U1</span> 回 Wien Hbf.（有寄物櫃順取行李），走 6–8 分進房。'
+            proTip: '💳 Demel 外帶窗口<strong>只收刷卡不收現金</strong>；下方已附上三家店各自的獨立地圖導航按鈕，一鍵直達不迷路！',
+            map: 'Buffet+Trzesniewski+Dorotheergasse+1+Wien',
+            extraMaps: [
+              { label: '📍 Trzesniewski 總店', url: 'Buffet+Trzesniewski+Dorotheergasse+1+Wien' },
+              { label: '🍔 Brioche 肉排漢堡', url: 'Brioche+und+Brosel+Rotenturmstrasse+11+Wien' },
+              { label: '🥞 Demel 皇帝煎餅', url: 'Cafe+Demel+Kohlmarkt+14+Wien' }
+            ],
+            connector: '🚇 <strong>13:45 回中央車站領寄物櫃行李：</strong>搭 <span class="line-dot line-u1">🔴 U1</span> 回 Wien Hbf. 領箱，步行 6–8 分進房！'
           },
           {
-            id: 'd1-6', time: '14:30', cat: 'transit', badge: '🛌 Check-in 補眠', badgeClass: 'badge-success',
-            title: 'Airbnb Check-in ＆ 讓父母平躺休息 2 小時',
-            note: 'Humboldtgasse 25｜洗臉換穿厚實保暖衣物、補貼暖暖包、徹底平躺小睡恢復紅眼航班體力！',
-            seniorTip: '🩺 這 2 小時午睡是接下來 9 天父母能否玩得開心的黃金關鍵，千萬別省略！',
+            id: 'd1-6', time: '14:00', cat: 'transit', badge: '🛌 平躺充電 1h', badgeClass: 'badge-success',
+            title: 'Airbnb Check-in ＆ 平躺休息 1 小時（14:15–15:25）',
+            note: 'Humboldtgasse 25｜洗臉換穿厚實保暖衣物、補貼暖暖包，平躺小睡 1 小時快速恢復紅眼機體力，15:35 精神奕奕再出門看日落點燈！',
+            seniorTip: '🩺 1 小時平躺就能讓血壓與精神大幅回血，接著去拍 16:02 維也納最浮誇的聖誕點燈剛剛好！',
             map: 'Humboldtgasse+25,+1100+Wien',
-            connector: '🚇 <strong>出門吃晚餐：</strong>搭 <span class="line-dot line-u1">🔴 U1</span> 僅 2 站至 Karlsplatz 站，步行 3 分鐘達餐廳。'
+            connector: '🚇 <strong>15:35 出門：</strong>搭 <span class="line-dot line-u1">🔴 U1</span> 3 站至 Stephansplatz，趁 16:02 日落賞滿城點燈！'
           },
           {
-            id: 'd1-7', time: '17:30', cat: 'food', badge: '🍜 暖胃晚餐', badgeClass: 'badge-accent',
+            id: 'd1-7', time: '15:50', cat: 'spot', badge: '✨ 加碼點燈巡禮', badgeClass: 'badge-gold',
+            title: '霍夫堡皇宮建築群（Hofburg）＆ 格拉本大街巨型水晶吊燈點燈！',
+            note: '趁 <strong>16:02 日落點燈魔幻時刻</strong> 免費漫步格拉本大街（Graben）仰望維也納最浮誇的巨型金色水晶吊燈燈海、鼠疫紀念柱（Pestsäule），穿過聖米歇爾圓頂大門走進氣勢磅礴的霍夫堡冬宮與英雄廣場（Heldenplatz）！',
+            story: {
+              title: '哈布斯堡 640 年帝國冬宮 ＆ 維也納最浮誇的「露天水晶吊燈大街」',
+              history: '<strong>霍夫堡（Hofburg）</strong> 自 1279 年起長達六百多年皆為哈布斯堡王朝冬季皇宮與帝國權力中樞，歷代皇帝不斷擴建累積成多達 18 棟建築、2,600 間房的巨型宮殿群！相鄰的 <strong>格拉本大街（Graben）</strong> 意為「護城河」，是古羅馬軍營壕溝填平而成的維也納第一精品大道，中央矗立著 1679 年黑死病退散後利奧波德一世皇帝下令興建的鍍金 <strong>「鼠疫紀念柱（Pestsäule）」</strong>！',
+              architecture: '<strong>霍夫堡聖米歇爾翼（Michaelertrakt）</strong> 採雄偉的 <strong>新巴洛克半圓弧凹面立面＋高聳銅綠穹頂</strong>，入口兩側矗立海克力斯神話雕像；<strong>鼠疫紀念柱</strong> 則是奧地利 <strong>盛期巴洛克雕塑巔峰</strong>，白色大理石雲柱盤旋而上、頂端鍍金聖三位一體耀眼奪目；聖誕期間整條 Graben 上空懸掛數十盞數公尺高的 <strong>巨型金色水晶吊燈燈飾</strong>，彷彿把皇家舞廳搬到戶外！',
+              highlights: '① 16:00–16:30 藍調時刻拍格拉本巨型吊燈＋鼠疫柱最震撼；② 穿過霍夫堡中庭欣賞夜色下的帝國皇宮建築，接著平路走 8 分鐘剛好抵達 17:30 Viet Thao 吃熱河粉！',
+              parentLine: '「維也納人把皇宮大廳的巨型水晶吊燈直接掛滿整條大街！旁邊那棟超氣派的圓頂宮殿就是哈布斯堡王朝住六百多年的『霍夫堡冬宮』！」'
+            },
+            map: 'Graben+Vienna',
+            connector: '🚶 <strong>17:15 穿過霍夫堡與歌劇院旁步行 8 分鐘：</strong>準時抵達 Viet Thao 喝熱牛肉河粉！'
+          },
+          {
+            id: 'd1-8', time: '17:30', cat: 'food', badge: '🍜 暖胃晚餐', badgeClass: 'badge-accent',
             title: 'Viet Thao Restaurant（正宗越南牛肉河粉）',
             note: 'Friedrichstraße 2｜週五 17:00 開門（⚠️ 強烈建議事前訂位！）。',
             proTip: '🍲 長途飛抵歐洲第一晚喝一碗滾燙清甜的越南牛肉河粉＋現炸春捲，爸媽絕對讚不絕口！',
             map: 'Viet+Thao+Restaurant+Friedrichstrasse+2+Wien',
-            connector: '🚋 <strong>搭 Tram 1/2/D/71 或散步 10 分鐘：</strong>前往博物館區聖誕市集。'
+            connector: '🚋 <strong>搭 Tram 1/2/D/71 或散步 8–10 分鐘：</strong>前往博物館區聖誕市集。'
           },
           {
-            id: 'd1-8', time: '19:00', cat: 'spot', badge: '🎄 雙市集夜遊', badgeClass: 'badge-primary',
-            title: 'Maria-Theresien-Platz（2026 回歸）＆ Spittelberg 文青巷弄市集',
-            note: '瑪麗亞·特蕾莎廣場市集 2026 慶祝 20 週年盛大回歸（至 21:00）➔ 過馬路穿過博物館區散步至紅磚老巷 Spittelberg 市集（至 21:30）。',
+            id: 'd1-9', time: '19:00', cat: 'spot', badge: '🎄 雙市集夜遊', badgeClass: 'badge-primary',
+            title: 'Maria-Theresien-Platz（2026 重磅回歸）＆ Spittelberg 文青巷弄市集',
+            note: '<strong>💡「回歸」是什麼＆去幹嘛？</strong>Maria-Theresien-Platz 聖誕村 <strong>2025 年因廣場翻修＆營運招標停辦一年，2026/11/20–12/26 終於正式重開！</strong>來此拍藝術史＆自然史雙子皇宮夜間打燈與女皇雕像、逛 70+ 木屋工藝攤、收 20 週年杯／紅靴杯（至 21:00）➔ 過馬路散步至紅磚老巷 Spittelberg 市集（至 21:30）！',
             story: {
               title: '「歐洲丈母娘」的雙胞胎皇室博物館 ＆ 百年文青紅磚巷',
               history: '廣場中央坐著奧地利唯一女性統治者 <strong>瑪麗亞·特蕾莎女皇</strong>（她生了 16 個孩子並透過聯姻影響全歐，包含法國瑪麗皇后，被稱作「歐洲丈母娘」）。左右兩座外觀幾乎一模一樣的藝術史與自然史博物館於 1891 年完工，用來收藏皇室數百年珍寶。過馬路的 <strong>Spittelberg</strong> 昔日是工匠與市井小民的紅磚老街區，如今保存完整的 19 世紀 Biedermeier 優雅老宅中庭！',
               architecture: '廣場兩側對稱的藝術史與自然史博物館由建築大師 Gottfried Semper 採 <strong>新文藝復興折衷主義（Neo-Renaissance）</strong> 打造，以灰白砂岩立面、八角形青銅大穹頂與古典柱廊呼應；對街 Spittelberg 則完整保留珍貴的 <strong>19 世紀畢德麥雅風格（Biedermeier）</strong> 低矮紅磚拱門宅院、優雅彩繪外牆與石板窄巷！',
-              highlights: '① 欣賞 2026 全新回歸的 20 週年博物館光影市集（尋寶 <strong>20 週年典雅杯／紅靴杯</strong>）；② 鑽進 Spittelberg 窄巷體驗全維也納最不商業化的手作職人市集（特色 <strong>文青圓陶杯</strong>）。',
-              parentLine: '「中間這位女皇就是奧地利的武則天，生了 16 個小孩把整個歐洲皇室都變成親家！左右兩棟一模一樣的大樓都是她家族蓋的博物館！」'
+              highlights: '① 欣賞 2026 停辦一年後重開的雙子皇宮光影市集（尋寶 <strong>20 週年典雅杯／紅靴杯</strong>）；② 鑽進 Spittelberg 窄巷體驗全維也納最不商業化的手作職人市集（特色 <strong>文青圓陶杯</strong>）。',
+              parentLine: '「中間這位女皇就是奧地利的武則天，生了 16 個小孩把整個歐洲皇室都變成親家！左右兩棟一模一樣的大樓都是她家族蓋的博物館，這個市集去年停辦一年、今年剛好重新回歸開張！」'
             },
             wcTip: '🚻 <strong>免費暖氣廁所：</strong>就在兩座市集中間的 <strong>MuseumsQuartier (MQ Point 主中庭)</strong>，免費現代無障礙、免買門票！',
             map: 'Spittelberg+Christmas+Market+Vienna'
@@ -2881,24 +3001,24 @@
         ],
         stops: [
           {
-            id: 'd2-1', time: '08:50', cat: 'spot', badge: '🏛️ 名校＆雙塔外觀', badgeClass: 'badge-primary',
-            title: '07:30 起床 ➔ 維也納大學 ＆ 順拍隔壁沃蒂夫教堂雙塔外觀',
-            note: '08:30 出門直達 Schottentor｜免費參觀 1365 年大學拱廊中庭，順於公園拍隔壁 99 公尺純白哥德雙塔沃蒂夫教堂外觀（不入內看付費燈光秀！）。',
+            id: 'd2-1', time: '09:05', cat: 'spot', badge: '🏛️ 大學35分＆雙塔', badgeClass: 'badge-primary',
+            title: '07:30 起床 ➔ 維也納大學（逛 35–40 分）＆ 沃蒂夫教堂外觀',
+            note: '08:45 出門搭 Tram D 直達 Schottentor｜維也納大學逛中庭與大理石主梯約 35–40 分鐘即很充裕！<strong>💡 沃蒂夫教堂白天可免費入內嗎？</strong>週六 <strong>11:00–19:00 免費開放一般參觀</strong>（免門票！早上 09:05 尚未開門先拍純白雙塔外觀，傍晚逛市政廳時 19:00 前可走 6 分鐘免費進去看哥德彩繪玻璃！）。',
             story: {
               title: '1365 年 15 位諾貝爾獎搖籃 ＆ 皇帝躲過暗殺的「感恩白塔」',
               history: '① <strong>維也納大學</strong>創立於 <strong>1365 年</strong>，孕育過佛洛伊德、薛丁格與 15 位諾貝爾獎得主；② 隔壁純白雙塔 <strong>沃蒂夫教堂（Votivkirche）</strong> 則是 1853 年 22 歲的奧地利皇帝法蘭茲·約瑟夫一世在此遭刺客刺向頸部，靠硬挺軍裝高領保住一命後，全國募款 23 年蓋來謝天的「還願教堂」！',
               architecture: '<strong>維也納大學</strong> 由名建築師 Heinrich von Ferstel 採 <strong>義大利高文藝復興式（Neo-Renaissance）</strong> 設計，對稱拱廊中庭（Arkadenhof）宛如佛羅倫斯貴族宮殿；隔壁 <strong>沃蒂夫教堂</strong> 竟出自同一位建築師之手，卻改採純粹的 <strong>法式新哥德式（Neo-Gothic）</strong>，兩座 99 公尺純白砂岩鏤空雙塔、飛扶壁與玫瑰花窗對比強烈，堪稱環城大道歷史主義雙絕！',
-              highlights: '① 走進大學四方對稱的 <strong>Arkadenhof 拱廊中庭</strong> 賞 154 座學者半身像；② 白天在公園拍沃蒂夫 99 公尺純白哥德雙塔最清楚壯麗，免進無暖氣教堂挨凍！',
-              parentLine: '「這間大學創立於明朝初年，出過 15 個諾貝爾獎得主！旁邊那座白色大教堂是皇帝當年散步被刺殺、靠軍裝領子救命後蓋來謝天的，我們在外面拍最漂亮的白天外觀就好！」'
+              highlights: '① 走進大學四方對稱的 <strong>Arkadenhof 拱廊中庭</strong> 賞 154 座學者半身像（逛 35–40 分剛好）；② 週六 11:00–19:00 沃蒂夫教堂主殿免費開放，不看晚上付費燈光秀也能白天免費賞彩繪玻璃！',
+              parentLine: '「這間大學創立於明朝初年，出過 15 個諾貝爾獎得主！旁邊那座白色大教堂是皇帝當年散步被刺殺、靠軍裝領子救命後蓋來謝天的，白天天氣好拍純白雙塔超美！」'
             },
             wcTip: '🚻 <strong>免費乾淨廁所：</strong>校內一樓走廊設有免費暖氣洗手間，逛完再出發去市集最安心！',
             map: 'University+of+Vienna',
-            connector: '🚶 <strong>平路步行 6 分鐘：</strong>穿過古老街巷即達弗雷永廣場。'
+            connector: '🚶 <strong>平路步行 6 分鐘：</strong>穿過古老街巷即達弗雷永＆阿姆霍夫雙老市集！'
           },
           {
-            id: 'd2-2', time: '10:00', cat: 'spot', badge: '🎄 1772 老市集', badgeClass: 'badge-primary',
-            title: '弗雷永廣場老維也納聖誕市集（Freyung）',
-            note: '10:00–21:00｜一開市就來逛最古雅不喧囂，主打傳統手工木雕、吹製玻璃球與 46m 巨型馬槽。',
+            id: 'd2-2', time: '09:55', cat: 'spot', badge: '🎄 1772 雙老市集', badgeClass: 'badge-primary',
+            title: '弗雷永廣場老市集（Freyung）＆ 順逛隔壁阿姆霍夫市集（Am Hof）',
+            note: '10:00–21:00｜一開市先逛 1772 年弗雷永老市集拍 46m 巨型馬槽，再步行 2 分鐘順逛精美的 <strong>Am Hof 阿姆霍夫市集</strong>，一路散步銜接 11:45 安可鐘剛剛好！',
             story: {
               title: '從 1772 年傳承至今的「老維也納」與 46 公尺巨型馬槽',
               history: '「Freyung」源自德文「自由／庇護」，中世紀起凡逃入這座修道院廣場領地的人皆享有三天免受逮捕的庇護權。廣場上的聖誕市集自 <strong>1772 年</strong>起便已存在，是維也納歷史最悠久的傳統市集，堅持拒絕廉價量產商品！',
@@ -3071,20 +3191,20 @@
               parentLine: '「這座大圓頂教堂是三百年前維也納躲過大瘟疫蓋來還願的，設計師把希臘神廟、羅馬石柱跟巴洛克大圓頂全部混搭在一起，裡面還有透明電梯可以直達屋頂看壁畫！」'
             },
             map: 'Karlskirche+Vienna',
-            connector: '☕ <strong>14:25 回民宿充電 1 小時：</strong>U1 僅 4 分鐘即返中央車站，15:20 準時再出發赴 16:00 橘園音樂會！'
+            connector: '☕ <strong>14:15 回民宿短休換裝充電：</strong>U1 僅 4 分鐘即返中央車站，14:50 準時出發去橘園排 C 區頭香！'
           },
           {
-            id: 'd3-6', time: '14:25', cat: 'food', badge: '☕ 回房充電 1h', badgeClass: 'badge-success',
-            title: '回民宿小憩換裝 或 Café Museum 暖氣歇腳（15:20 出發！）',
-            note: '搭 U1 僅 2 站（4 分鐘）回民宿躺 45 分鐘、換穿體面又保暖的裝備＋重貼鞋底與背部暖暖包，<strong>15:20 準時搭 U1 轉 U4 前往 Schönbrunn 站</strong>！',
-            seniorTip: '⏰ 16:00 橘園音樂會 15:30 開放進場，15:20 從民宿出門約 15:42 抵橘園門口，時間最從容不趕！',
+            id: 'd3-6', time: '14:15', cat: 'food', badge: '☕ 短休➔14:50出發', badgeClass: 'badge-success',
+            title: '回民宿短休換裝充電 ➔ 14:50 準時出發去橘園排隊！',
+            note: '搭 U1 僅 2 站（4 分鐘）回民宿換保暖體面裝備＋重貼鞋底與背部暖暖包，<strong>⚠️ 因橘園音樂會為 C 區自由入座，務必 14:50 準時搭 U1 轉 U4 出門，15:15 搶頭香抵門口排隊！</strong>',
+            seniorTip: '⏰ 橘園 15:30 開放進場，C 區無劃位！15:15 提前卡位才能幫爸媽搶到 C 區最前排正中央三連座！',
             map: 'Cafe+Museum+Vienna',
-            connector: '🚇 <strong>15:20 搭 U1 轉 <span class="line-dot line-u4">🟢 U4</span> 至 Schönbrunn 站：</strong>出站往西步行 3 分即達橘園 Orangery！'
+            connector: '🚇 <strong>14:50 準時搭 U1 轉 <span class="line-dot line-u4">🟢 U4</span> 至 Schönbrunn 站：</strong>出站往西步行 3 分，15:15 抵橘園門口搶頭香排隊！'
           },
           {
-            id: 'd3-7', time: '16:00', cat: 'spot', badge: '🎻 已訂套票 €84', badgeClass: 'badge-success',
-            title: '美泉宮橘園（Schönbrunn Palace Orangery）古典音樂會',
-            note: '<strong>已訂購 €84/人 音樂會＋燈節套票！</strong>15:30 開放入場（建議 15:40 報到寄放厚外套），16:00–17:45（約 1 小時 45 分含中場休息）於全室內暖氣皇家大廳聆聽莫札特與小約翰·史特勞斯經典名曲！',
+            id: 'd3-7', time: '15:15', cat: 'spot', badge: '🎻 C區提早排隊(已訂)', badgeClass: 'badge-success',
+            title: '15:15 排隊搶 C 區前排 ➔ 16:00 美泉宮橘園（Orangery）古典音樂會',
+            note: '<strong>已訂購 €84/人 音樂會＋燈節套票（C 區自由入座）！</strong>15:15 先到橘園門口排隊 ➔ <strong>15:30 一開門立刻進去選 C 區最前排正中央三連座！</strong>16:00–17:45（約 1 小時 45 分含中場休息）於全室內暖氣皇家大廳聆聽莫札特與小約翰·史特勞斯名曲！',
             story: {
               title: '1786 年莫札特親自「打擂台」的皇家音樂廳：歐洲最長巴洛克玻璃橘園',
               history: '1786 年 2 月，約瑟夫二世皇帝為了款待貴賓，在美泉宮橘園舉辦了一場史上最傳奇的<strong>「音樂對決」</strong>——由 <strong>莫札特（Mozart）</strong> 與宮廷樂長 <strong>薩里耶利（Salieri）</strong> 在長廳兩端各搭舞台輪流首演歌劇較勁！從此橘園成為維也納最富歷史傳奇色彩的音樂殿堂，至今每晚由美泉宮室內樂團搭配聲樂家與芭蕾舞者重現皇室沙龍盛況！',
@@ -3171,9 +3291,9 @@
           {
             id: 'd4-4', time: '12:30', cat: 'food', badge: '🍲 斯國午餐＆市集', badgeClass: 'badge-accent',
             title: '斯洛伐克傳統餐廳午餐 ＆ 老城聖誕市集（Hlavné námestie）',
-            note: '推薦 Bratislavský Meštiansky Pivovar 或 Slovak Pub：必點蒜頭麵包濃湯、起司麵疙瘩與香烤鴨腿；飯後逛老城聖誕市集吃 <strong>Lokše 薯泥薄餅</strong>、喝溫熱<strong>蜂蜜酒（Medovina）</strong>＆收藏 2026 斯國限定杯！',
+            note: '推薦 Bratislavský Meštiansky Pivovar 或 Slovak Pub 與老城廣場市集！<br/><strong>📋 必點斯洛伐克文對照菜單：</strong><br/>• 🥣 <strong>斯洛伐克傳統聖誕酸菜湯</strong>：<code>Kapustnica</code>（煙燻香腸＋酸菜＋蘑菇，暖胃第一名！）<br/>• 🍯 <strong>熱蜂蜜酒</strong>：<code>Teplá medovina</code>（或 <code>Medovina</code>，香甜順口！）<br/>• 🥞 <strong>薯泥薄餅</strong>：<code>Lokše</code> ｜ 🥣 <strong>蒜頭麵包濃湯</strong>：<code>Cesnaková polievka v chlebe</code> ｜ 🧀 <strong>起司麵疙瘩</strong>：<code>Bryndzové halušky</code>',
             wcTip: '🚻 <strong>免費神級公廁：</strong>就在老城廣場步行 2 分鐘、大主教宮後方的 <strong>Uršulínska 街免費現代無障礙公廁</strong>，超乾淨免投幣！',
-            map: 'Hlavne+namestie+Bratislava',
+            map: 'https://maps.app.goo.gl/DAxQgcU7CtcMWDbm6',
             connector: '🚶 <strong>平路步行 10 分鐘：</strong>往東散步欣賞夢幻粉藍小教堂。'
           },
           {
@@ -3227,8 +3347,8 @@
         bannerClass: 'day-banner-hu1', temp: '-2°C ~ 4°C', sunset: '~15:58',
         shortTitle: '07:30 起床・RJX 269 跨國・Bolt 進房・宮殿午茶・18:00 《胡桃鉗》',
         title: '跨國移動日・布達佩斯 Bolt 無痛進房・歌劇院《胡桃鉗》',
-        route: ['⏰ 07:30起床', '🚄 RJX 269 跨國', '🎫 BKK 買齊票', '🍲 Bolt 吃午餐', '🏠 14:00 準時進房', '☕ Párisi Udvar', '🩰 18:00 胡桃鉗', '✨ 聖殿戶外光雕'],
-        alert: '🚕 <strong>今日兩大關鍵規則：</strong>① 布達佩斯 Airbnb <strong>確定不可提前放行李，14:00 開始 Check-in</strong>！抵東站買好票後直接叫 <strong>Bolt (~NT$200)</strong> 去民宿旁餐廳吃 13:15 熱午餐（完美避開 Astoria 無電梯長梯！），吃完走 2 分剛好 <strong>14:00 準時進房</strong>！',
+        route: ['⏰ 07:30起床', '🚄 RJX 269 跨國', '🎫 BKK 買齊票', '🍲 13:30 Gettó Gulyás', '🏠 14:30 進房放行李', '☕ Párisi Udvar', '🩰 18:00 胡桃鉗', '✨ 聖殿戶外光雕'],
+        alert: '🚕 <strong>今日兩大關鍵規則：</strong>① 布達佩斯 Airbnb <strong>確定不可提前放行李，14:00 開始 Check-in</strong>！抵東站買好票後直接叫 <strong>Bolt (~NT$200)</strong> 直達隔壁 1 分鐘已訂位的 <strong>13:30 Gettó Gulyás</strong> 吃熱午餐（行李放旁），吃完走 1 分鐘直接進房零折返！',
         notes: [
           { icon: '🎫', html: '<strong>東站 BKK 紫色機一次買齊紙本票：</strong>3 張 72h 卡 (5,750 Ft×3，設 13:30 生效) ＋ 3 張 24h 卡 (2,750 Ft×3，設 <strong>12/26 09:15 生效至 12/27 09:15</strong>！) ＋ 1 組 10 次單程券 (4,500 Ft)。' },
           { icon: '🩰', html: '<strong>18:00《胡桃鉗》（14 排，已訂票）：</strong>17:20 進場賞金箔大廳與寄放厚大衣，穿著 Smart Casual 拍照更有儀式感！' },
@@ -3255,23 +3375,24 @@
             connector: '🎫 <strong>12:45 買齊紙本交通票卡 ➔ 直接叫 <span class="line-dot line-bolt">🚕 Bolt</span> 送達 Airbnb！</strong>'
           },
           {
-            id: 'd5-2', time: '13:15', cat: 'food', badge: '🍲 先吃熱午餐', badgeClass: 'badge-accent',
-            title: 'Bolt 直達猶太區吃熱午餐（Drum Cafe 或 Gettó Gulyás，行李放旁）',
-            note: '因民宿確定不可提前放行李且 14:00 才開門！東站叫 Bolt 10 分直達民宿旁 2 分鐘餐廳，先喝滾燙匈牙利紅椒牛肉湯（Gulyás）暖胃，吃完走 2 分鐘剛好 14:00 準時進房，零折返零寄物費！',
-            seniorTip: '🚕 用台幣 $200 叫 Bolt 避開 Astoria 無電梯深層地鐵，又能無縫銜接 14:00 入住！',
-            map: 'Drum+Cafe+Budapest',
-            connector: '🚶 <strong>13:55 步行 2 分鐘：</strong>14:00 準時辦理 Airbnb 入住放行李！'
+            id: 'd5-2', time: '13:30', cat: 'food', badge: '🍲 已訂位 13:30', badgeClass: 'badge-success',
+            title: 'Gettó Gulyás 正宗匈牙利燉肉牛肉湯午餐（已訂位・行李放旁）',
+            note: '<strong>已訂位 13:30｜Wesselényi utca 18（就在 Airbnb 隔壁步行僅 1 分鐘！）</strong>｜因民宿 14:00 才開門且不可提前放行李，東站買完票叫 Bolt 10 分直達餐廳門口，大啖超好評匈牙利紅椒牛肉湯（Gulyás）與慢燉紅椒雞，吃完走 1 分鐘順順進房零折返！',
+            seniorTip: '🚕 用台幣 $200 叫 Bolt 避開 Astoria 無電梯深層地鐵，又能無縫銜接 13:30 訂位與 14:00 後入住！',
+            map: 'Getto+Gulyas+Budapest',
+            driver: { main: 'Gettó Gulyás', sub: 'Wesselényi utca 18, 1077 Budapest (13:30 Booked)', label: '🍲 布達佩斯已訂位餐廳' },
+            connector: '🚶 <strong>14:25 步行僅 1 分鐘：</strong>直接回隔壁 Airbnb 辦理 Check-in 放行李！'
           },
           {
-            id: 'd5-3', time: '14:00', cat: 'transit', badge: '🏠 14:00 Check-in', badgeClass: 'badge-primary',
-            title: 'Wesselényi utca 8 Airbnb 準時 Check-in 放行李',
-            note: '14:00 準時進房卸下大行李、上廁所稍作梳洗休息（72 小時交通卡已於 13:30 生效，一路用到 12/25 13:30！）。',
+            id: 'd5-3', time: '14:30', cat: 'transit', badge: '🏠 Check-in 放行李', badgeClass: 'badge-primary',
+            title: 'Wesselényi utca 8 Airbnb 辦理 Check-in 放行李（14:00 起可入住）',
+            note: '進房卸下大行李、上廁所稍作梳洗休息（72 小時交通卡已於 13:30 生效，一路用到 12/25 13:30！）。',
             map: 'Wesselenyi+utca+8,+1077+Budapest',
             driver: { main: 'Wesselényi utca 8, 1077 Budapest', sub: 'Hungary (District VII, Jewish Quarter)', label: '🇭🇺 布達佩斯民宿' },
             connector: '🚶 <strong>步行 6 分鐘：</strong>前往全城最浮誇華麗的彩色穹頂宮殿。'
           },
           {
-            id: 'd5-4', time: '15:00', cat: 'food', badge: '☕ 宮殿午茶', badgeClass: 'badge-gold',
+            id: 'd5-4', time: '15:05', cat: 'food', badge: '☕ 宮殿午茶', badgeClass: 'badge-gold',
             title: 'Párisi Udvar Hotel Budapest（凱悅臻選飯店一樓咖啡廳）',
             note: '純拍照＋喝咖啡休息｜在金碧輝煌六角彩色玻璃穹頂下喝咖啡歇腳、拍網美全家福，16:15 回民宿稍作更衣！',
             story: {
@@ -3282,6 +3403,7 @@
               parentLine: '「這間不是皇宮喔，是一百多年前的精品百貨拱廊改建的！屋頂鑲了滿滿手工彩繪玻璃跟陶瓷，是布達佩斯最華麗的下午茶！」'
             },
             photoTip: '📸 坐在挑高金色彩繪玻璃穹頂下幫爸媽拍皇家風全家福，隨手拍都像電影劇照！',
+            wcTip: '🚻 <strong>五星免費暖氣廁所：</strong>凱悅酒店一樓大廳設有極乾淨五星洗手間！',
             map: 'Parisi+Udvar+Hotel+Budapest',
             connector: '🚇 <strong>17:05 出發：</strong>步行 12 分鐘或搭 <span class="line-dot line-m1">🟡 M1</span> 至 Opera 站即達劇院大門！'
           },
@@ -3330,17 +3452,17 @@
         ],
         stops: [
           {
-            id: 'd6-1', time: '08:30', cat: 'spot', badge: '🏰 07:30 起床出發', badgeClass: 'badge-primary',
-            title: '07:30 起床 ➔ 08:30 出發 ➔ 08:50 漁人堡 ＆ 馬加什教堂晨拍',
-            note: '搭 16 號公車輕鬆上布達城堡山，08:50–09:50 冬晨陽光柔和、避開 10:00 後大量團客，拍白色拱廊、多瑙河與對岸國會全景！',
+            id: 'd6-1', time: '08:20', cat: 'spot', badge: '🏰 09:00前免費登塔', badgeClass: 'badge-primary',
+            title: '07:30 起床 ➔ 08:20 出發 ➔ 08:40 漁人堡（09:00 前免費！）＆ 馬加什教堂',
+            note: '搭 16 號公車直上布達城堡山，<strong>08:40 抵達剛好搶在 09:00 收費前免費登上層塔樓！</strong><br/>💡 <strong>2026 漁人堡門票攻略：</strong>下層拱門觀景台<strong>全年 24H 免費</strong>；上層塔樓冬季 09:00–19:00 門票 <strong>1,700 HUF/人（約 NT$145，僅收刷卡）</strong>，<strong>早上 09:00 以前（及 19:00 後）完全免費！</strong>（註：12/24–31 全天免費）',
             story: {
               title: '七座尖塔訴說建國傳奇 ＆ 茜茜公主的彩色屋頂加冕教堂',
               history: '雪白童話般的 <strong>漁人堡</strong> 建於 1895–1902 年，中世紀時此處為魚市場，戰時則由英勇的「漁夫公會」負責死守這段城牆而得名！堡上 <strong>7 座圓錐尖塔</strong>象徵西元 896 年帶領匈牙利人（馬札爾人）來到喀爾巴阡盆地建國的 7 位部落首領。旁邊鋪滿七彩 Zsolnay 陶瓷瓦的 <strong>馬加什教堂</strong> 擁有逾 700 年歷史，1867 年法蘭茲·約瑟夫與茜茜公主便在此加冕為匈牙利國王與王后！',
               architecture: '<strong>漁人堡</strong> 由建築師 Frigyes Schulek 採 <strong>新羅馬式（Neo-Romanesque）</strong> 白色石灰岩長廊、圓拱窗與 7 座圓錐童話尖塔打造；緊鄰的 <strong>馬加什教堂</strong> 則是 <strong>晚期哥德與新哥德式</strong> 融合，屋頂鋪滿色彩斑斕的菱格紋 <strong>Zsolnay 彩釉陶瓦</strong>，一白一彩形成全歐最經典的建築對比！',
-              highlights: '① 站在漁人堡白色石拱門框裡拍對岸金光閃耀的國會大廈（全布達佩斯最紅明信片角度！）；② 找找廣場中央騎馬的開國國王聖伊什特萬銅像！',
-              parentLine: '「這裡之所以叫漁人堡，是因為古時候打仗時是由旁邊魚市場的漁夫們自發守城！那七座像巫師帽的白色尖塔，代表建立匈牙利的七大部落喔！」'
+              highlights: '① 08:40 抵達先衝上層塔樓免費俯瞰全景，再下樓拍白色石拱門框裡的國會大廈（全布達佩斯最紅明信片角度！）；② 找找廣場中央騎馬的開國國王聖伊什特萬銅像！',
+              parentLine: '「這裡之所以叫漁人堡，是因為古時候打仗時是由旁邊魚市場的漁夫們自發守城！我們特別趕在 9 點前上來，連原本要買票的上層塔樓都免費隨便拍喔！」'
             },
-            photoTip: '📸 冬季清晨漁人堡上層塔樓多為免費開放，趁團客未至拍出包場感全家福！',
+            photoTip: '📸 08:40–09:00 搶攻免費上層塔樓＋團客未至，拍出包場感全家福！',
             map: 'Fisherman\'s+Bastion+Budapest',
             connector: '🚶 <strong>下山緩坡步行 10 分鐘：</strong>至布達山腳 Krisztina tér 傳奇烘焙坊。'
           },
@@ -3361,6 +3483,7 @@
             id: 'd6-3', time: '10:25', cat: 'food', badge: '☕ 精品咖啡暖身', badgeClass: 'badge-accent',
             title: 'Csészényi Café and Coffee Bean Roaster',
             note: 'Krisztina krt. 34（週三 08:00–20:00）｜點杯自家烘焙拿鐵或手沖，讓爸媽吹暖氣歇腳順便上洗手間！',
+            wcTip: '🚻 <strong>免費廁所：</strong>店內消費可舒適用乾淨洗手間；往河岸走 4 分另有 <strong>Várkert Bazár 免費地下公廁</strong>！',
             map: 'Cseszenyi+Cafe+and+Coffee+Bean+Roaster+Budapest',
             connector: '🚋 <strong>搭西岸 19 號景觀電車：</strong>坐靠河側直視對岸國會大廈，至 Batthyány tér 步行 5 分鐘！'
           },
@@ -3410,10 +3533,10 @@
       {
         key: 'day7', tabId: 'tab-day7', num: 7, date: '12/24 (四)', flag: '🎄', city: '布達佩斯・平安夜',
         bannerClass: 'day-banner-hu3', temp: '-2°C ~ 3°C', sunset: '~15:58',
-        shortTitle: '07:30 起床・平安夜・Lehel 市場・中央市場・2 號電車・自煮大餐',
-        title: '平安夜慢活日・在地雙市場・2 號景觀電車・家庭自煮大餐',
-        route: ['⏰ 07:30起床', '🥐 Déryné 早餐', '🧺 Lehel 市場', '🏛️ 中央市場＆自由橋', '🚋 2 號景觀電車', '🏠 13:30 準時返房', '🍷 18:30 平安夜大餐'],
-        alert: '🚨 <strong>平安夜（12/24）極重要交通停駛警報：</strong>① 所有市場＆商店於 <strong>12:00–13:00 打烊</strong>；② <strong>布達佩斯所有日間電車（含 2 號電車！）與公車約 15:00–16:00 全面停駛</strong>，地鐵約 16:00–18:00 停駛！請務必於 <strong>13:30–14:30 前順利回到民宿</strong>，且上午在市場先買好今日午餐熟食！',
+        shortTitle: '07:30 起床・平安夜雙市場・2 號電車・佩斯街景巡禮・15:00 前返房自煮',
+        title: '平安夜慢活日・在地雙市場・2 號電車・佩斯街景巡禮・家庭自煮',
+        route: ['⏰ 07:30起床', '🥐 Déryné 早餐', '🧺 Lehel 市場', '🏛️ 中央市場＆自由橋', '🚋 2 號景觀電車', '🚶 佩斯平安夜街景', '🏠 14:50 返房自煮'],
+        alert: '🚨 <strong>平安夜（12/24）極重要交通停駛警報：</strong>① 市場＆商店於 <strong>12:00–13:00 打烊</strong>；② <strong>布達佩斯所有日間電車與公車約 15:00–16:00 停駛</strong>！因此 12:45 安排的「佩斯街景散步線」<strong>全程位於民宿步行 10 分鐘圈內</strong>，不依賴公車電車，抓 <strong>14:50（15:00 前）穩穩走回民宿附近街道！</strong>',
         notes: [
           { icon: '🥐', html: '<strong>07:30 起床 ➔ 08:00 早餐：</strong>在民宿烤熱昨天買的 Déryné 法式可頌與麵包配熱茶／咖啡。' },
           { icon: '🌭', html: '<strong>補齊今日午餐＆明晚新鮮蔬果：</strong>上午在 Lehel 市場或中央市場 1F 順買熱食當今日午餐，也可順補新鮮青菜水果給明晚 12/25 自煮加菜！' },
@@ -3460,23 +3583,36 @@
             connector: '🚋 <strong>就在市場正門口 Fővám tér 站上車！</strong>'
           },
           {
-            id: 'd7-4', time: '11:50', cat: 'spot', badge: '🚋 世界最美電車', badgeClass: 'badge-gold',
+            id: 'd7-4', time: '11:40', cat: 'spot', badge: '🚋 世界最美電車', badgeClass: 'badge-gold',
             title: '搭乘「2 號多瑙河景觀黃色電車」（往北坐左側靠河！）',
-            note: '搭 2 / 2B / 23 號電車沿多瑙河岸行駛，無須走路即可飽覽布達城堡、鏈子橋與宏偉國會大廈！',
+            note: '搭 2 / 2B / 23 號電車沿多瑙河岸行駛，無須走路即可飽覽布達城堡、鏈子橋與宏偉國會大廈，至 Kossuth Lajos tér 再往南折返至 Vigadó tér 下車！',
             story: {
               title: '《國家地理雜誌》欽點：世界十大最美電車路線！',
               history: '行駛於佩斯多瑙河畔的 <strong>2 號黃色老電車</strong>，軌道緊貼多瑙河堤防與 UNESCO 世界遺產岸線，只需一張普通市區票就能像坐敞篷觀光巴士般把自由橋、伊麗莎白橋、鏈子橋、布達皇宮與國會大廈一網打盡，長年名列《國家地理雜誌》全球十大景觀電車！',
               highlights: '① 上車後請幫爸媽挑<strong>面向行車方向的左側靠窗座</strong>，整路都是無敵多瑙河明信片視角！',
               parentLine: '「這班黃色 2 號電車被《國家地理雜誌》評為全世界最美的十大電車之一，坐著吹暖氣就能把多瑙河所有名勝看一輪！」'
             },
-            seniorTip: '🚨 務必於 13:30–14:00 下車返房，切忌逗留到 15:00 日間電車全面停駛！',
             map: 'Fovam+ter+Budapest',
-            connector: '🚶 <strong>約 13:30 安心返抵 Airbnb！</strong>'
+            connector: '🚶 <strong>12:45 於 Vigadó tér 下車展開平安夜市區街景散步（全程走路就能回民宿！）：</strong>'
           },
           {
-            id: 'd7-5', time: '13:30', cat: 'food', badge: '🍷 平安夜大餐', badgeClass: 'badge-success',
-            title: '回 Airbnb 吃市場輕午餐、悠閒備料 ➔ 18:30 溫馨自煮平安夜大餐',
-            note: '窗外是靜謐的中歐平安夜，一家三口在暖呼呼的公寓裡一起煮熱湯、煎牛排／義大利麵、配匈牙利紅酒或貴腐酒，最獨一無二的家庭回憶！',
+            id: 'd7-5', time: '12:45', cat: 'spot', badge: '🚶 平安夜街景巡禮', badgeClass: 'badge-primary',
+            title: '佩斯多瑙河長廊・小公主銅像・Fashion Street 彩燈・聖殿平安夜最後巡禮',
+            note: '<strong>全程位於 Airbnb 步行 10 分鐘圈內，完全不怕 15:00 電車停駛！</strong><br/>① 沿 <strong>多瑙河佩斯長廊</strong> 找欄杆上戴紙皇冠的可愛 <strong>「小公主銅像（Little Princess）」</strong> ＆拍對岸布達皇宮；<br/>② 漫步 <strong>弗洛斯馬提廣場聖誕燈飾</strong> ➔ 穿過 <strong>Fashion Street（Deák Ferenc utca）巨型平安夜彩燈天幕</strong>；<br/>③ 經 <strong>Erzsébet tér（布達佩斯之眼）</strong> 與 <strong>聖殿廣場最後巡禮（12/24 開至 14:00！）</strong> ➔ 慢步猶太區彩繪老街，<strong>抓 14:50 前回到民宿周邊街道！</strong>',
+            story: {
+              title: '欄杆上的「小公主銅像」＆ 布達佩斯最靜謐浪漫的平安夜午後',
+              history: '坐在多瑙河電車軌道旁欄杆上的 <strong>小公主銅像（Kiskirálylány）</strong> 由雕塑家 László Marton 依他五歲愛女愛穿報紙王冠、披浴袍扮公主的童年模樣創作！平安夜午後的布達佩斯街頭逐漸安靜下來、金黃聖誕彩燈點亮百年新藝術建築群，是攝影迷最愛的「零擁擠魔幻時刻」！',
+              architecture: '沿途穿過的 <strong>Vigadó 音樂廳</strong>（1865 年浪漫主義摩爾風浮雕立面）與 <strong>Fashion Street（Deák Ferenc utca）</strong> 兩側 19 世紀末 <strong>折衷主義石砌商樓</strong> 飾滿精緻雕花陽台與巨型冬季燈幕，優雅如露天建築博物館！',
+              highlights: '① 幫爸媽跟欄杆上的小公主銅像合照（據說摸她的膝蓋會帶來好運與童心！）；② 14:00 前可在聖殿廣場最後巡禮拍空景聖誕樹，14:50 穩穩走回民宿！',
+              parentLine: '「欄杆上那尊戴皇冠的小銅像是雕塑家照自己 5 歲女兒愛披浴袍扮公主的樣子做的，趁平安夜下午街上最安靜漂亮，我們散步慢慢走回民宿開伙！」'
+            },
+            map: 'Little+Princess+Statue+Budapest',
+            connector: '🚶 <strong>14:50 準時回到民宿附近街道進房（避開 15:00 交通停駛潮！）：</strong>'
+          },
+          {
+            id: 'd7-6', time: '14:50', cat: 'food', badge: '🍷 15:00前返房自煮', badgeClass: 'badge-success',
+            title: '14:50 返抵 Airbnb 吃市場輕午餐、悠閒備料 ➔ 18:30 溫馨自煮平安夜大餐',
+            note: '15:00 前穩穩回到暖呼呼的公寓！先吃上午菜市場買的熱食點心、一起洗菜備料，18:30 端出一家三口親手烹調的平安夜熱湯、牛排／義大利麵配匈牙利紅酒或貴腐酒，最獨一無二的家庭回憶！',
             map: 'Wesselenyi+utca+8,+1077+Budapest'
           }
         ]
@@ -3657,8 +3793,8 @@
         bannerClass: 'day-banner-hu6', temp: '-1°C ~ 4°C', sunset: '~16:00',
         shortTitle: '路線 B 排滿版！New York Café・週日廢墟市集・鏈子橋＆布達皇宮交接・掃貨返台',
         title: '路線 B 精華滿載！宮廷早餐・週日農夫市集・布達皇宮衛兵交接・退稅返台',
-        route: ['⏰ 07:30起床', '☕ New York Café', '🌿 Szimpla週日市集', '✡️ 菸草街會堂', '🌉 鏈子橋＆布達皇宮', '🍽️ 安德拉什＆Menza', '🛍️ 瓦茨街掃貨', '🧾 15:45 赴機場'],
-        alert: '🌟 <strong>Day 10 路線 B 滿載精華攻略：</strong>① <strong>New York Café 07:00 開門且白天僅現場排隊</strong>，08:30 搶先去吃早餐比下午少排 45 分鐘！② 收割飯店同條街的 <strong>Szimpla Kert 週日農夫市集</strong> ＋ 跨鏈子橋看 <strong>布達皇宮＆12:00 總統府正午大交接</strong>！③ <strong>有退稅務必 15:45 從 Moxy 出發</strong>（先去 BUD 2A/2B 入境層海關蓋章再托運！）。',
+        route: ['⏰ 07:30起床', '☕ New York Café', '🌿 Szimpla週日市集', '✡️ 菸草街會堂', '🌉 鏈子橋＆布達皇宮', '🍽️ 安德拉什＆Menza', '🛍️ 瓦茨街掃貨', '⏰ 15:30 取行李赴機場'],
+        alert: '🌟 <strong>Day 10 路線 B 滿載精華＆取行李鐵律：</strong>① <strong>New York Café 07:00 開門僅現場排隊</strong>，08:30 搶早場少排 45 分！② 收割 <strong>Szimpla Kert 週日農夫市集</strong> ＋ 跨鏈子橋看 <strong>布達皇宮＆12:00 總統府交接</strong>！③ <strong>⏰ 取行李死線：有退稅最晚 15:30 一定要到 Moxy 取行李、15:45 準時出發</strong>（無退稅最晚 16:00 取行李、16:15 出發）！',
         notes: [
           { icon: '☕', html: '<strong>08:30 New York Café 神順序：</strong>07:00–11:00 供應宮廷早餐、免下午人龍，且 09:15 前還可用昨日 24h 卡！（若偶遇長隊備案為安德拉什大街百年 Művész Kávéház）' },
           { icon: '🚕', html: '<strong>城堡 ➔ Menza 省力密技：</strong>12:35 看完 12:00 總統府大交接直接從城堡叫 <strong>Bolt 計程車 (~2,200 Ft ≈ NT$190)</strong> 僅 8 分鐘直達 Menza 門口，免轉兩趟車又省單程票！' },
@@ -3733,6 +3869,7 @@
               parentLine: '「前幾天我們去的是城堡北邊的漁人堡，今天帶爸媽走百年鏈子橋搭電梯上南邊真正的『布達大皇宮』，剛好趕上中午 12 點總統府最帥的花式甩槍衛兵交接！」'
             },
             seniorTip: '🚕 12:35 逛完皇宮直接叫 <strong>Bolt 計程車 (~2,200 Ft ≈ NT$190)</strong> 僅 8 分鐘直達 Menza 餐廳門口，免搭公車轉地鐵省體力！',
+            wcTip: '🚻 <strong>免費乾淨廁所：</strong>城堡山腳景觀電梯旁的 <strong>Várkert Bazár 地下公廁</strong>完全免費專人維護！',
             map: 'Buda+Castle+Budapest',
             driver: { main: 'Sándor-palota / Budavári Palota', sub: 'Szent György tér, 1014 Budapest (Buda Castle)', label: '👑 布達皇宮＆總統府' },
             connector: '🚕 <strong>12:35 叫 Bolt 8 分鐘直抵李斯特廣場 Menza 享壓軸熱午餐！</strong>'
@@ -3757,12 +3894,12 @@
             note: '週日照常營業！打卡 <strong>Erzsébet tér 布達佩斯之眼摩天輪</strong> ➔ 漫步 <strong>Fashion Street＆瓦茨街</strong> 與 <strong>Gozsdu 週日藝術手作市集（GoArt! 10:00–17:00）</strong> ➔ 進超市把行李塞滿 <strong>Elephant 大象餅乾、Tokaji Aszú 貴腐酒（挑 5+ Puttonyos！）、Szamos 杏仁糖、紅椒粉與鵝肝醬罐頭</strong>！',
             proTip: '🍷 超過 100ml 液體／貴腐酒／鵝肝醬罐頭務必於回 Moxy 取行李時塞入<strong>托運大箱</strong>並用厚毛衣包妥防撞！',
             map: 'Vaci+utca+Budapest',
-            connector: '🚕 <strong>15:45（有退稅）／ 16:15（無退稅）回 Moxy 取行李直奔機場！</strong>'
+            connector: '⏰ <strong>取行李死線：有退稅最晚 15:30 一定要回到 Moxy 取行李（無退稅最晚 16:00）！</strong>'
           },
           {
-            id: 'd10-8', time: '15:45', cat: 'transit', badge: '🧾 赴機場辦退稅', badgeClass: 'badge-warn',
-            title: 'Moxy 取行李 ➔ 搭 Bolt（或 100E）前往布達佩斯機場 (BUD)',
-            note: '① 先推行李至 <strong>2A/2B 入境層海關櫃台</strong> 蓋退稅章 ➔ ② 回 <strong>2B 土航櫃台</strong> 托運行李 ➔ ③ 過安檢於 SkyCourt Interchange 領退稅金 ➔ ④ 搭乘 <strong>20:05 TK1038</strong> 經伊斯坦堡轉 TK24（12/28 17:40 平安抵台）！',
+            id: 'd10-8', time: '15:30', cat: 'transit', badge: '⏰ 15:30必抵取行李', badgeClass: 'badge-warn',
+            title: '最晚 15:30 必抵 Moxy 取行李 ➔ 15:45 準時搭 Bolt 赴布達佩斯機場 (BUD)',
+            note: '<strong>⚠️ 最後時間死線：</strong>有辦退稅務必 <strong>15:30 抵 Moxy 領行李</strong>（留 15 分鐘把剛買的貴腐酒／戰利品塞進托運箱＆上廁所），<strong>15:45 準時上車</strong>（無退稅最晚 16:00 抵 Moxy、16:15 出發）！<br/>抵機場順序：① 先推行李至 <strong>2A/2B 入境層海關櫃台</strong> 蓋退稅章 ➔ ② 回 <strong>2B 土航櫃台</strong> 托運行李 ➔ ③ 過安檢於 SkyCourt 領退稅金 ➔ ④ 搭 <strong>20:05 TK1038</strong> 返台！',
             seniorTip: '🛫 回程伊斯坦堡轉機時間為 1h40m（00:15 ➔ 01:55），下機後請帶爸媽直接依紅色 Transfer 指標前往台北班機登機門，時間非常充裕別慌張！',
             map: 'Budapest+Ferenc+Liszt+International+Airport',
             driver: { main: 'Budapest Liszt Ferenc Airport (Terminal 2B)', sub: 'Repülőtér 2B — Turkish Airlines TK1038 (20:05)', label: '✈️ 布達佩斯機場 2B 航廈' }
@@ -3954,6 +4091,8 @@
     }
 
     function gmapUrl(query) {
+      if (!query) return 'https://www.google.com/maps';
+      if (/^https?:\/\//i.test(query)) return query;
       return 'https://www.google.com/maps/search/?api=1&query=' + query;
     }
 
@@ -3980,9 +4119,10 @@
       'd1-3': [{ src: 'images/d1-3.jpg', cap: '聖史蒂芬大教堂與彩瓦屋頂' }],
       'd1-4': [{ src: 'images/d1-4.jpg', cap: 'Steffl 百貨（Kärntner Str. 19）' }],
       'd1-5': [{ src: 'images/d1-5.jpg', cap: 'Demel 百年皇室甜點店' }, { src: 'images/d1-6.jpg', cap: '現煎熱騰騰皇帝煎餅' }],
-      'd1-6': [{ src: 'images/d3-8.jpg', cap: '中央車站周邊返房補眠充電' }],
-      'd1-7': [{ src: 'images/d1-7.jpg', cap: '暖胃越南牛肉河粉示意' }],
-      'd1-8': [{ src: 'images/d1-8.jpg', cap: '瑪麗亞·特蕾莎廣場' }, { src: 'images/d2-7.jpg', cap: 'Spittelberg 文青巷弄市集' }],
+      'd1-6': [{ src: 'images/d3-8.jpg', cap: '中央車站周邊返房平躺充電 1h' }],
+      'd1-7': [{ src: 'images/d1-hofburg.jpg', cap: '格拉本大街巨型聖誕吊燈與鼠疫柱' }],
+      'd1-8': [{ src: 'images/d1-7.jpg', cap: '暖胃越南牛肉河粉示意' }],
+      'd1-9': [{ src: 'images/d1-8.jpg', cap: '瑪麗亞·特蕾莎廣場（2026 回歸）' }, { src: 'images/d2-7.jpg', cap: 'Spittelberg 文青巷弄市集' }],
 
       'd2-1': [{ src: 'images/d2-1.jpg', cap: '1365 年維也納大學主樓' }, { src: 'images/d2-9.jpg', cap: '隔壁 99m 沃蒂夫教堂雙塔外觀' }],
       'd2-2': [{ src: 'images/d2-2.jpg', cap: '1772 弗雷永老維也納聖誕市集' }],
@@ -4031,7 +4171,8 @@
       'd7-2': [{ src: 'images/d7-2.jpg', cap: 'Lehel 市民菜市場' }],
       'd7-3': [{ src: 'images/d7-3.jpg', cap: '布達佩斯中央市場' }, { src: 'images/extra-liberty-bridge.jpg', cap: '復古綠色自由橋' }],
       'd7-4': [{ src: 'images/d7-4.jpg', cap: '世界最美 2 號黃色景觀電車' }],
-      'd7-5': [{ src: 'images/d7-5.jpg', cap: '溫馨平安夜家庭燭光大餐示意' }],
+      'd7-5': [{ src: 'images/d10-vaci.jpg', cap: '佩斯市中心與 Fashion Street 平安夜街景' }, { src: 'images/d8-4.jpg', cap: '多瑙河佩斯長廊賞對岸布達皇宮' }],
+      'd7-6': [{ src: 'images/d7-5.jpg', cap: '溫馨平安夜家庭燭光大餐示意' }],
 
       'd8-1': [{ src: 'images/d8-1.jpg', cap: '1896 百年世界遺產黃線地鐵 M1' }],
       'd8-2': [{ src: 'images/d8-2.jpg', cap: '英雄廣場' }, { src: 'images/d8-3.jpg', cap: '沃伊達奇城堡' }, { src: 'images/extra-szechenyi.jpg', cap: '塞切尼溫泉宮殿' }],
@@ -4237,6 +4378,7 @@
               <div class="stop-header">
                 <div class="stop-header-left">
                   <span class="stop-time">${s.time}</span>
+                  ${s.wcTip ? `<span class="badge badge-wc" title="此站點附近有免費乾淨廁所">🚻 免費廁所</span>` : ''}
                   <span class="badge ${s.badgeClass}">${s.badge}</span>
                 </div>
                 <button class="visit-toggle" type="button" onclick="toggleVisited('${s.id}','${d.key}')">${isVisited ? '✅ 已造訪' : '✓ 未完成'}</button>
@@ -4250,7 +4392,7 @@
               ${s.seniorTip ? `<div class="senior-tip">${s.seniorTip}</div>` : ''}
               ${s.wcTip ? `<div class="wc-inline">${s.wcTip}</div>` : ''}
               <div class="stop-actions">
-                ${s.map ? `<a class="btn btn-outline btn-sm" href="${gmapUrl(s.map)}" target="_blank" rel="noopener">📍 地圖導航</a>` : ''}
+                ${s.extraMaps ? s.extraMaps.map(em => `<a class="btn btn-outline btn-sm" href="${gmapUrl(em.url)}" target="_blank" rel="noopener">${em.label}</a>`).join('') : (s.map ? `<a class="btn btn-outline btn-sm" href="${gmapUrl(s.map)}" target="_blank" rel="noopener">📍 地圖導航</a>` : '')}
                 ${driverBtn}
               </div>
             </div>
@@ -4523,10 +4665,11 @@
       'd1-2': { lat: 48.18510, lng: 16.37640, short: 'Wien Hbf 寄物', mode: 'transit' },
       'd1-3': { lat: 48.20850, lng: 16.37310, short: '聖史蒂芬教堂', mode: 'walk' },
       'd1-4': { lat: 48.20630, lng: 16.37170, short: 'Steffl Jellycat', mode: 'walk' },
-      'd1-5': { lat: 48.20860, lng: 16.36720, short: 'Demel 皇帝煎餅', mode: 'transit' },
+      'd1-5': { lat: 48.20860, lng: 16.36720, short: '舊城三名店', mode: 'transit' },
       'd1-6': { lat: 48.17985, lng: 16.37788, short: '維也納 Airbnb', mode: 'transit' },
-      'd1-7': { lat: 48.20126, lng: 16.36861, short: 'Viet Thao 河粉', mode: 'walk' },
-      'd1-8': { lat: 48.20380, lng: 16.35780, short: '特蕾莎＆Spittelberg', mode: 'walk' },
+      'd1-7': { lat: 48.20880, lng: 16.36980, short: '霍夫堡＆格拉本點燈', mode: 'walk' },
+      'd1-8': { lat: 48.20126, lng: 16.36861, short: 'Viet Thao 河粉', mode: 'walk' },
+      'd1-9': { lat: 48.20380, lng: 16.35780, short: '特蕾莎＆Spittelberg', mode: 'walk' },
 
       // Day 2: Classic Vienna
       'd2-1': { lat: 48.21320, lng: 16.36000, short: '維也納大學/雙塔', mode: 'walk' },
@@ -4546,7 +4689,7 @@
       'd3-4': { lat: 48.18530, lng: 16.31200, short: '美泉宮市集午餐', mode: 'transit' },
       'd3-5': { lat: 48.19830, lng: 16.37180, short: '卡爾教堂＆市集', mode: 'walk' },
       'd3-6': { lat: 48.20100, lng: 16.36770, short: '回房充電 1h', mode: 'transit' },
-      'd3-7': { lat: 48.18560, lng: 16.31770, short: '16:00 橘園音樂會', mode: 'walk' },
+      'd3-7': { lat: 48.18560, lng: 16.31770, short: '15:15 排橘園C區', mode: 'walk' },
       'd3-8': { lat: 48.18430, lng: 16.31930, short: '17:50 玫瑰燈節', mode: 'transit' },
       'd3-9': { lat: 48.18510, lng: 16.37640, short: '中央車站週日超市', mode: 'walk' },
 
@@ -4561,7 +4704,7 @@
 
       // Day 5: Vienna -> Budapest & Nutcracker
       'd5-1': { lat: 48.18510, lng: 16.37640, short: 'Wien Hbf RJX269', mode: 'transit' },
-      'd5-2': { lat: 47.49790, lng: 19.05950, short: 'Drum Cafe 午餐', mode: 'walk' },
+      'd5-2': { lat: 47.49745, lng: 19.06165, short: 'Gettó Gulyás (已訂)', mode: 'walk' },
       'd5-3': { lat: 47.49695, lng: 19.06063, short: '布達佩斯 Airbnb', mode: 'walk' },
       'd5-4': { lat: 47.49300, lng: 19.05480, short: 'Párisi Udvar', mode: 'walk' },
       'd5-5': { lat: 47.50270, lng: 19.05830, short: '國家歌劇院胡桃鉗', mode: 'walk' },
@@ -4576,12 +4719,13 @@
       'd6-6': { lat: 47.49570, lng: 19.05820, short: 'SPAR 兩晚採買', mode: 'walk' },
       'd6-7': { lat: 47.49670, lng: 19.05070, short: 'Odu＆弗洛斯馬提', mode: 'walk' },
 
-      // Day 7: Christmas Eve Markets & Tram 2
+      // Day 7: Christmas Eve Markets, Tram 2 & Pest Streetscapes
       'd7-1': { lat: 47.49695, lng: 19.06063, short: 'Airbnb 早餐', mode: 'transit' },
       'd7-2': { lat: 47.51770, lng: 19.06040, short: 'Lehel 菜市場', mode: 'transit' },
       'd7-3': { lat: 47.48700, lng: 19.05840, short: '中央市場＆自由橋', mode: 'transit' },
       'd7-4': { lat: 47.49580, lng: 19.04880, short: '2 號多瑙河電車', mode: 'walk' },
-      'd7-5': { lat: 47.49695, lng: 19.06063, short: '平安夜自煮大餐', mode: 'walk' },
+      'd7-5': { lat: 47.49780, lng: 19.05180, short: '小公主＆佩斯街景', mode: 'walk' },
+      'd7-6': { lat: 47.49695, lng: 19.06063, short: '14:50 返房自煮', mode: 'walk' },
 
       // Day 8: Christmas Day Heroes Sq & Danube Cruise
       'd8-1': { lat: 47.49695, lng: 19.06063, short: 'Airbnb 聖誕早餐', mode: 'transit' },
@@ -4612,7 +4756,7 @@
 
     const DAY_MAP_PRESETS = {
       day1: [
-        { label: '🏙️ 維也納市區放大', ids: ['d1-2','d1-3','d1-4','d1-5','d1-6','d1-7','d1-8'] },
+        { label: '🏙️ 維也納市區放大', ids: ['d1-2','d1-3','d1-4','d1-5','d1-6','d1-7','d1-8','d1-9'] },
         { label: '✈️ 含機場全路線', ids: null }
       ],
       day3: [
@@ -4979,11 +5123,127 @@
       overviewMapInstance = { map, tileLayer };
     }
 
+    let marketsMapInstance = null;
+    let currentMarketsMapCity = 'AT';
+
+    const MARKET_MAP_POINTS = {
+      AT: {
+        padTL: [42, 34],
+        padBR: [82, 38],
+        maxZoom: 13.5,
+        homes: [
+          { lat: 48.1851, lng: 16.3764, label: '🚆 Wien Hbf＆住宿', dir: 'bottom', off: [-6, 10] }
+        ],
+        markets: [
+          { id: 'mkt-1', lat: 48.2085, lng: 16.3731, label: 'D1 史蒂芬廣場', dir: 'right', off: [8, -6] },
+          { id: 'mkt-2', lat: 48.2045, lng: 16.3607, label: 'D1 特蕾莎廣場', dir: 'bottom', off: [-6, 14] },
+          { id: 'mkt-3', lat: 48.2028, lng: 16.3547, label: 'D1 斯皮特爾貝格', dir: 'left', off: [-8, 0] },
+          { id: 'mkt-4', lat: 48.2117, lng: 16.3656, label: 'D2 弗雷永＆Am Hof', dir: 'top', off: [18, -10] },
+          { id: 'mkt-5', lat: 48.2108, lng: 16.3578, label: 'D2 維也納市政廳', dir: 'left', off: [-8, -8] },
+          { id: 'mkt-6', lat: 48.1852, lng: 16.3128, label: 'D3 美泉宮市集', dir: 'bottom', off: [14, 8] },
+          { id: 'mkt-7', lat: 48.1983, lng: 16.3718, label: 'D3 卡爾藝術市集', dir: 'right', off: [8, -2] },
+          { id: 'mkt-8', lat: 48.1915, lng: 16.3809, label: 'D4 上美景宮', dir: 'right', off: [8, 8] }
+        ]
+      },
+      SK: {
+        padTL: [64, 44],
+        padBR: [84, 48],
+        maxZoom: 14,
+        homes: [
+          { lat: 48.1586, lng: 17.1066, label: '🚆 Bratislava 火車站', dir: 'top', off: [0, -6] },
+          { lat: 48.1421, lng: 17.1000, label: '🏰 布拉提斯拉瓦城堡', dir: 'bottom', off: [8, 8] }
+        ],
+        markets: [
+          { id: 'mkt-9', lat: 48.1435, lng: 17.1086, label: 'D4 老城廣場聖誕市集', dir: 'right', off: [8, -4] }
+        ]
+      },
+      HU: {
+        padTL: [64, 52],
+        padBR: [64, 58],
+        maxZoom: 15,
+        homes: [
+          { lat: 47.49695, lng: 19.06063, label: '🏠 布達佩斯 Airbnb', dir: 'bottom', off: [-6, 26] },
+          { lat: 47.49925, lng: 19.06070, label: '🏨 Moxy 飯店', dir: 'top', off: [0, -8] }
+        ],
+        markets: [
+          { id: 'mkt-10', lat: 47.5009, lng: 19.0540, label: 'D5/8 聖殿廣場市集', dir: 'top', off: [0, -8] },
+          { id: 'mkt-11', lat: 47.4967, lng: 19.0507, label: 'D6 弗洛斯馬提市集', dir: 'bottom', off: [6, 6] }
+        ]
+      }
+    };
+
+    function renderMarketsMap(cityCode, btnEl) {
+      currentMarketsMapCity = cityCode || currentMarketsMapCity || 'AT';
+      if (btnEl && btnEl.parentElement) {
+        btnEl.parentElement.querySelectorAll('.map-preset-btn').forEach(b => b.classList.remove('active'));
+        btnEl.classList.add('active');
+      }
+      const el = document.getElementById('marketsMapCanvas');
+      if (!el || typeof L === 'undefined') return;
+      const cfg = MARKET_MAP_POINTS[currentMarketsMapCity] || MARKET_MAP_POINTS.AT;
+
+      let map, tileLayer, layerGroup;
+      if (marketsMapInstance && marketsMapInstance.map) {
+        map = marketsMapInstance.map;
+        tileLayer = marketsMapInstance.tileLayer;
+        layerGroup = marketsMapInstance.layerGroup;
+        layerGroup.clearLayers();
+      } else {
+        el.innerHTML = '';
+        map = L.map(el, { zoomControl: false, scrollWheelZoom: false, attributionControl: false, zoomSnap: 0.25 });
+        L.control.zoom({ position: 'bottomright' }).addTo(map);
+        tileLayer = L.tileLayer(getMapTileUrl(), { maxZoom: 18 }).addTo(map);
+        L.control.attribution({ prefix: false, position: 'bottomleft' }).addAttribution('© OpenStreetMap').addTo(map);
+        layerGroup = L.layerGroup().addTo(map);
+        marketsMapInstance = { map, tileLayer, layerGroup };
+      }
+
+      const allPts = [];
+      cfg.homes.forEach(h => {
+        allPts.push([h.lat, h.lng]);
+        L.circleMarker([h.lat, h.lng], {
+          radius: 7, color: '#C6A468', weight: 2.5, fillColor: '#18352B', fillOpacity: 1
+        }).bindTooltip(h.label, { permanent: true, direction: h.dir || 'bottom', offset: h.off || [0, 4], className: 'mkt-callout-tip home-callout' }).addTo(layerGroup);
+      });
+
+      cfg.markets.forEach(mp => {
+        allPts.push([mp.lat, mp.lng]);
+        const mObj = MARKETS_DATA.find(x => x.id === mp.id);
+        const popHtml = mObj ? `
+          <div style="font-weight:900;color:#6D222D;font-size:11.5px;">🎄 ${escapeHtml(mObj.day)} · ${escapeHtml(mObj.hours)}</div>
+          <div style="font-weight:800;margin-top:3px;color:#18352B;">${escapeHtml(mObj.name)}</div>
+          <div style="font-size:11.5px;margin-top:4px;color:#555E58;">${mObj.mug2026}</div>
+          <div class="map-pop-actions">
+            <a class="map-pop-btn primary" href="${gmapUrl(mObj.map)}" target="_blank" rel="noopener">📍 Google 導航</a>
+            <button class="map-pop-btn" type="button" onclick="switchTab('${mObj.tab}')">📅 看當日行程</button>
+          </div>
+        ` : mp.label;
+        L.circleMarker([mp.lat, mp.lng], {
+          radius: 7.5, color: '#FAF7F1', weight: 2.5, fillColor: '#B91C2E', fillOpacity: 1
+        }).bindTooltip(mp.label, { permanent: true, direction: mp.dir || 'top', offset: mp.off || [0, 0], className: 'mkt-callout-tip' })
+          .bindPopup(popHtml, { maxWidth: 240, autoPanPadding: [24, 24] })
+          .addTo(layerGroup);
+      });
+
+      const bounds = L.latLngBounds(allPts);
+      const fitOpts = {
+        paddingTopLeft: cfg.padTL || [48, 44],
+        paddingBottomRight: cfg.padBR || [48, 44],
+        maxZoom: cfg.maxZoom || 15
+      };
+      map.fitBounds(bounds, fitOpts);
+      setTimeout(() => {
+        map.invalidateSize();
+        map.fitBounds(bounds, fitOpts);
+      }, 120);
+    }
+
     function updateAllMapTiles() {
       const url = getMapTileUrl();
       Object.values(dayMapInstances).forEach(r => r?.tileLayer?.setUrl(url));
       fsMapInstance?.tileLayer?.setUrl(url);
       overviewMapInstance?.tileLayer?.setUrl(url);
+      marketsMapInstance?.tileLayer?.setUrl(url);
     }
 
     /* ==================== TAB SWITCHING & COPY DAY ==================== */
@@ -4998,6 +5258,8 @@
       if (tabId && tabId.startsWith('tab-day')) {
         const dayKey = tabId.replace('tab-', '');
         setTimeout(() => ensureDayMap(dayKey), 40);
+      } else if (tabId === 'tab-markets') {
+        setTimeout(() => renderMarketsMap(currentMarketsMapCity), 50);
       }
       if (!skipScrollTop) window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
     }
@@ -5528,11 +5790,11 @@
       btn.textContent = mode === 'large' ? 'Aa 標準' : 'Aa 大字';
     }
     function toggleFontSize() {
-      const cur = document.documentElement.getAttribute('data-font') || 'normal';
+      const cur = document.documentElement.getAttribute('data-font') || 'large';
       const next = cur === 'large' ? 'normal' : 'large';
       applyFontSize(next);
-      localStorage.setItem(LS_PREFIX + 'font', next);
-      showToast(next === 'large' ? '👓 已切換為長輩友善大字體！' : '已恢復標準字體');
+      localStorage.setItem(LS_PREFIX + 'font_v2', next);
+      showToast(next === 'large' ? '👓 已切換為長輩友善大字體！' : '已切換為標準字體');
     }
 
     function openModal(id) { document.getElementById(id)?.classList.add('open'); }
@@ -5632,7 +5894,7 @@
     /* ==================== INIT APP ==================== */
     document.addEventListener('DOMContentLoaded', () => {
       applyTheme(localStorage.getItem(LS_PREFIX + 'theme') || 'light');
-      applyFontSize(localStorage.getItem(LS_PREFIX + 'font') || 'normal');
+      applyFontSize(localStorage.getItem(LS_PREFIX + 'font_v2') || 'large');
       const savedSnow = localStorage.getItem(LS_PREFIX + 'snow');
       if (savedSnow === '0') {
         snowEnabled = false;
