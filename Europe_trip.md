@@ -172,8 +172,9 @@
 * **14:00 返回 Airbnb Check-in ＆ 平躺充電 1 小時（14:15–15:25）**：搭 U1 回中央車站領取寄物櫃行李 ➔ 步行 6–8 分進房 [Humboldtgasse 25](https://www.google.com/maps/search/?api=1&query=Humboldtgasse+25,+1100+Wien) 洗臉換厚衣、平躺小睡 1 小時快速回血！
 * **15:50 🆕 加碼順路行程：[霍夫堡皇宮（Hofburg）＆ 格拉本大街（Graben）聖誕巨型水晶吊燈點燈！](https://www.google.com/maps/search/?api=1&query=Hofburg+Palace+Vienna)**：
   * 趁 **16:02 日落點燈魔幻時刻** 漫步氣勢宏偉的霍夫堡英雄廣場（Heldenplatz）、聖米歇爾門廣場，走進 **格拉本大街（Graben）** 仰望維也納最浮誇的巨型金色水晶吊燈燈海與華麗巴洛克「鼠疫紀念柱（Pestsäule）」，免費好拍又順路去吃晚餐！
-* **17:30 晚餐：[Viet Thao Restaurant](https://www.google.com/maps/search/?api=1&query=Viet+Thao+Restaurant+Friedrichstrasse+2+Wien)**（週五 17:00 開門，**⚠️ 熱門小店強烈建議提前訂位！**）：
+* **17:30 晚餐：[Viet Thao Restaurant](https://www.google.com/maps/search/?api=1&query=Viet+Thao+Restaurant+Friedrichstrasse+2+Wien)**（`Friedrichstraße 2`，週五 17:00 開門，僅接受電話訂位 `+43 1 5852031`，或 17:00 準時開門現場候位）：
   * 享用熱騰騰的道地越南牛肉河粉與越式春捲，最符合台灣長輩胃口、瞬間消除舟車勞頓！
+  * **🔄 備案餐廳（沒訂到／客滿即轉往，步行僅 4 分鐘！）：[Gasthaus „Zur eisernen Zeit“](https://www.google.com/maps/search/?api=1&query=Gasthaus+Zur+eisernen+Zeit+Naschmarkt+Wien)**（`Naschmarkt Stand 316-320/C7, 1060 Wien`，週五 11:00–23:00）——就在納許市場（Naschmarkt）裡的百年維也納傳統小酒館，熱騰騰維也納紅椒燉牛肉（Gulasch）、炸豬排與家常熱湯都超受當地人歡迎！
 * **19:00 飯後微散步：博物館區＆文青市集**：
   * 步行約 8 分鐘抵達 [**Maria-Theresien-Platz 聖誕市集**](https://www.google.com/maps/search/?api=1&query=Maria-Theresien-Platz+Christmas+Market+Vienna)（至 21:00）——💡 **「2026 回歸」是什麼？** 2025 年因廣場整修與營運招標暫停辦了一年，**2026 年終於盛大重開（11/20–12/26）！** 來這裡拍藝術史＆自然史雙子皇宮夜間打燈與女皇雕像、逛 70+ 工藝木屋、收 20 週年杯／紅靴杯！
   * 過馬路穿過博物館區（順用 **MQ Point 免費現代廁所**）散步至 [**Spittelberg 文青巷弄市集**](https://www.google.com/maps/search/?api=1&query=Spittelberg+Christmas+Market+Vienna)（至 21:30），20:45 返房早點睡！
