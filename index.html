@@ -998,6 +998,91 @@
       border: 1px solid rgba(24, 53, 43, 0.22);
       color: var(--text);
     }
+    .review-tip {
+      margin-top: 6px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.85em;
+      line-height: 1.55;
+      background: rgba(169, 131, 68, 0.11);
+      border: 1px solid rgba(169, 131, 68, 0.38);
+      border-left: 3.5px solid var(--gold);
+      color: var(--text-body);
+    }
+    .review-tip strong { color: var(--wine); }
+    .eticket-inline-chk {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.8em;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: var(--success-bg);
+      border: 1px solid rgba(30, 107, 75, 0.35);
+      color: var(--success);
+      cursor: pointer;
+      user-select: none;
+    }
+    .eticket-inline-chk input { width: 15px; height: 15px; accent-color: var(--success); margin: 0; cursor: pointer; }
+    .history-toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .history-chapter {
+      margin-bottom: 13px;
+    }
+    .history-chapter h3 {
+      font-family: var(--font-serif);
+      font-size: 1.12em;
+      font-weight: 900;
+      color: var(--text);
+      margin: 0 0 8px;
+    }
+    .history-era {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--gold-bright);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 9px;
+      font-size: 0.9em;
+      line-height: 1.68;
+      color: var(--text-body);
+    }
+    .history-era strong { color: var(--wine); }
+    .history-era-head {
+      font-family: var(--font-serif);
+      font-weight: 900;
+      font-size: 1.02em;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .arch-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 9px;
+    }
+    @media (min-width: 540px) {
+      .arch-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .arch-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 11px 12px;
+      font-size: 0.88em;
+      line-height: 1.6;
+    }
+    .arch-card-title {
+      font-family: var(--font-serif);
+      font-weight: 900;
+      color: var(--wine);
+      font-size: 1.03em;
+      margin-bottom: 4px;
+    }
     .stop-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
 
     /* Inline Transit Connector */
@@ -1610,13 +1695,11 @@
     }
     .map-stop-pills {
       display: flex;
-      gap: 5px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      margin-top: 8px;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 9px;
       padding-bottom: 2px;
     }
-    .map-stop-pills::-webkit-scrollbar { display: none; }
     .map-stop-pill {
       flex: 0 0 auto;
       display: inline-flex;
@@ -1626,8 +1709,8 @@
       border: 1px solid var(--border);
       color: var(--text);
       border-radius: 8px;
-      padding: 4px 8px;
-      font-size: 0.76em;
+      padding: 5px 8px;
+      font-size: 0.77em;
       font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
@@ -1802,6 +1885,10 @@
         <span class="tab-main">☕ 市集/杯</span>
         <span class="tab-sub">買物/憑證</span>
       </button>
+      <button class="tab-btn" data-target="tab-history" onclick="switchTab('tab-history')">
+        <span class="tab-main">📚 深度導讀</span>
+        <span class="tab-sub">歷史/建築</span>
+      </button>
       <button class="tab-btn" data-target="tab-prep" onclick="switchTab('tab-prep')">
         <span class="tab-main">🧳 行前</span>
         <span class="tab-sub">退稅/打包</span>
@@ -1911,11 +1998,13 @@
             🧳 <strong>Day 1 確定規則：</strong>維也納 Airbnb <strong>不可提前寄放行李</strong>！抵中央車站直接寄放 <strong>Wien Hbf. 地下層大型寄物櫃 (€3.5–4.5)</strong>，14:00 領行李走 6–8 分直接進房！
           </div>
           <div class="supermarket-box">
-            <strong>🛒 維也納住宿附近超市（點擊直接導航）：</strong>
+            <strong>🛒 維也納住宿附近超市＆藥妝（點擊直接導航）：</strong>
             <div class="supermarket-links">
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Keplerplatz+13+1100+Wien" target="_blank" rel="noopener">🛒 SPAR (走4分)</a>
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=HOFER+Favoritenstrasse+81+1100+Wien" target="_blank" rel="noopener">🛒 HOFER 平價 (走5分)</a>
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=BILLA+Favoritenstrasse+97+1100+Wien" target="_blank" rel="noopener">🛒 BILLA (走5分)</a>
+              <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Muller+Favoritenstrasse+112+1100+Wien" target="_blank" rel="noopener">🧴 Müller 藥妝零食 (走5分)</a>
+              <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Muller+Am+Hauptbahnhof+1+1100+Wien" target="_blank" rel="noopener">🧴 Müller 車站店 (走8分)</a>
               <a class="btn btn-success btn-sm" href="https://www.google.com/maps/search/?api=1&query=INTERSPAR+Wien+Hauptbahnhof" target="_blank" rel="noopener">🌟 INTERSPAR 車站(週日開! 06-23)</a>
             </div>
           </div>
@@ -1939,11 +2028,13 @@
             🚕 <strong>Day 5 確定規則：</strong>布達佩斯 Airbnb <strong>不可提前放行李、14:00 開始 Check-in</strong>！抵東站直接叫 <strong>Bolt (~2,500 Ft)</strong> 去隔壁 1 分鐘已訂位的 <strong>13:30 Gettó Gulyás</strong> 吃熱午餐，吃完走 1 分進房零折返！
           </div>
           <div class="supermarket-box">
-            <strong>🛒 布達佩斯 Airbnb 附近超市（點擊直接導航）：</strong>
+            <strong>🛒 布達佩斯 Airbnb 附近超市＆藥妝（點擊直接導航）：</strong>
             <div class="supermarket-links">
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Supermarket+Karoly+korut+20+Budapest" target="_blank" rel="noopener">🛒 SPAR Károly (走2分)</a>
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest" target="_blank" rel="noopener">🛒 SPAR Klauzál 生鮮齊 (走4分)</a>
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Roni+ABC+Wesselenyi+utca+18+Budapest" target="_blank" rel="noopener">🌙 Roni ABC 24H (走2分)</a>
+              <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Muller+Vaci+utca+19-21+Budapest" target="_blank" rel="noopener">🧴 Müller Váci 旗艦店 (走7分)</a>
+              <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Muller+Blaha+Lujza+ter+5+Budapest" target="_blank" rel="noopener">🧴 Müller Blaha 店 (走9分)</a>
               <a class="btn btn-success btn-sm" href="https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest" target="_blank" rel="noopener">🌟 Lidl 大型平價 (走8分)</a>
             </div>
           </div>
@@ -1964,11 +2055,13 @@
             距前一站 Airbnb 平路步行約 <strong>6–8 分鐘（550m）</strong>，24H 櫃台隨時寄放行李超省心！
           </div>
           <div class="supermarket-box">
-            <strong>🛒 Moxy 飯店附近超市（Day 10 週日照常開！）：</strong>
+            <strong>🛒 Moxy 飯店附近超市＆藥妝（Day 10 週日多數照常開！）：</strong>
             <div class="supermarket-links">
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest" target="_blank" rel="noopener">🛒 SPAR Klauzál (走3分)</a>
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Roni+ABC+Kazinczy+utca+24+Budapest" target="_blank" rel="noopener">🌙 Roni ABC 24H (走2分)</a>
               <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=SPAR+Erzsebet+korut+24+Budapest" target="_blank" rel="noopener">🛒 City SPAR (走5分)</a>
+              <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Muller+Blaha+Lujza+ter+5+Budapest" target="_blank" rel="noopener">🧴 Müller Blaha 店 (走6分)</a>
+              <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Muller+Vaci+utca+19-21+Budapest" target="_blank" rel="noopener">🧴 Müller Váci 旗艦店 (走11分)</a>
               <a class="btn btn-success btn-sm" href="https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest" target="_blank" rel="noopener">🌟 Lidl 補貨大象餅乾 (走8分)</a>
             </div>
           </div>
@@ -1980,11 +2073,15 @@
         </div>
       </div>
 
-      <!-- Confirmed Bookings -->
+      <!-- Confirmed Bookings & Core E-Tickets (Unified!) -->
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title">✅ 已固定／已預訂重要行程（9 項）</h2>
-          <span class="badge badge-success">核心全數搞定</span>
+          <h2 class="card-title">✅ 已固定／已預訂重要行程 ＆ 已購核心電子票（9 項）</h2>
+          <span class="badge badge-success" id="coreBookProgress">0 / 5 憑證已存檔</span>
+        </div>
+        <div class="progress-wrap"><div class="progress-fill" id="coreBookBar" style="width:0%"></div></div>
+        <div style="font-size:0.8em;color:var(--text-secondary);margin:-4px 0 9px;">
+          💡 含 <strong>5 項已購電子票</strong>（可勾選標記已存入離線憑證庫）＋ <strong>4 項已訂位餐廳</strong>，所有核心預約一覽無遺！
         </div>
         <ul class="note-list">
           <li class="note-item">
@@ -2001,10 +2098,13 @@
           <li class="note-item">
             <span class="note-icon">🏰</span>
             <div style="flex:1;">
+              <span class="badge badge-gold" style="margin-bottom:3px;">🎫 已購電子票</span><br/>
               <strong>12/20 (日) 08:30｜維也納美泉宮門票（已購 3 張！）</strong><br/>
               <span style="font-size:0.85em;color:var(--text-secondary);">07:50 從民宿出發、08:15 報到領免費中文語音導覽機</span>
               <div class="btn-row" style="margin-top:5px;">
+                <label class="eticket-inline-chk"><input type="checkbox" id="chk-core-1" onchange="toggleCheck('chk-core-1')" />已存離線憑證</label>
                 <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Schonbrunn+Palace+Vienna" target="_blank" rel="noopener">📍 地圖</a>
+                <button class="btn btn-gold btn-sm" type="button" onclick="switchTab('tab-markets')">🎫 憑證庫</button>
                 <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day3')">查看 D03</button>
               </div>
             </div>
@@ -2012,10 +2112,13 @@
           <li class="note-item">
             <span class="note-icon">🎻</span>
             <div style="flex:1;">
+              <span class="badge badge-gold" style="margin-bottom:3px;">🎫 已購電子票</span><br/>
               <strong>12/20 (日) 16:00｜美泉宮橘園音樂會＋Imperial Lights 燈節套票（已訂購・€84/人）</strong><br/>
               <span style="font-size:0.85em;color:var(--text-secondary);">Schönbrunn Palace Orangery（⚠️ <strong>C 區自由入座，務必 15:15 提早到門口排隊搶 C 區最前排！</strong>15:30 開門）</span>
               <div class="btn-row" style="margin-top:5px;">
+                <label class="eticket-inline-chk"><input type="checkbox" id="chk-core-2" onchange="toggleCheck('chk-core-2')" />已存離線憑證</label>
                 <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Orangerie+Schonbrunn+Vienna" target="_blank" rel="noopener">📍 橘園地圖</a>
+                <button class="btn btn-gold btn-sm" type="button" onclick="switchTab('tab-markets')">🎫 憑證庫</button>
                 <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day3')">查看 D03</button>
               </div>
             </div>
@@ -2034,11 +2137,13 @@
           <li class="note-item">
             <span class="note-icon">🚄</span>
             <div style="flex:1;">
+              <span class="badge badge-gold" style="margin-bottom:3px;">🎫 已購電子票</span><br/>
               <strong>12/22 (二) 09:40–12:35｜ÖBB 火車 RJX 269（已購票）</strong><br/>
-              <span style="font-size:0.85em;color:var(--text-secondary);">Wien Hbf. ➔ Budapest Keleti（電子票可離線存進憑證庫）</span>
+              <span style="font-size:0.85em;color:var(--text-secondary);">Wien Hbf. ➔ Budapest Keleti（跨國直達高鐵）</span>
               <div class="btn-row" style="margin-top:5px;">
-                <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day5')">查看 D05</button>
+                <label class="eticket-inline-chk"><input type="checkbox" id="chk-core-3" onchange="toggleCheck('chk-core-3')" />已存離線憑證</label>
                 <button class="btn btn-gold btn-sm" type="button" onclick="switchTab('tab-markets')">🎫 憑證庫</button>
+                <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day5')">查看 D05</button>
               </div>
             </div>
           </li>
@@ -2056,10 +2161,13 @@
           <li class="note-item">
             <span class="note-icon">🩰</span>
             <div style="flex:1;">
+              <span class="badge badge-gold" style="margin-bottom:3px;">🎫 已購電子票</span><br/>
               <strong>12/22 (二) 18:00｜匈牙利國家歌劇院《胡桃鉗》（已訂票・14 排）</strong><br/>
               <span style="font-size:0.85em;color:var(--text-secondary);">建議 17:20 抵達賞金箔大廳與寄放外套，穿著 Smart Casual</span>
               <div class="btn-row" style="margin-top:5px;">
+                <label class="eticket-inline-chk"><input type="checkbox" id="chk-core-4" onchange="toggleCheck('chk-core-4')" />已存離線憑證</label>
                 <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest" target="_blank" rel="noopener">📍 地圖</a>
+                <button class="btn btn-gold btn-sm" type="button" onclick="switchTab('tab-markets')">🎫 憑證庫</button>
                 <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day5')">查看 D05</button>
               </div>
             </div>
@@ -2067,10 +2175,13 @@
           <li class="note-item">
             <span class="note-icon">🚢</span>
             <div style="flex:1;">
+              <span class="badge badge-gold" style="margin-bottom:3px;">🎫 已購電子票</span><br/>
               <strong>12/25 (五) 16:20｜布達佩斯多瑙河遊船（已訂購！）</strong><br/>
               <span style="font-size:0.85em;color:var(--text-secondary);">集合地點：<strong>Legenda City Cruises（Dock 7, Jane Haining rakpart）</strong>，15:40 抵達報到！</span>
               <div class="btn-row" style="margin-top:5px;">
+                <label class="eticket-inline-chk"><input type="checkbox" id="chk-core-5" onchange="toggleCheck('chk-core-5')" />已存離線憑證</label>
                 <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest" target="_blank" rel="noopener">📍 碼頭地圖</a>
+                <button class="btn btn-gold btn-sm" type="button" onclick="switchTab('tab-markets')">🎫 憑證庫</button>
                 <button class="btn btn-outline btn-sm" type="button" onclick="switchTab('tab-day8')">查看 D08</button>
               </div>
             </div>
@@ -2097,70 +2208,39 @@
         </summary>
         <div style="padding: 12px 14px 14px; border-top: 1px solid var(--border);">
           <div class="pro-tip" style="margin-top:0;margin-bottom:10px;">
-            💡 <strong>省錢＋爸媽友善兩大神招：</strong><br/>
-            1. <strong>維也納機場延伸票只要 €2.30</strong>：先買好「7 天維也納交通卡」，在機場 ÖBB 售票機勾選持有市區票，3 人現省約 €9！<br/>
-            2. <strong>推薦幫爸媽買「紙本票卡」</strong>：維也納 7 日紙本票 (€28.90) 與布達佩斯 BKK 紫機紙本 72h/24h 卡皆免手機操作、由女兒統一保管最省心！（⚠️ <strong>台灣 65 歲以上非歐盟公民，在匈牙利搭車不免費</strong>，務必購票！）
+            💡 <strong>專屬家庭購票模式（超省錢又順手！）：</strong><br/>
+            1. <strong>🇦🇹 維也納＝女兒用 <code>WienMobil App</code> 一支手機幫爸媽一起買！</strong>：買 3 張「7 天電子交通卡」只要 <strong>€25.20/人</strong>（比紙本 €28.90 省 €11.10！），購票時分別填入 3 人護照英文姓名＆生日，同行由女兒同支手機出示 3 張 QR Code（搭配隨身護照）即可，爸媽免裝 App！再到 ÖBB 加買 <strong>€2.30 機場延伸票</strong> 3 人再省 €9！<br/>
+            2. <strong>🇭🇺 布達佩斯＝3 人一起買「紙本票卡」</strong>：抵 Keleti 東站在紫色 BKK 售票機刷卡買好紙本 72h / 24h 通票（免打卡直接亮票）＋ 10 次單程紙本券（上車必插橘色打票機）！（⚠️ <strong>台灣 65 歲以上非歐盟公民，在匈牙利搭車不免費</strong>，務必購票！）
           </div>
           <table class="budget-table">
             <thead>
               <tr><th>項目（單人參考價）</th><th style="text-align:right;">歐元 €</th><th style="text-align:right;">福林 Ft</th></tr>
             </thead>
             <tbody>
-              <tr><td>🇦🇹 維也納 7 天交通卡（紙本 €28.90 / App €25.20）</td><td class="amt">€28.90</td><td class="amt">—</td></tr>
+              <tr><td>🇦🇹 維也納 7 天交通卡（WienMobil App 代購價）</td><td class="amt">€25.20</td><td class="amt">—</td></tr>
               <tr><td>🇦🇹 機場 ÖBB 外圈延伸票（持 7 日卡價）</td><td class="amt">€2.30</td><td class="amt">—</td></tr>
               <tr><td>🇦🇹 美泉宮 Palace Ticket（08:30 首場・✅ 已購 3 張）</td><td class="amt">€42.00</td><td class="amt">—</td></tr>
               <tr><td>🇦🇹 美泉宮橘園音樂會＋燈節套票（16:00・✅ 已訂購）</td><td class="amt">€84.00</td><td class="amt">—</td></tr>
               <tr><td>🇦🇹 卡爾教堂參觀＋電梯（現場）</td><td class="amt">€9.50</td><td class="amt">—</td></tr>
               <tr><td>🇸🇰 ÖBB Bratislava-Ticket（含市區搭車）</td><td class="amt">€19.00</td><td class="amt">—</td></tr>
-              <tr><td>🇭🇺 布達佩斯 72 小時交通卡（12/22–25）</td><td class="amt">—</td><td class="amt">5,750 Ft</td></tr>
-              <tr><td>🇭🇺 布達佩斯 24 小時交通卡（12/26 09:15 – 12/27 09:15）</td><td class="amt">—</td><td class="amt">2,750 Ft</td></tr>
-              <tr><td>🇭🇺 10 次單程套票（3 人共用 4,500 Ft，人均）</td><td class="amt">—</td><td class="amt">1,500 Ft</td></tr>
+              <tr><td>🇭🇺 布達佩斯紙本 72 小時交通卡（12/22–25）</td><td class="amt">—</td><td class="amt">5,750 Ft</td></tr>
+              <tr><td>🇭🇺 布達佩斯紙本 24 小時交通卡（12/26 09:15 – 12/27 09:15）</td><td class="amt">—</td><td class="amt">2,750 Ft</td></tr>
+              <tr><td>🇭🇺 紙本 10 次單程套票（3 人共用 4,500 Ft，人均）</td><td class="amt">—</td><td class="amt">1,500 Ft</td></tr>
               <tr><td>🇭🇺 12/27 回機場（100E 巴士 2,500 / Bolt 人均 ~4,000）</td><td class="amt">—</td><td class="amt">~2,500 Ft</td></tr>
               <tr class="budget-total-row">
                 <td>單人已知交通＋門票合計（不含已購遊船 NT$895）</td>
-                <td class="amt">€185.70</td>
+                <td class="amt">€182.00</td>
                 <td class="amt">12,500 Ft</td>
               </tr>
             </tbody>
           </table>
           <div style="font-size:0.82em;color:var(--text-secondary);margin-top:8px;">
-            ≈ 單人約 <strong>NT$ 7,560</strong>（+ 已購遊船 NT$895 ≈ NT$8,455；其中美泉宮、橘園套票與遊船均已完成預訂！）
+            ≈ 單人約 <strong>NT$ 7,430</strong>（+ 已購遊船 NT$895 ≈ NT$8,325；其中美泉宮、橘園套票與遊船均已完成預訂！）
           </div>
         </div>
       </details>
 
-      <!-- Checklist 1: Core Tickets QR Code Backup (2 Core - All Booked!) -->
-      <div class="card">
-        <div class="card-header">
-          <h2 class="card-title">🎟️ 已購核心電子票存檔確認（2 項・皆已訂購！）</h2>
-          <span class="badge badge-success" id="coreBookProgress">0 / 2 已存檔</span>
-        </div>
-        <div class="progress-wrap"><div class="progress-fill" id="coreBookBar" style="width:0%"></div></div>
-        <ul class="checklist">
-          <li class="check-item" onclick="toggleCheck('chk-core-1', event)">
-            <input type="checkbox" id="chk-core-1" />
-            <div class="check-body">
-              <div class="check-title">✅ D03 (12/20 日)｜美泉宮 08:30 (3張) ＋ 16:00 橘園音樂會＆燈節套票 (€84/人)</div>
-              <div class="check-meta">皆已訂購完成！勾選確認已將兩組 QR Code 電子票存進「☕ 市集/杯 ➔ 離線憑證庫」</div>
-              <div class="btn-row" style="margin-top:6px;">
-                <button class="btn btn-gold btn-sm" type="button" onclick="event.stopPropagation();switchTab('tab-markets')">🎫 存入離線憑證庫</button>
-              </div>
-            </div>
-          </li>
-          <li class="check-item" onclick="toggleCheck('chk-core-2', event)">
-            <input type="checkbox" id="chk-core-2" />
-            <div class="check-body">
-              <div class="check-title">✅ D08 (12/25 五) 16:20｜多瑙河遊船 — Legenda City Cruises (Dock 7)</div>
-              <div class="check-meta">已訂購完成！15:40 準時於 Jane Haining rakpart Dock 7 報到登船；勾選確認已存好憑證截圖</div>
-              <div class="btn-row" style="margin-top:6px;">
-                <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest" target="_blank" rel="noopener" onclick="event.stopPropagation()">📍 Dock 7 地圖</a>
-              </div>
-            </div>
-          </li>
-        </ul>
-      </div>
-
-      <!-- Checklist 2: Parent-Care Reservations & Confirmations (5 Items) -->
+      <!-- Checklist: Parent-Care Reservations & Confirmations (5 Items) -->
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">👨‍👩‍👧 孝親防踩雷確認清單（5 項）</h2>
@@ -2171,8 +2251,8 @@
           <li class="check-item" onclick="toggleCheck('chk-care-1', event)">
             <input type="checkbox" id="chk-care-1" />
             <div class="check-body">
-              <div class="check-title">D01 (12/18 五) 17:30｜Viet Thao 越南河粉訂位</div>
-              <div class="check-meta">週五超人氣家庭小店，訂好位讓剛下紅眼機的爸媽免等直接喝熱湯！</div>
+              <div class="check-title">D01 (12/18 五) 17:30｜Viet Thao 越南河粉電話訂位（備案：Zur eisernen Zeit）</div>
+              <div class="check-meta">無線上訂位，建議撥 +43 1 5852031 預約或 17:00 開門候位；若客滿直接走 4 分鐘改吃納許市場百年酒館 Zur eisernen Zeit！</div>
             </div>
           </li>
           <li class="check-item" onclick="toggleCheck('chk-care-2', event)">
@@ -2192,8 +2272,8 @@
           <li class="check-item" onclick="toggleCheck('chk-care-4', event)">
             <input type="checkbox" id="chk-care-4" />
             <div class="check-body">
-              <div class="check-title">D10 (12/27 日) 12:50｜李斯特廣場 Menza 午餐訂位</div>
-              <div class="check-meta">週日人氣復古匈牙利名店，先訂位免候位（早上 08:30 New York Café 採現場候位免預約）</div>
+              <div class="check-title">📲 下載 WienMobil App 幫爸媽買好 3 人維也納 7 日電子交通卡（€25.20/人）</div>
+              <div class="check-meta">分別輸入 3 人護照英文姓名＆生日，由女兒一支手機出示 3 張 QR Code（布達佩斯則於 Keleti 東站一起買紙本票！）</div>
             </div>
           </li>
           <li class="check-item" onclick="toggleCheck('chk-care-5', event)">
@@ -2313,6 +2393,197 @@
         </div>
         <div class="progress-wrap"><div class="progress-fill" id="souvBar" style="width:0%"></div></div>
         <ul class="checklist" id="souvList"></ul>
+      </div>
+    </section>
+
+    <!-- ==================== TAB: DEEP HISTORY & ARCHITECTURE GUIDE ==================== -->
+    <section id="tab-history" class="tab-panel">
+      <div class="day-banner day-banner-hu1">
+        <div class="day-banner-top">
+          <span>📚 三國千年史詩・哈布斯堡王朝・建築美學・美食小費大全</span>
+          <span>機上＆火車必讀</span>
+        </div>
+        <h2 class="day-banner-title">奧匈斯三國深度歷史導讀＆隨身建築密碼</h2>
+        <div class="day-meta-pills">
+          <span class="day-meta-pill">👑 哈布斯堡 640 年</span>
+          <span class="day-meta-pill">🏛️ 5 大建築秒懂</span>
+          <span class="day-meta-pill">💶 餐廳小費防坑表</span>
+        </div>
+      </div>
+
+      <!-- Quick Jump TOC -->
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">🧭 章節快速跳轉（點擊直達）</h3>
+          <span class="badge badge-gold">帶爸媽邊走邊講</span>
+        </div>
+        <div class="history-toc">
+          <button class="btn btn-primary btn-sm" type="button" onclick="document.getElementById('hist-at').scrollIntoView({behavior:'smooth'})">🇦🇹 奧地利帝國史</button>
+          <button class="btn btn-gold btn-sm" type="button" onclick="document.getElementById('hist-sk').scrollIntoView({behavior:'smooth'})">🇸🇰 斯洛伐克加冕城</button>
+          <button class="btn btn-wine btn-sm" type="button" onclick="document.getElementById('hist-hu').scrollIntoView({behavior:'smooth'})">🇭🇺 匈牙利千年史</button>
+          <button class="btn btn-outline btn-sm" type="button" onclick="document.getElementById('hist-arch').scrollIntoView({behavior:'smooth'})">🏛️ 歐洲建築秒懂指南</button>
+          <button class="btn btn-outline btn-sm" type="button" onclick="document.getElementById('hist-art').scrollIntoView({behavior:'smooth'})">🩰 胡桃鉗＆音樂會攻略</button>
+          <button class="btn btn-success btn-sm" type="button" onclick="document.getElementById('hist-tip').scrollIntoView({behavior:'smooth'})">💬 近兩年餐廳實評＆小費</button>
+        </div>
+      </div>
+
+      <!-- Chapter 1: Austria & Habsburg -->
+      <div class="card history-chapter" id="hist-at">
+        <div class="card-header">
+          <h3 class="card-title">🇦🇹 第一章｜奧地利與哈布斯堡王朝 640 年興衰史</h3>
+          <span class="badge badge-primary">維也納背景</span>
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">1. 「讓別人打仗吧，幸運的奧地利你去結婚！」（1278–1740）</div>
+          哈布斯堡家族原本只是瑞士北部的城堡小貴族，1278 年入主維也納後靠著神級政治聯姻迅速橫掃全歐——迎娶勃艮第、西班牙、波希米亞與匈牙利王室，打造出歷史上第一個「日不落帝國」，更連續 400 年壟斷神聖羅馬帝國皇位。我們 Day 1 逛的<strong>霍夫堡（Hofburg）</strong>就是這個家族長達 640 年的冬宮權力心臟，而 Day 1 抬頭看見的<strong>聖史蒂芬大教堂</strong>彩瓦屋頂，上面正鋪著哈布斯堡象徵「東西雙帝國」的雙頭鷹徽！
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">2. 瑪麗亞·特蕾莎女皇：歐洲丈母娘與美泉宮盛世（1740–1780）</div>
+          沒有男性繼承人的哈布斯堡在 1740 年由年僅 23 歲的<strong>瑪麗亞·特蕾莎（Maria Theresia）</strong>登基，周邊普魯士、法國群起圍攻，她卻以超強手腕穩住帝國並完成現代化義務教育改革。她一共生了 <strong>16 個孩子</strong>，把兒女嫁娶到法國（最有名的就是斷頭台上的<strong>瑪麗皇后</strong>）、西班牙與義大利各國，被戲稱「歐洲丈母娘」。她親手將<strong>美泉宮（Day 3）</strong>改建成 1,441 間的洛可可夏宮，外牆特別刷上象徵皇權的「特蕾莎黃（Schönbrunn Yellow）」，連 6 歲神童莫札特都曾在美泉宮鏡廳跳到她膝蓋上親吻她！
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">3. 維也納金色黃金時代：音樂之都、咖啡館與分離派（1780–1914）</div>
+          1683 年維也納擊退奧斯曼土耳其圍城後（傳說這正是維也納第一家咖啡館與可頌麵包的起源！），貴族把財富全砸在音樂與建築：海頓、莫札特、貝多芬、舒伯特、布拉姆斯與「圓舞曲之王」小約翰·史特勞斯齊聚維也納。1857 年老皇帝法蘭茲·約瑟夫拆除古老城牆，改建舉世聞名的<strong>環城大道（Ringstraße）</strong>，一口氣豎起市政廳、維也納大學、國家歌劇院與特蕾莎雙博物館；而 1897 年以克林姆為首的前衛藝術家高喊「給時代以藝術，給藝術以自由」，在卡爾廣場旁蓋出戴著金葉穹頂的<strong>分離派會館（Day 3）</strong>！
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">4. 茜茜公主的悲劇與帝國謝幕（1854–1918）</div>
+          老皇帝<strong>法蘭茲·約瑟夫一世</strong>在位長達 68 年，娶了酷愛自由、對宮廷繁文縟節極度窒息的巴伐利亞少女<strong>伊莉莎白皇后（茜茜公主 Sisi）</strong>。命運卻接連打擊這個皇室：獨子魯道夫殉情、茜茜在日內瓦遭刺殺、皇儲斐迪南大公於 1914 年在薩拉熱窩遇刺直接引爆第一次世界大戰。1918 年奧匈帝國解體，奧地利從五千萬人口大帝國縮成八百萬人的小國——這正是為何走進維也納，你會驚嘆「一座小小國家首都，卻坐擁全世界最浮誇的皇宮與博物館群」！
+        </div>
+        <div class="story-quote">💬 <strong>一句話講給爸媽聽：</strong>「維也納之所以每棟房子都像皇宮，是因為一百年前它掌管了整個中歐十幾個國家，後來帝國拆掉了，皇宮跟音樂廳通通留在這裡！」</div>
+      </div>
+
+      <!-- Chapter 2: Slovakia & Bratislava -->
+      <div class="card history-chapter" id="hist-sk">
+        <div class="card-header">
+          <h3 class="card-title">🇸🇰 第二章｜斯洛伐克＆布拉提斯拉瓦：緊鄰維也納的千年加冕城</h3>
+          <span class="badge badge-gold">Day 4 背景</span>
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">1. 世界最近的兩國首都：僅隔 60 公里卻截然不同！</div>
+          維也納與布拉提斯拉瓦之間僅相距約 <strong>60 公里</strong>（搭火車只要 1 小時），是全世界除羅馬／梵蒂岡外距離最近的兩座主權國家首都！歷史上這座城市曾同時擁有三個名字：德語叫 <strong>Pressburg</strong>、匈牙利語叫 <strong>Pozsony</strong>、斯洛伐克語才是 <strong>Bratislava</strong>，見證了三種民族交匯的命運。
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">2. 曾當過匈牙利王國首都 250 年！瑪麗亞·特蕾莎就在這裡加冕</div>
+          1526 年奧斯曼土耳其攻陷布達後，匈牙利王室一路向北逃到易守難攻的布拉提斯拉瓦，讓這裡從 <strong>1536 至 1783 年</strong>整整當了 <strong>250 年的匈牙利王國首都</strong>！總計 <strong>11 位國王與 8 位王后</strong>（包括大名鼎鼎的<strong>瑪麗亞·特蕾莎女皇</strong>）都在城裡的聖馬丁大教堂加冕，老城石板地上至今仍嵌著一串<strong>金色小皇冠銅磚</strong>，標示當年國王加冕後騎馬巡遊的路線！
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">3. 1993 年「天鵝絨分離」與中歐最療癒小老城</div>
+          一戰後斯洛伐克與捷克組成「捷克斯洛伐克」，二戰後歷經蘇聯鐵幕時期（所以你在城堡山上看多瑙河對岸，會看到一整片灰白色的共產時代集合住宅 Petržalka！）。1989 年不流血的「天鵝絨革命」結束共產統治，1993 年捷克與斯洛伐克更和平協議分家，沒有開過一槍。獨立後的布拉提斯拉瓦把老城修復得像童話小鎮，放上調皮的<strong>下水道守望者 Čumil 銅像</strong>與奶油夢幻的<strong>藍色教堂</strong>，物價比維也納親切三成，成為旅人最驚喜的一日小確幸！
+        </div>
+        <div class="story-quote">💬 <strong>一句話講給爸媽聽：</strong>「以前我們課本念的『捷克斯洛伐克』在 1993 年和平分成兩個國家，這裡以前還幫奧匈帝國當了 250 年首都，所以城堡蓋得跟白雪公主皇宮一樣氣派！」</div>
+      </div>
+
+      <!-- Chapter 3: Hungary & Budapest -->
+      <div class="card history-chapter" id="hist-hu">
+        <div class="card-header">
+          <h3 class="card-title">🇭🇺 第三章｜匈牙利＆布達佩斯：「多瑙河明珠」的東西交響史詩</h3>
+          <span class="badge badge-wine">Day 5–10 背景</span>
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">1. 來自東方草原的「馬扎爾七大部落」：為什麼姓氏跟中文一樣寫前面？</div>
+          西元 <strong>896 年</strong>，阿爾帕德大公（Árpád）率領七個來自歐亞草原的遊牧馬扎爾部落翻越喀爾巴阡山定居多瑙河平原（Day 8 <strong>英雄廣場</strong>正中央騎馬的雕像就是他們七位酋長！）。也因為東方血統，匈牙利語屬於烏拉語系，與周圍德語／斯拉夫語完全不通，而且<strong>匈牙利是全歐洲唯一「姓在前、名在後」</strong>、日期寫法「年／月／日」都跟台灣一模一樣的國家！
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">2. 西元 1000 年建國聖王 ＆ 奧斯曼土耳其 150 年留下的溫泉基因</div>
+          西元 1000 年的聖誕節，<strong>聖伊什特萬一世（St. Stephen）</strong>接受教宗加冕成為匈牙利首位基督教國王（他的木乃伊「聖右手」至今供奉在 Day 9 參觀的<strong>聖伊什特萬聖殿</strong>！）。1541 年奧斯曼土耳其大軍佔領布達長達 <strong>150 年</strong>，雖帶來戰火，卻也把土耳其人對洗浴與香料的狂熱深植匈牙利——布達佩斯坐擁 120 多口天然溫泉井，成為全世界唯一擁有百年土耳其圓頂溫泉的首都，而土耳其傳入的辣椒更演變成匈牙利國魂<strong>紅椒粉（Paprika）</strong>！
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">3. 1867 奧匈帝國黃金時代 ＆ 1896 建國千年大爆發！</div>
+          1867 年匈牙利在茜茜公主大力斡旋下，與奧地利締結《奧匈折衷協議》，成立平起平坐的<strong>奧匈雙元帝國</strong>，布達佩斯迎來史詩級暴發戶盛世！<strong>1873 年</strong>西岸山丘上的貴族老城「布達（Buda）」與東岸平原的商業新城「佩斯（Pest）」透過<strong>塞切尼鏈子橋</strong>正式合體為 <strong>Budapest</strong>。為了慶祝 <strong>1896 年建國一千年</strong>，匈牙利人傾舉國之力一口氣蓋出：全歐最美<strong>國會大廈</strong>、歐洲大陸第一條電氣化地鐵<strong>黃線 M1</strong>、<strong>安德拉什林蔭大道</strong>、<strong>英雄廣場</strong>、<strong>漁人堡</strong>與<strong>中央市場</strong>——我們這趟幾乎所有驚呼連連的建築，全都是那個輝煌年代的傑作！
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">4. 二十世紀的淚與韌性：多瑙河畔之鞋 ＆ 廢墟酒吧重生</div>
+          二戰末期（1944–45）納粹與親納粹箭十字黨在多瑙河岸屠殺數千名猶太居民，逼迫他們在寒冬中脫下珍貴皮鞋再槍殺推入河中——這就是 Day 9 岸邊令人鼻酸的<strong>《多瑙河畔之鞋》</strong>青銅鞋雕。戰後匈牙利歷經蘇聯鐵幕與 1956 年反抗流血事件，直到 1989 年重獲自由。2000 年代初，年輕藝術家把猶太區殘破廢棄的老公寓與工廠改造成掛滿復古家具與植物的<strong>「廢墟酒吧（Ruin Bar，如 Day 10 的 Szimpla Kert）」</strong>，把歷史傷痕轉化成全歐洲最迷人的創意生命力！
+        </div>
+        <div class="story-quote">💬 <strong>一句話講給爸媽聽：</strong>「布達佩斯本來是隔著多瑙河的兩座城市——左邊山上是皇宮貴族住的『布達』、右邊平地是商人做生意的『佩斯』，一百多年前用鏈子橋接在一起才叫布達佩斯，而且他們姓氏跟我們台灣一樣放前面！」</div>
+      </div>
+
+      <!-- Chapter 4: Architecture Field Guide -->
+      <div class="card history-chapter" id="hist-arch">
+        <div class="card-header">
+          <h3 class="card-title">🏛️ 第四章｜帶爸媽 10 秒看懂中歐「5 大建築風格」現場對照表</h3>
+          <span class="badge badge-primary">邊走邊認超有趣</span>
+        </div>
+        <div class="arch-grid">
+          <div class="arch-card">
+            <div class="arch-card-title">⛪ 1. 哥德式 Gothic（12–16 世紀）</div>
+            <strong>👀 一秒辨認法：</strong>高聳直刺天際的尖塔、尖頭拱窗、滿牆雕像與彩繪玻璃。<br/>
+            <strong>📍 本趟代表：</strong>維也納<strong>聖史蒂芬大教堂（D1）</strong>、布達佩斯<strong>馬加什教堂（D6）</strong>。
+          </div>
+          <div class="arch-card">
+            <div class="arch-card-title">👑 2. 巴洛克＆洛可可 Baroque / Rococo（17–18 世紀）</div>
+            <strong>👀 一秒辨認法：</strong>浮誇金箔、圓胖橢圓穹頂、巨大對稱花園與華麗天頂濕壁畫（展現皇室有多有錢！）。<br/>
+            <strong>📍 本趟代表：</strong><strong>美泉宮（D3）</strong>、<strong>奧地利國家圖書館（D2）</strong>、<strong>卡爾教堂（D3）</strong>、<strong>上美景宮（D4）</strong>。
+          </div>
+          <div class="arch-card">
+            <div class="arch-card-title">🏰 3. 新哥德＆浪漫童話折衷（19 世紀復古大爆發）</div>
+            <strong>👀 一秒辨認法：</strong>19 世紀用現代鋼骨技術「向中世紀致敬」，比例極度工整對稱、氣勢比古蹟更浮誇！<br/>
+            <strong>📍 本趟代表：</strong><strong>維也納市政廳（D2）</strong>、<strong>匈牙利國會大廈（D9）</strong>、<strong>漁人堡 7 座白色尖塔（D6）</strong>。
+          </div>
+          <div class="arch-card">
+            <div class="arch-card-title">🌿 4. 維也納分離派＆匈牙利新藝術（1900 年前後）</div>
+            <strong>👀 一秒辨認法：</strong>反叛古典直線，愛上自然花草曲線、金色月桂葉與色彩繽紛的 <strong>Zsolnay 琉璃彩瓦</strong>！<br/>
+            <strong>📍 本趟代表：</strong><strong>分離派會館金菜球（D3）</strong>、<strong>斯國藍色教堂（D4）</strong>、<strong>布達佩斯中央市場彩瓦屋頂（D7）</strong>。
+          </div>
+        </div>
+        <div class="arch-card" style="margin-top:9px;">
+          <div class="arch-card-title">☕ 5. 百年宮廷咖啡館美學（UNESCO 無形文化遺產！）</div>
+          維也納咖啡館被聯合國列為無形文化遺產——點一杯咖啡配免費冰水就可以讀報聊上一整天；布達佩斯更在 19 世紀末蓋出大理石旋轉柱＋24K 金箔天花板的 <strong>New York Café（D10）</strong> 與 <strong>Párisi Udvar 拱廊（D5）</strong>，當年窮作家與記者都在這些像皇宮一樣的地方寫稿！
+        </div>
+      </div>
+
+      <!-- Chapter 5: Opera & Concert Listening Guide -->
+      <div class="card history-chapter" id="hist-art">
+        <div class="card-header">
+          <h3 class="card-title">🩰 第五章｜演出前必看！《胡桃鉗》＆ 美泉宮橘園音樂會導聆</h3>
+          <span class="badge badge-gold">D03 & D05 預習</span>
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">🎻 Day 3 (12/20) 16:00｜美泉宮橘園（Orangerie）古典音樂會必聽彩蛋</div>
+          橘園是 1786 年<strong>莫札特與宮廷樂師薩里耶利（《阿瑪迪斯》電影裡的宿敵！）同台 PK 競技</strong>的歷史原址！上半場主打莫札特輕快歌劇詠嘆調（如《費加洛婚禮》、《魔笛》），下半場進入「圓舞曲之王」小約翰·史特勞斯的《藍色多瑙河》與安可神曲<strong>《拉德茨基進行曲》</strong>——最後一首全場觀眾會跟著指揮節拍<strong>一起拍手</strong>（指揮比噓就輕拍、雙手張開就用力拍，爸媽一定玩得超開心！）。
+        </div>
+        <div class="history-era">
+          <div class="history-era-head">🩰 Day 5 (12/22) 18:00｜匈牙利國家歌劇院《胡桃鉗（The Nutcracker）》兩幕快懂</div>
+          <strong>✨ 第一幕（聖誕夜奇蹟）：</strong>平安夜派對上，神秘教父送給小女孩克拉拉一隻木頭「胡桃鉗士兵」。午夜鐘響後客廳放大，胡桃鉗活過來率領玩具兵大戰邪惡七頭鼠王，克拉拉丟出拖鞋砸暈鼠王救了他，胡桃鉗瞬間變身英俊王子，帶她飛進白雪紛飛的「雪花王國」（最震撼的雪花群舞！）。<br/>
+          <strong>🍬 第二幕（糖果王國嘉年華）：</strong>王子帶克拉拉來到糖果王國，糖梅仙子舉辦盛大慶典，各國舞者輪番獻舞——西班牙巧克力舞、阿拉伯咖啡舞、中國茶舞、俄羅斯拐杖糖舞、法國蘆笛舞，接著響起家喻戶曉的<strong>《花之圓舞曲》</strong>與鋼片琴夢幻獨舞<strong>《糖梅仙子之舞》</strong>，全場毫無台詞純靠音樂與肢體演出，長輩 100% 看得懂且超享受！
+        </div>
+      </div>
+
+      <!-- Chapter 6: 2024-2026 Restaurant Reviews, Tipping & Best Dishes Master Table -->
+      <div class="card history-chapter" id="hist-tip">
+        <div class="card-header">
+          <h3 class="card-title">💬 第六章｜近兩年（2024–2026）餐廳地圖實評：小費規則 ＆ 必點品項</h3>
+          <span class="badge badge-success">防坑不重複給小費</span>
+        </div>
+        <div class="pro-tip" style="margin-top:0;margin-bottom:10px;">
+          💶 <strong>奧地利 vs. 匈牙利給小費兩大鐵律（一定要看！）：</strong><br/>
+          • <strong>🇦🇹 維也納（無自動服務費）：</strong>菜單未含小費，坐下用餐習慣加 <strong>5%–10% 湊整數</strong>。⚠️ <strong>不要把現金丟桌上就走！</strong>結帳刷卡／付現前直接口頭說含小費的總額（例如 €31.50 直接說 <code>"35 please"</code>）；外帶立食櫃檯（Demel 外帶、Trzesniewski、Brioche und Brösel）<strong>免小費</strong>！<br/>
+          • <strong>🇭🇺 布達佩斯（先看帳單 <code>Szervizdíj</code>！）：</strong>正餐名店多已自動加收 <strong>10%–15% 服務費（Szervizdíj）</strong>（如 New York Café <strong>15%</strong>、Kiskakukk <strong>13%</strong>、Gettó Gulyás 約 <strong>10–13%</strong>），<strong>帳單已收服務費就不用再額外給小費</strong>！刷卡機一律選 <strong>HUF（福林）</strong>，拒選台幣/歐元！
+        </div>
+        <div style="overflow-x:auto;">
+          <table class="budget-table">
+            <thead>
+              <tr><th>餐廳（天數）</th><th>小費／服務費實測</th><th>近兩年網友大推必點</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Trzesniewski</strong> (D1)</td><td>立食免小費</td><td>培根蛋三明治、鯡魚蛋、小杯冰啤 Pfiff</td></tr>
+              <tr><td><strong>Brioche & Brösel</strong> (D1)</td><td>外帶免小費</td><td>炸豬排布里歐修漢堡、<strong>松露美乃滋薯條</strong></td></tr>
+              <tr><td><strong>Café Demel</strong> (D1)</td><td>外帶免；內用 5–10%</td><td><strong>現煎皇帝煎餅配李子醬</strong>、蘋果派</td></tr>
+              <tr><td><strong>Viet Thao</strong> (D1)</td><td>無服務費；約 5–10%</td><td><strong>清甜招牌牛肉河粉 Phở</strong>、越式脆煎餅</td></tr>
+              <tr><td><strong>Zur eisernen Zeit</strong> (D1備)</td><td>無服務費；約 5–10%</td><td>維也納炸豬排、<strong>馬車夫燉牛肉 Gulasch</strong></td></tr>
+              <tr><td><strong>Plachutta</strong> (D2)</td><td>無服務費；5–10% 湊整</td><td><strong>銅鍋清燉牛肉 Tafelspitz</strong>、牛骨髓、皇帝煎餅</td></tr>
+              <tr><td><strong>Café Sacher</strong> (D2)</td><td>無服務費；5–10%（寄衣€1）</td><td>原味薩赫蛋糕配無糖鮮奶油、Melange</td></tr>
+              <tr><td><strong>Café Museum</strong> (D3)</td><td>無服務費；5–10% 湊整</td><td>維也納 Melange、現煎皇帝煎餅、手工蛋糕</td></tr>
+              <tr><td><strong>Salm Bräu</strong> (D4)</td><td>無服務費；5–10% 湊整</td><td><strong>巨無霸烤豬肋排</strong>、自釀生啤、焗烤火腿麵</td></tr>
+              <tr><td><strong>Gettó Gulyás</strong> (D5)</td><td>⚠️ 多含 10–13% 服務費</td><td><strong>招牌紅椒牛肉湯</strong>、紅椒燉雞/鹿肉、Somlói 蛋糕</td></tr>
+              <tr><td><strong>Frici Papa / Kisharang</strong> (D6)</td><td>先看單據（無則給 10%）</td><td>紅椒牛肉湯、<strong>紅椒燉雞配麵疙瘩</strong>、炸肉排</td></tr>
+              <tr><td><strong>Retro Lángos</strong> (D6)</td><td><strong>0% 服務費</strong>（機台刷 HUF）</td><td><strong>蒜香酸奶油起司 Lángos</strong>、煙燻香腸款</td></tr>
+              <tr><td><strong>Kiskakukk</strong> (D9)</td><td>⚠️ 明確含 <strong>13% 服務費</strong></td><td><strong>香煎鵝肝配蘋果貴腐酒醬</strong>、慢烤脆皮鴨腿</td></tr>
+              <tr><td><strong>New York Café</strong> (D10)</td><td>⚠️ 自動加收 <strong>15% 服務費</strong></td><td><strong>班尼迪克蛋</strong>、Dobos 蛋糕（刷 HUF 勿刷 EUR）</td></tr>
+              <tr><td><strong>Pho ST / PHO 1993</strong> (D10)</td><td>多無服務費（無則 5–10%）</td><td><strong>Pho ST</strong>：牛肉河粉、炒河粉｜<strong>PHO 1993</strong>：牛肉河粉加生蒜、花生醬春捲</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -2866,8 +3137,8 @@
         route: ['✈️ VIE 機場', '🧳 車站寄物櫃', '⛪ 聖史蒂芬', '🧸 Jellycat', '🥞 舊城三名店', '🛌 平躺 1h', '✨ 霍夫堡＆格拉本點燈', '🍜 Viet Thao', '🎄 雙聖誕市集'],
         alert: '🩺 <strong>今日體力調節策略：</strong>剛下紅眼機，抵中央車站直接寄物櫃（Airbnb 不可提前放）➔ 14:15 進房<strong>平躺 1 小時快速回血</strong>，15:50 趁 16:02 日落黃金時刻加碼拍<strong>霍夫堡＆格拉本大街巨型黃金吊燈點燈</strong>，再吃熱騰騰越南河粉！',
         notes: [
-          { icon: '🚄', html: '<strong>機場 ➔ 市區省錢法：</strong>先買「7 天維也納交通卡」（推薦 3 張紙本 €28.90/人統一保管），再於 ÖBB 售票機加買 <strong>€2.30 機場延伸票</strong> 搭 Railjet 15 分鐘直達中央車站！' },
-          { icon: '🍜', html: '<strong>晚餐：</strong>Viet Thao Restaurant（週五 17:00 開門，<strong>強烈建議事前訂位</strong>，熱騰騰越南牛肉河粉最解長輩舟車勞頓！）' },
+          { icon: '📲', html: '<strong>維也納購票方式：</strong>由女兒用 <strong>WienMobil App</strong> 一支手機幫自己＋爸媽一次買 3 張「7 天維也納電子交通卡 (€25.20/人，各填護照英文姓名)」，再於 ÖBB 加買 <strong>€2.30 機場延伸票</strong> 搭 Railjet 15 分鐘直達中央車站！' },
+          { icon: '🍜', html: '<strong>晚餐：</strong>Viet Thao Restaurant（週五 17:00 開門，僅電話訂位 <code>+43 1 5852031</code>；若客滿走 4 分鐘吃備案 <strong>Zur eisernen Zeit</strong> 百年酒館！）' },
           { icon: '🚻', html: '<strong>今日免費暖氣廁所：</strong>上午用 <strong>Steffl 百貨</strong>；晚上逛雙聖誕市集走進正中間的 <strong>MuseumsQuartier (MQ Point)</strong> 免費現代公廁！' }
         ],
         transits: [
@@ -2880,7 +3151,7 @@
           {
             id: 'd1-1', time: '08:20', cat: 'transit', badge: '✈️ 抵達維也納', badgeClass: 'badge-primary',
             title: '維也納國際機場 (VIE) 入境＆購票',
-            note: 'TK1883 抵達｜預留 45–60 分過海關領行李，於車站層買「7 天維也納交通卡」＋「€2.30 機場外圈延伸票」。',
+            note: 'TK1883 抵達｜預留 45–60 分過海關領行李；確認女兒手機 <strong>WienMobil App</strong> 已買好 3 人「7 天維也納交通卡 (€25.20/人)」，再買 3 張 ÖBB「€2.30 機場外圈延伸票」。',
             seniorTip: '👨‍👩‍👧 過海關 3 人一起排隊，準備好「🗣️ 問路卡」內的海關家庭通關卡，領行李後幫爸媽先穿好防風外套再往月台走！',
             map: 'Vienna+International+Airport',
             connector: '🚄 <strong>機場 ➔ Wien Hbf.：</strong>搭 <strong>ÖBB Railjet (RJ/RJX)</strong> 15 分鐘直達中央車站（平穩暖氣充足）。'
@@ -2919,18 +3190,19 @@
           {
             id: 'd1-5', time: '12:05', cat: 'food', badge: '🥞 舊城三名店', badgeClass: 'badge-accent',
             title: 'Trzesniewski 總店・Brioche und Brösel 肉排漢堡・Demel 皇帝煎餅',
-            note: '<strong>3 店精準位置（都在大教堂步行 3–4 分圈！）：</strong><br/>① <strong>Buffet Trzesniewski 總店</strong>（<code>Dorotheergasse 1</code>，Graben 旁）：百年 22 種塗醬小麵包點 4–6 片分食。<br/>② <strong>Brioche und Brösel</strong>（<code>Rotenturmstraße 11</code>，大教堂北側 3 分）：百年炸豬排 Figlmüller 旗下街頭名店，3 人合吃酥炸肉排布里歐修漢堡！<br/>③ <strong>Café Demel</strong>（<code>Kohlmarkt 14</code>，Trzesniewski 走 3 分）：外帶窗口刷卡買熱騰騰皇帝煎餅！',
+            note: '<strong>3 店精準位置（都在大教堂步行 3–4 分圈！）：</strong><br/>① <strong>Buffet Trzesniewski 總店</strong>（<code>Dorotheergasse 1</code>，Graben 旁）：百年 22 種塗醬小麵包點 4–6 片分食。<br/>② <strong>Brioche und Brösel</strong>（<code>Rotenturmstraße 21</code>，大教堂北側 3 分）：百年炸豬排 Figlmüller 旗下街頭名店，3 人合吃酥炸肉排布里歐修漢堡！<br/>③ <strong>Café Demel</strong>（<code>Kohlmarkt 14</code>，Trzesniewski 走 3 分）：外帶窗口刷卡買熱騰騰皇帝煎餅！',
             story: {
               title: '百年「不能說名字」小麵包與茜茜公主的皇室甜點屋',
               history: '<strong>Trzesniewski</strong> 自 1902 年開業，創辦人刻意保留波蘭姓氏，還幽默自嘲「難念到沒人會念、但吃過就忘不了」，百多年來靠 22 種手工抹醬征服全城；對面 <strong>Demel（創立於 1786 年）</strong> 則是正牌哈布斯堡皇室御用甜點師（k.u.k. Hofzuckerbäcker），傳說重視身材的茜茜公主每次都偷偷派僕人來買「紫羅蘭糖霜」解饞！',
               highlights: '① <strong>皇帝煎餅（Kaiserschmarrn）</strong>相傳是御廚幫法蘭茲·約瑟夫皇帝煎鬆餅時不小心弄破，靈機一動扯成小塊撒糖粉配李子醬，沒想到皇帝大讚從此流傳百年！② 透過 Demel 透明玻璃廚窗可看到師傅手工拉製極薄蘋果派皮。',
               parentLine: '「這個撕得碎碎、撒滿糖粉的皇帝煎餅，原本是皇宮廚師做壞的鬆餅，結果皇帝一吃驚為天人，變成奧地利國寶甜點！」'
             },
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>① <strong>Trzesniewski</strong> 必點<strong>培根蛋（Speck mit Ei）</strong>、鯡魚蛋與超迷你冰啤酒 <code>Pfiff</code> (125ml)；② <strong>Brioche & Brösel</strong> 網友大推<strong>炸豬排漢堡＋松露美乃滋薯條</strong>；③ <strong>Demel</strong> 必吃<strong>現煎皇帝煎餅配李子醬</strong>！三家外帶／立食櫃檯皆<strong>免給小費</strong>（Demel 內用才需給 5–10%）。',
             proTip: '💳 Demel 外帶窗口<strong>只收刷卡不收現金</strong>；下方已附上三家店各自的獨立地圖導航按鈕，一鍵直達不迷路！',
             map: 'Buffet+Trzesniewski+Dorotheergasse+1+Wien',
             extraMaps: [
               { label: '📍 Trzesniewski 總店', url: 'Buffet+Trzesniewski+Dorotheergasse+1+Wien' },
-              { label: '🍔 Brioche 肉排漢堡', url: 'Brioche+und+Brosel+Rotenturmstrasse+11+Wien' },
+              { label: '🍔 Brioche 肉排漢堡', url: 'Brioche+und+Brosel+Rotenturmstrasse+21+Wien' },
               { label: '🥞 Demel 皇帝煎餅', url: 'Cafe+Demel+Kohlmarkt+14+Wien' }
             ],
             connector: '🚇 <strong>13:45 回中央車站領寄物櫃行李：</strong>搭 <span class="line-dot line-u1">🔴 U1</span> 回 Wien Hbf. 領箱，步行 6–8 分進房！'
@@ -2960,12 +3232,13 @@
           {
             id: 'd1-8', time: '17:30', cat: 'food', badge: '🍜 暖胃晚餐', badgeClass: 'badge-accent',
             title: 'Viet Thao Restaurant（正宗越南牛肉河粉）｜備案：Zur eisernen Zeit',
-            note: '<strong>首選：Viet Thao</strong>（Friedrichstraße 2｜週五 17:00 開門，無線上訂位，需電話 <code>+43 1 5852031</code> 預訂或 17:00 開門搶現場）。<br><strong>🔄 備案（步行僅 4 分鐘！）：Gasthaus „Zur eisernen Zeit“</strong>（Naschmarkt Stand 316-320/C7｜週五 11:00–23:00），納許市場內百年維也納傳統小酒館，主打紅椒燉牛肉 Gulasch 與家常熱食，免擔心撲空！',
-            proTip: '🍲 長途飛抵歐洲第一晚喝一碗滾燙清甜的越南牛肉河粉＋現炸春捲最解疲勞；若 Viet Thao 客滿，直接穿過馬路走 4 分鐘進納許市場吃百年酒館 Zur eisernen Zeit 一樣超暖胃！',
-            map: 'Viet+Thao+Restaurant+Friedrichstrasse+2+Wien',
+            note: '<strong>首選：Viet Thao</strong>（Friedrichstraße 2｜週五 17:00 開門，無線上訂位，需電話 <code>+43 1 5852031</code> 預訂或 17:00 開門搶現場）。<br><strong>🔄 備案（步行僅 4 分鐘！）：Gasthaus „Zur eisernen Zeit“</strong>（Naschmarkt Stand 316-320/C7｜週五 11:00–23:00），納許市場內百年維也納傳統小酒館，免擔心撲空！',
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>① <strong>Viet Thao</strong> 網友封為全維也納最強<strong>牛肉河粉 Phở</strong>（清甜牛骨湯＋自製米線）、越式脆煎餅 Bánh Xèo 與咖哩口碑爆棚；② <strong>Zur eisernen Zeit</strong> 盛讚價格公道不觀光坑，必點<strong>維也納炸豬排、馬車夫紅椒燉牛肉（Fiakergulasch）</strong>與皇帝煎餅！兩家皆無強制服務費，結帳時湊整加 <strong>5–10% 小費</strong>即可。',
+            proTip: '🍲 長途飛抵歐洲第一晚喝一碗滾燙清甜的越南牛肉河粉最解疲勞；若 Viet Thao 客滿，過馬路走 4 分鐘進納許市場吃百年酒館 Zur eisernen Zeit 一樣超暖胃！',
+            map: 'Viet+Thao+Restaurant+Friedrichstrasse+2+1010+Wien',
             extraMaps: [
-              { label: '🍜 Viet Thao 河粉', q: 'Viet+Thao+Restaurant+Friedrichstrasse+2+Wien' },
-              { label: '🍺 備案：Zur eisernen Zeit', q: 'Gasthaus+Zur+eisernen+Zeit+Naschmarkt+Wien' }
+              { label: '🍜 Viet Thao 河粉地圖', url: 'Viet+Thao+Restaurant+Friedrichstrasse+2+1010+Wien' },
+              { label: '🍺 備案：Zur eisernen Zeit 地圖', url: 'Gasthaus+Zur+eisernen+Zeit+Naschmarkt+Wien' }
             ],
             connector: '🚋 <strong>搭 Tram 1/2/D/71 或散步 8–10 分鐘：</strong>前往博物館區聖誕市集。'
           },
@@ -3051,6 +3324,7 @@
             id: 'd2-4', time: '12:30', cat: 'food', badge: '🥩 已付訂金必去', badgeClass: 'badge-success',
             title: 'Plachutta Wollzeile（已訂位＆已付訂金・皇室清燉牛肉鍋）',
             note: '⚠️ <strong>已付訂金務必準時到場！</strong>12:12 看完安可鐘立刻平路步行 6 分鐘至 Wollzeile 38 報到！必點維也納國寶清燉牛肉鍋（Tafelspitz），滾燙牛骨清湯＋嫩牛肉＋蘋果辣根醬超合台灣父母胃口！',
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>網友一致大讚<strong>銅鍋清燉牛肉 Tafelspitz</strong>（附牛骨髓抹麵包、蘋果辣根醬與煎馬鈴薯絲）、小牛炸豬排與皇帝煎餅，服務偏老派俐落。帳單不含額外小費，刷卡前直接告知服務生含 <strong>5–10% 湊整總額</strong>即可（切勿丟桌上現金就走）。',
             seniorTip: '🍲 先喝一碗熱騰騰清燉牛骨湯、再吃嫩牛肉配煎馬鈴薯絲，暖胃又高級，爸媽絕對愛爆！',
             map: 'Plachutta+Wollzeile+Wien',
             driver: { main: 'Plachutta Wollzeile', sub: 'Wollzeile 38, 1010 Wien (12:30 Booked & Paid Deposit)', label: '🥩 已付訂金餐廳' },
@@ -3081,6 +3355,7 @@
               highlights: '① 正宗薩赫蛋糕口感偏紮實帶微苦可可香，<strong>一定要配旁邊附的「無糖鮮奶油（Schlagobers）」</strong>一起吃才滑順道地！② 歌劇院旁 <strong>Bitzinger</strong> 是維也納最出名的香腸攤，必試會爆漿的起司香腸（Käsekrainer）！',
               parentLine: '「這塊巧克力蛋糕是兩百年前一個 16 歲小徒弟代師傅上場救火發明的，沒想到紅到變成維也納的國寶！」'
             },
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>網友提醒<strong>薩赫蛋糕</strong>口感偏紮實微苦、務必配附上的<strong>無糖鮮奶油（mit Schlag）</strong>配 <strong>Sacher Melange 咖啡</strong>才順口！帳單不含小費，刷卡前加 <strong>5–10% 湊整</strong>（門口寄放大衣通常另收約 €1）。',
             seniorTip: '⚠️ <strong>週六必看：</strong>若 Sacher 未預約須排超過 20 分鐘，<strong>立刻改去側門外帶盒裝蛋糕</strong>，並轉進對面百年 <strong>Café Mozart</strong> 或 <strong>Gerstner 二樓皇室沙發廳</strong>吹暖氣坐滿 1 小時養足體力！',
             map: 'Cafe+Sacher+Wien',
             connector: '🚶 <strong>步行 2 分鐘：</strong>轉角即達 Jellycat 授權童裝精品店。'
@@ -3340,6 +3615,7 @@
               highlights: '① 欣賞店內發亮的巨型銅製釀酒設備；② 豬肋排與豬腳份量驚人，3 人各點 1 份合吃再配清爽沙拉解膩最剛好！',
               parentLine: '「這間是維也納超有名的修道院老建築自釀啤酒餐廳，牆邊那些大銅鍋都是現場釀酒的，我們點一份豬肋排加一份豬腳三個人一起分最過癮！」'
             },
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>網友超推<strong>巨無霸烤豬肋排（Spare Ribs）</strong>、自釀生啤（Helles／Märzen／Weizen）、炸豬排與傳統焗烤火腿麵（Schinkenfleckerl）！氣氛熱鬧、節奏快；無自動服務費，刷卡前湊整加 <strong>5–10% 小費</strong>即可。',
             proTip: '🍺 餐後步行 5 分鐘至 Wien Rennweg 搭 S-Bahn 1 站（或 Tram O）回中央車站，早點回房整理明日赴布達佩斯行李！',
             map: 'Salm+Brau+Rennweg+8+Wien',
             driver: { main: 'Salm Bräu, Rennweg 8, 1030 Wien', sub: 'Next to Lower Belvedere (18:45 Booked)', label: '🍖 維也納已訂位餐廳' }
@@ -3381,7 +3657,8 @@
           {
             id: 'd5-2', time: '13:30', cat: 'food', badge: '🍲 已訂位 13:30', badgeClass: 'badge-success',
             title: 'Gettó Gulyás 正宗匈牙利燉肉牛肉湯午餐（已訂位・行李放旁）',
-            note: '<strong>已訂位 13:30｜Wesselényi utca 18（就在 Airbnb 隔壁步行僅 1 分鐘！）</strong>｜因民宿 14:00 才開門且不可提前放行李，東站買完票叫 Bolt 10 分直達餐廳門口，大啖超好評匈牙利紅椒牛肉湯（Gulyás）與慢燉紅椒雞，吃完走 1 分鐘順順進房零折返！',
+            note: '<strong>已訂位 13:30｜Wesselényi utca 18（就在 Airbnb 隔壁步行僅 1 分鐘！）</strong>｜因民宿 14:00 才開門且不可提前放行李，東站買完紙本票叫 Bolt 10 分直達餐廳門口，大啖超好評匈牙利紅椒牛肉湯（Gulyás）與慢燉紅椒雞，吃完走 1 分鐘順順進房零折返！',
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>網友盛讚<strong>招牌紅椒牛肉湯（Marhagulyás）</strong>、紅椒燉雞（Chicken Paprikash）、杜松子蘑菇燉鹿肉與 <strong>Somlói 海綿蛋糕</strong>！⚠️ <strong>布達佩斯小費提醒：</strong>帳單通常已自動含 <strong>10–13% 服務費（Szervizdíj）</strong>，結帳先看明細，已收就免重複給小費！',
             seniorTip: '🚕 用台幣 $200 叫 Bolt 避開 Astoria 無電梯深層地鐵，又能無縫銜接 13:30 訂位與 14:00 後入住！',
             map: 'Getto+Gulyas+Budapest',
             driver: { main: 'Gettó Gulyás', sub: 'Wesselényi utca 18, 1077 Budapest (13:30 Booked)', label: '🍲 布達佩斯已訂位餐廳' },
@@ -3509,6 +3786,7 @@
               highlights: '① 份量極大像披薩，3 人合吃 1 份最剛好！② 若想坐暖氣室內吃，可改去市中心順路的 <strong>Retro Lángos</strong>（Vécsey utca 3，開至 22:00）。',
               parentLine: '「這個炸餅叫 Lángos，意思就是『火焰之餅』，外酥內Q、抹上大蒜醬、酸奶油跟起司絲，是匈牙利人最愛的台灣蔥油餅等級國民點心！」'
             },
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>若順路改吃市區 <strong>Retro Lángos</strong>，網友一致盛讚<strong>經典蒜香酸奶油起司（Sajtos-tejfölös，約 3,490 Ft）</strong>與煙燻香腸口味，且採<strong>自助點餐機 0% 服務費、免小費</strong>（刷卡務必選 HUF 勿選 EUR）！',
             map: 'Best+Langos+Hunyadi+ter+Budapest',
             connector: '🚇 <strong>14:40 先回民宿放麵包＋上廁所歇息 30 分鐘！</strong>'
           },
@@ -3787,6 +4065,7 @@
               highlights: '① 服務生溫文儒雅，別錯過搭配一杯微甜冰涼的匈牙利國寶 <strong>Tokaji 貴腐甜白酒</strong> 配肥肝，堪稱人間極品！',
               parentLine: '「這間餐廳名字叫『小布穀鳥』，已經開了一百一十多年，是布達佩斯最有氣質的老字號，今晚請爸媽吃最道地的慢烤脆皮鴨腿跟香煎鴨肝！」'
             },
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>近兩年高度盛讚<strong>香煎肥鵝肝配蘋果與貴腐酒醬（Libamáj）</strong>、<strong>慢烤脆皮鴨腿／鵝腿配洋蔥薯泥＆紫甘藍</strong>與巧克力舒芙蕾！⚠️ <strong>小費必看：</strong>Kiskakukk 帳單已明確自動加收 <strong>13% 服務費（Szervizdíj）</strong>，結帳不需再額外給小費！',
             map: 'Kiskakukk+Restaurant+Budapest',
             driver: { main: 'Kiskakukk Étterem', sub: 'Pozsonyi út 12, 1137 Budapest (18:30 Booked)', label: '🦆 Kiskakukk 百年餐廳' }
           }
@@ -3797,17 +4076,17 @@
         bannerClass: 'day-banner-hu6', temp: '-1°C ~ 4°C', sunset: '~16:00',
         shortTitle: '路線 B 排滿版！New York Café・週日廢墟市集・鏈子橋＆布達皇宮交接・掃貨返台',
         title: '路線 B 精華滿載！宮廷早餐・週日農夫市集・布達皇宮衛兵交接・退稅返台',
-        route: ['⏰ 07:30起床', '☕ New York Café', '🌿 Szimpla週日市集', '✡️ 菸草街會堂', '🌉 鏈子橋＆布達皇宮', '🍽️ 安德拉什＆Menza', '🛍️ 瓦茨街掃貨', '⏰ 15:30 取行李赴機場'],
+        route: ['⏰ 07:30起床', '☕ New York Café', '🌿 Szimpla週日市集', '✡️ 菸草街會堂', '🌉 鏈子橋＆布達皇宮', '🍜 安德拉什＆Pho', '🛍️ 瓦茨街掃貨', '⏰ 15:30 取行李赴機場'],
         alert: '🌟 <strong>Day 10 路線 B 滿載精華＆取行李鐵律：</strong>① <strong>New York Café 07:00 開門僅現場排隊</strong>，08:30 搶早場少排 45 分！② 收割 <strong>Szimpla Kert 週日農夫市集</strong> ＋ 跨鏈子橋看 <strong>布達皇宮＆12:00 總統府交接</strong>！③ <strong>⏰ 取行李死線：有退稅最晚 15:30 一定要到 Moxy 取行李、15:45 準時出發</strong>（無退稅最晚 16:00 取行李、16:15 出發）！',
         notes: [
-          { icon: '☕', html: '<strong>08:30 New York Café 神順序：</strong>07:00–11:00 供應宮廷早餐、免下午人龍，且 09:15 前還可用昨日 24h 卡！（若偶遇長隊備案為安德拉什大街百年 Művész Kávéház）' },
-          { icon: '🚕', html: '<strong>城堡 ➔ Menza 省力密技：</strong>12:35 看完 12:00 總統府大交接直接從城堡叫 <strong>Bolt 計程車 (~2,200 Ft ≈ NT$190)</strong> 僅 8 分鐘直達 Menza 門口，免轉兩趟車又省單程票！' },
+          { icon: '☕', html: '<strong>08:30 New York Café 神順序：</strong>07:00–11:00 供應宮廷早餐、免下午人龍，且 09:15 前還可用昨日紙本 24h 卡！（若偶遇長隊備案為安德拉什大街百年 Művész Kávéház）' },
+          { icon: '🚕', html: '<strong>城堡 ➔ Pho ST 省力密技：</strong>12:35 看完 12:00 總統府大交接直接從城堡叫 <strong>Bolt 計程車 (~2,200 Ft ≈ NT$190)</strong> 僅 8 分鐘直達安德拉什大街旁 <strong>Pho ST</strong>（或 12 分直達 <strong>PHO 1993</strong>），週日熱騰騰河粉暖胃又免預約！' },
           { icon: '🛍️', html: '<strong>週日掃貨無憂：</strong>布達佩斯超市、瓦茨街＆ Fashion Street、Gozsdu 週日市集（10:00–17:00）全開！貴腐酒與 >100ml 液體務必包厚衣托運！' }
         ],
         transits: [
-          { label: 'Moxy ➔ New York Café ➔ Szimpla Kert ➔ 菸草街會堂', html: '全在猶太區平路步行 4–8 分鐘輕鬆串聯（09:15 前仍可使用昨日 24h 交通卡！）。' },
-          { label: '菸草街會堂 ➔ 鏈子橋 ➔ 布達皇宮＆桑多爾宮', html: '步行 10 分走過全新整修的鏈子橋（或於 Deák tér 抽 10 次券搭 <strong>16 號公車</strong>），上皇宮搭 <strong>城堡纜車（Sikló）</strong> 或 Várkert Bazár <strong>免費景觀電梯</strong>免爬坡！' },
-          { label: '布達皇宮 ➔ 安德拉什大街 Menza ➔ Deák tér 掃貨', html: '皇宮叫 <span class="line-dot line-bolt">🚕 Bolt</span> 8 分直達 Menza (~2,200 Ft)；餐後抽 10 次券搭 <span class="line-dot line-m1">🟡 M1</span> 僅 3 分鐘回 Deák tér 掃貨！' },
+          { label: 'Moxy ➔ New York Café ➔ Szimpla Kert ➔ 菸草街會堂', html: '全在猶太區平路步行 4–8 分鐘輕鬆串聯（09:15 前仍可使用昨日紙本 24h 交通卡！）。' },
+          { label: '菸草街會堂 ➔ 鏈子橋 ➔ 布達皇宮＆桑多爾宮', html: '步行 10 分走過全新整修的鏈子橋（或於 Deák tér 抽紙本 10 次券搭 <strong>16 號公車</strong>），上皇宮搭 <strong>城堡纜車（Sikló）</strong> 或 Várkert Bazár <strong>免費景觀電梯</strong>免爬坡！' },
+          { label: '布達皇宮 ➔ Pho ST / PHO 1993 ➔ Deák tér 掃貨', html: '皇宮叫 <span class="line-dot line-bolt">🚕 Bolt</span> 8 分直達 <strong>Pho ST</strong> (~2,200 Ft)；餐後逛安德拉什大街並抽紙本 10 次券搭 <span class="line-dot line-m1">🟡 M1</span> 僅 3 分鐘回 Deák tér 掃貨！（若吃 PHO 1993 則餐後搭 4/6 電車回市中心）' },
           { label: 'Moxy 拿行李 ➔ 布達佩斯機場 (BUD)', html: '<strong>方案 A（最推）：</strong>由 Moxy 門口叫 <span class="line-dot line-bolt">🚕 Bolt / 飯店計程車</span> 30–35 分直達航廈門口（約 11,000–13,000 Ft）。<br/><strong>方案 B：</strong>步行 10 分至 Deák Ferenc tér 首站刷信用卡搭 <strong>100E 機場快線（2,500 Ft/人）</strong>。' }
         ],
         stops: [
@@ -3829,6 +4108,7 @@
               highlights: '① 必抬頭欣賞滿室純金雕花、大理石螺旋柱與威尼斯水晶吊燈，現場常有優雅弦樂演奏；② 08:30 晨間入座最從容，免讓爸媽在午後寒風排長龍！',
               parentLine: '「這間被封為『全世界最美的咖啡館』已經開了一百三十年！當年開幕時作家們太愛這裡，還把大門鑰匙丟進多瑙河說永遠不准關門，今天特地帶爸媽早起來當一日皇室吃早餐！」'
             },
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>網友一致大推早餐<strong>班尼迪克蛋（Eggs Benedict）</strong>與經典 <strong>Dobos 焦糖千層蛋糕</strong>（避開較清淡的燕麥粥）。⚠️ <strong>必看防坑：</strong>帳單會自動加收 <strong>15% 服務費（Szervizdíj）</strong>，免再額外給小費；菜單歐元定價偏高，<strong>務必刷福林 HUF 結帳</strong>！',
             photoTip: '📸 幫爸媽在金色螺旋大柱與水晶燈下拍宮廷風大合照，絕對成為這趟旅程最浮誇美照！',
             map: 'New+York+Cafe+Budapest',
             connector: '🚶 <strong>步行 7 分鐘回 Kazinczy 街：</strong>剛好趕上週日限定的白天廢墟農夫市集！'
@@ -3872,25 +4152,30 @@
               highlights: '① 搭 1870 年建造、世界第二古老的 <strong>布達城堡纜車（Sikló）</strong> 或旁側 Várkert Bazár <strong>免費透明景觀電梯</strong>，免爬陡梯輕鬆登頂；② 11:45 站好位置看 12:00 帥氣衛兵操槍秀，並拍城堡大鵬展翅的圖魯爾巨鷹雕像！',
               parentLine: '「前幾天我們去的是城堡北邊的漁人堡，今天帶爸媽走百年鏈子橋搭電梯上南邊真正的『布達大皇宮』，剛好趕上中午 12 點總統府最帥的花式甩槍衛兵交接！」'
             },
-            seniorTip: '🚕 12:35 逛完皇宮直接叫 <strong>Bolt 計程車 (~2,200 Ft ≈ NT$190)</strong> 僅 8 分鐘直達 Menza 餐廳門口，免搭公車轉地鐵省體力！',
+            seniorTip: '🚕 12:35 逛完皇宮直接叫 <strong>Bolt 計程車 (~2,200 Ft ≈ NT$190)</strong> 僅 8 分鐘直達 <strong>Pho ST</strong>（或 12 分達 <strong>PHO 1993</strong>），免搭公車轉地鐵省體力！',
             wcTip: '🚻 <strong>免費乾淨廁所：</strong>城堡山腳景觀電梯旁的 <strong>Várkert Bazár 地下公廁</strong>完全免費專人維護！',
             map: 'Buda+Castle+Budapest',
             driver: { main: 'Sándor-palota / Budavári Palota', sub: 'Szent György tér, 1014 Budapest (Buda Castle)', label: '👑 布達皇宮＆總統府' },
-            connector: '🚕 <strong>12:35 叫 Bolt 8 分鐘直抵李斯特廣場 Menza 享壓軸熱午餐！</strong>'
+            connector: '🚕 <strong>12:35 叫 Bolt 8 分鐘直抵安德拉什大街旁 Pho ST（或 PHO 1993）喝熱河粉！</strong>'
           },
           {
-            id: 'd10-6', time: '12:50', cat: 'food', badge: '🏛️ 世界遺產＆午餐', badgeClass: 'badge-accent',
-            title: '李斯特廣場壓軸午餐（Menza）＆ 世界遺產安德拉什大街漫步',
-            note: '先於優雅林蔭的李斯特廣場復古名店 <strong>Menza</strong>（建議預訂）大啖蒜香濃湯、鴨胸或匈牙利燉肉，飯後沿「布達佩斯香榭麗舍大道」散步賞百年豪宅、M1 復古地鐵入口與百年歌劇院咖啡館 Művész 外觀！',
+            id: 'd10-6', time: '12:50', cat: 'food', badge: '🍜 河粉午餐＆大街', badgeClass: 'badge-accent',
+            title: '暖胃越式河粉壓軸午餐（Pho ST 或 PHO 1993）＆ 安德拉什大街漫步',
+            note: '<strong>🌟 首選最順路：Pho ST</strong>（<code>Teréz körút 9</code>，週日 11:00–22:00，Google 4.8★！就在安德拉什大街 Oktogon 轉角、距 Moxy 走路僅 6 分鐘！）。<br/><strong>🍜 備選人氣名店：PHO 1993</strong>（<code>Tompa utca 21</code>，週日 11:00–22:00，第九區在地人一致封神！若想專程朝聖，搭 Bolt 12 分可達，餐後搭 4/6 電車回市中心）。<br/>吃完沿「布達佩斯香榭麗舍大道」<strong>安德拉什大街</strong>散步賞百年豪宅與 M1 復古地鐵入口！',
             story: {
               title: '布達佩斯香榭麗舍大道 ＆ 腳下 1896 年歐洲大陸第一條地鐵！',
-              history: '建於 <strong>1872 年</strong>、全長 2.3 公里的林蔭豪宅大道，筆直連接市中心與英雄廣場，整條街與地底下於 <strong>1896 年通車的黃線 M1（歐洲大陸第一條電氣化地鐵，僅次於倫敦！）</strong>一同被列入 UNESCO 世界文化遺產！轉角林蔭的 <strong>李斯特廣場</strong> 則紀念「鋼琴之王」法蘭茲·李斯特！',
+              history: '建於 <strong>1872 年</strong>、全長 2.3 公里的林蔭豪宅大道，筆直連接市中心與英雄廣場，整條街與地底下於 <strong>1896 年通車的黃線 M1（歐洲大陸第一條電氣化地鐵，僅次於倫敦！）</strong>一同被列入 UNESCO 世界文化遺產！返台最後一天在這裡吃碗熱呼呼的亞洲河粉再散步，爸媽腸胃最舒暢！',
               architecture: '19 世紀仿巴黎奧斯曼都會更新計畫打造的 <strong>新文藝復興林蔭大道</strong>，兩側三層石砌豪宅立面高度統一、雕花陽台錯落，地底更藏著 1896 年世界第二古老的淺層明挖式地鐵（M1）木構釉磚月台！',
-              highlights: '① 在 Menza 感受 70 年代復古溫暖設計與水準極高的現代匈牙利料理；② 飯後步行 3 分鐘搭 M1 百年地鐵回市中心掃貨！',
-              parentLine: '「我們現在走的這條豪宅林蔭大道，跟腳底下那條 130 年老黃線地鐵，兩個一起被聯合國列為世界文化遺產喔！」'
+              highlights: '① 兩家越式河粉週日皆照常開且免預約，回台灣前先用滾燙河粉撫慰爸媽的台灣胃！② 飯後步行 3 分鐘搭 M1 百年地鐵回市中心掃貨！',
+              parentLine: '「我們現在走的這條豪宅林蔭大道，跟腳底下那條 130 年老黃線地鐵，兩個一起被聯合國列為世界文化遺產喔！搭飛機前先帶你們喝碗熱河粉暖胃！」'
             },
-            map: 'Menza+Etterem+Budapest',
-            connector: '🚇 <strong>搭 <span class="line-dot line-m1">🟡 M1 黃線</span>（抽 10 次券，僅 3 分鐘）回 Deák Ferenc tér：</strong>最後一輪地標＆大掃貨！'
+            reviewTip: '💬 <strong>近兩年實評・必點＆小費：</strong>① <strong>Pho ST</strong>（4.8★）盛讚<strong>家常濃郁牛肉河粉、鍋氣炒河粉（Phở Xào）</strong>與親切服務；② <strong>PHO 1993</strong> 網友狂推<strong>清甜牛肉河粉（桌上生蒜片自己加！）</strong>與<strong>春捲配招牌花生醬</strong>，CP 值極高！兩家屬休閒小館，結帳看單據多無自動服務費，滿意給 <strong>5–10% 或湊整</strong>即可。',
+            map: 'Pho+ST+Terez+korut+9+Budapest',
+            extraMaps: [
+              { label: '🍜 首選順路：Pho ST 地圖', url: 'Pho+ST+Terez+korut+9+Budapest' },
+              { label: '🍜 備選名店：PHO 1993 地圖', url: 'PHO+1993+Tompa+utca+21+Budapest' }
+            ],
+            connector: '🚇 <strong>搭 <span class="line-dot line-m1">🟡 M1 黃線</span>（抽紙本 10 次券，僅 3 分鐘）回 Deák Ferenc tér：</strong>最後一輪地標＆大掃貨！'
           },
           {
             id: 'd10-7', time: '14:15', cat: 'shop', badge: '🛍️ 最後地標＆掃貨', badgeClass: 'badge-purple',
@@ -3954,7 +4239,7 @@
       { title: '🔌 歐規兩腳圓孔轉接頭（Type C / F，2–3 個）＋ 多孔充電器', meta: '奧地利、斯洛伐克、匈牙利皆為 230V 雙圓孔插座' },
       { title: '🔋 大容量行動電源（⚠️ 必須隨身手提，嚴禁托運！）', meta: '0°C 低溫手機掉電極快，出門導航＋拍照必備' },
       { title: '📶 歐洲跨國 eSIM / 漫遊開通（確認含奧、斯、匈三國！）', meta: '出發前一天在台灣裝好設定，下機即可用 Google Maps 與 Bolt' },
-      { title: '📲 提前下載並綁卡必備 App：Bolt、ivie（維也納免費廁所圖）、ÖBB、BudapestGO', meta: '在台灣先收簡訊驗證碼綁好信用卡，到歐洲一秒叫車免折騰！' },
+      { title: '📲 提前下載並綁卡必備 App：WienMobil（維也納幫爸媽一起買票）、ÖBB、Bolt、ivie（免費廁所圖）', meta: '在台灣先綁好信用卡；維也納用 WienMobil 一支手機買 3 人票，布達佩斯全面買現場紙本票免裝 App！' },
       { title: '🛍️ 折疊大型購物袋 ＋ 行李電子秤 ＋ 防撞氣泡袋', meta: '保護 2026 限定聖誕馬克杯、貴腐酒瓶與裝超市採買食材！' },
       { title: '☂️ 輕便防風折疊傘 ＋ 太陽眼鏡', meta: '中歐冬季偶有雨夾雪，晴天低角度冬陽也刺眼' },
       { title: '🪥 個人牙刷牙膏、室內拖鞋、慣用保養品', meta: '歐洲民宿與環保飯店（含 Moxy）大多不主動提供拋棄式牙刷與拖鞋！' },
@@ -4391,12 +4676,13 @@
               ${photosHtml}
               ${s.note ? `<div class="stop-note">${s.note}</div>` : ''}
               ${storyHtml}
+              ${s.reviewTip ? `<div class="review-tip">${s.reviewTip}</div>` : ''}
               ${s.proTip ? `<div class="pro-tip">${s.proTip}</div>` : ''}
               ${s.photoTip ? `<div class="photo-tip">${s.photoTip}</div>` : ''}
               ${s.seniorTip ? `<div class="senior-tip">${s.seniorTip}</div>` : ''}
               ${s.wcTip ? `<div class="wc-inline">${s.wcTip}</div>` : ''}
               <div class="stop-actions">
-                ${s.extraMaps ? s.extraMaps.map(em => `<a class="btn btn-outline btn-sm" href="${gmapUrl(em.url)}" target="_blank" rel="noopener">${em.label}</a>`).join('') : (s.map ? `<a class="btn btn-outline btn-sm" href="${gmapUrl(s.map)}" target="_blank" rel="noopener">📍 地圖導航</a>` : '')}
+                ${s.extraMaps ? s.extraMaps.map(em => `<a class="btn btn-outline btn-sm" href="${gmapUrl(em.url || em.q)}" target="_blank" rel="noopener">${em.label}</a>`).join('') : (s.map ? `<a class="btn btn-outline btn-sm" href="${gmapUrl(s.map)}" target="_blank" rel="noopener">📍 地圖導航</a>` : '')}
                 ${driverBtn}
               </div>
             </div>
@@ -4753,7 +5039,7 @@
       'd10-3': { lat: 47.49700, lng: 19.06330, short: 'Szimpla 週日市集', mode: 'walk' },
       'd10-4': { lat: 47.49590, lng: 19.06060, short: '菸草街會堂', mode: 'walk' },
       'd10-5': { lat: 47.49660, lng: 19.03940, short: '鏈子橋＆布達皇宮', mode: 'transit' },
-      'd10-6': { lat: 47.50430, lng: 19.06420, short: '安德拉什＆Menza', mode: 'transit' },
+      'd10-6': { lat: 47.50485, lng: 19.06285, short: '安德拉什＆Pho ST', mode: 'transit' },
       'd10-7': { lat: 47.49800, lng: 19.05220, short: '瓦茨街最後掃貨', mode: 'transit' },
       'd10-8': { lat: 47.43690, lng: 19.25560, short: 'BUD 機場 2B', mode: 'transit' }
     };
@@ -5355,14 +5641,18 @@
       updateBookingChecklists();
     }
     function updateBookingChecklists() {
-      const coreIds = ['chk-core-1', 'chk-core-2'];
+      const coreIds = ['chk-core-1', 'chk-core-2', 'chk-core-3', 'chk-core-4', 'chk-core-5'];
       const careIds = ['chk-care-1', 'chk-care-2', 'chk-care-3', 'chk-care-4', 'chk-care-5'];
       const cDone = coreIds.filter(i => document.getElementById(i)?.checked).length;
       const kDone = careIds.filter(i => document.getElementById(i)?.checked).length;
-      document.getElementById('coreBookProgress').textContent = `${cDone} / ${coreIds.length} 完成`;
-      document.getElementById('coreBookBar').style.width = `${(cDone / coreIds.length) * 100}%`;
-      document.getElementById('careBookProgress').textContent = `${kDone} / ${careIds.length} 完成`;
-      document.getElementById('careBookBar').style.width = `${(kDone / careIds.length) * 100}%`;
+      const cProg = document.getElementById('coreBookProgress');
+      const cBar = document.getElementById('coreBookBar');
+      if (cProg) cProg.textContent = `${cDone} / ${coreIds.length} 憑證已存檔`;
+      if (cBar) cBar.style.width = `${(cDone / coreIds.length) * 100}%`;
+      const kProg = document.getElementById('careBookProgress');
+      const kBar = document.getElementById('careBookBar');
+      if (kProg) kProg.textContent = `${kDone} / ${careIds.length} 完成`;
+      if (kBar) kBar.style.width = `${(kDone / careIds.length) * 100}%`;
     }
 
     function toggleVisited(stopId, dayKey) {
@@ -5921,7 +6211,7 @@
       loadCustomPacks();
       loadExpenses();
 
-      ['chk-core-1', 'chk-core-2', 'chk-care-1', 'chk-care-2', 'chk-care-3', 'chk-care-4', 'chk-care-5'].forEach(id => {
+      ['chk-core-1', 'chk-core-2', 'chk-core-3', 'chk-core-4', 'chk-core-5', 'chk-care-1', 'chk-care-2', 'chk-care-3', 'chk-care-4', 'chk-care-5'].forEach(id => {
         const cb = document.getElementById(id);
         if (cb && localStorage.getItem(LS_PREFIX + id) === '1') {
           cb.checked = true;

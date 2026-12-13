@@ -22,49 +22,50 @@
 
 1. **維也納（12/18 – 12/22，4 晚）**：[Airbnb - Humboldtgasse 25, 1100 Wien](https://www.google.com/maps/search/?api=1&query=Humboldtgasse+25,+1100+Wien)
    * 維也納中央車站（Wien Hbf.）南側步行約 6–8 分鐘；⚠️ **確定不可提前放 Airbnb！** Day 1 抵達 Wien Hbf. 後**直接寄放地下層大型寄物櫃（€3.5–€4.5/櫃）**，14:00 回車站領箱直接入住！
-   * 🛒 **附近超市導航**：[SPAR Keplerplatz 13](https://www.google.com/maps/search/?api=1&query=SPAR+Keplerplatz+13+1100+Wien)（步行 3–5 分，週日休）｜[HOFER Favoritenstraße 81](https://www.google.com/maps/search/?api=1&query=HOFER+Favoritenstrasse+81+1100+Wien)（平價步行 5 分，週日休）｜[BILLA Favoritenstraße 97](https://www.google.com/maps/search/?api=1&query=BILLA+Favoritenstrasse+97+1100+Wien)（步行 5 分，週日休）｜[**INTERSPAR Wien Hbf.**](https://www.google.com/maps/search/?api=1&query=INTERSPAR+Wien+Hauptbahnhof)（步行 8 分，**每日 06:00–23:00 含週日照常開！**）
+   * 🛒 **附近超市＆藥妝導航**：[SPAR Keplerplatz 13](https://www.google.com/maps/search/?api=1&query=SPAR+Keplerplatz+13+1100+Wien)（步行 3–5 分，週日休）｜[HOFER Favoritenstraße 81](https://www.google.com/maps/search/?api=1&query=HOFER+Favoritenstrasse+81+1100+Wien)（平價步行 5 分，週日休）｜[BILLA Favoritenstraße 97](https://www.google.com/maps/search/?api=1&query=BILLA+Favoritenstrasse+97+1100+Wien)（步行 5 分，週日休）｜[**Müller Favoritenstraße 112-114**](https://www.google.com/maps/search/?api=1&query=Muller+Favoritenstrasse+112+1100+Wien)（大型藥妝零食超市步行 5–6 分！）｜[**Müller Wien Hbf.**](https://www.google.com/maps/search/?api=1&query=Muller+Am+Hauptbahnhof+1+1100+Wien)（中央車站商場內步行 8 分）｜[**INTERSPAR Wien Hbf.**](https://www.google.com/maps/search/?api=1&query=INTERSPAR+Wien+Hauptbahnhof)（步行 8 分，**每日 06:00–23:00 含週日照常開！**）
 2. **布達佩斯（12/22 – 12/26，4 晚）**：[Airbnb - Wesselényi utca 8, 1077 Budapest](https://www.google.com/maps/search/?api=1&query=Wesselenyi+utca+8,+1077+Budapest)
-   * 猶太區核心，⚠️ **確定不可提前寄放行李，14:00 開始 Check-in！** 12/22 抵達東站買好 BKK 票卡後，切勿搭無電梯地鐵至 Astoria，直接叫 **Bolt（約台幣 \$200）** 直達隔壁 1 分鐘已訂位的 **13:30 Gettó Gulyás** 吃熱午餐，吃完走 1 分鐘進房零折返！
-   * 🛒 **附近超市導航**：[SPAR Károly körút 20](https://www.google.com/maps/search/?api=1&query=SPAR+Supermarket+Karoly+korut+20+Budapest)（步行 2–3 分）｜[SPAR Klauzál tér 11](https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest)（步行 4 分，生鮮蔬果齊全！）｜[Roni ABC 24H](https://www.google.com/maps/search/?api=1&query=Roni+ABC+Wesselenyi+utca+18+Budapest)（步行 2 分，24 小時營業）｜[Lidl Rákóczi út 48](https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest)（步行 8 分，採買最便宜！）
+   * 猶太區核心，⚠️ **確定不可提前寄放行李，14:00 開始 Check-in！** 12/22 抵達東站買好 BKK 紙本票卡後，切勿搭無電梯地鐵至 Astoria，直接叫 **Bolt（約台幣 \$200）** 直達隔壁 1 分鐘已訂位的 **13:30 Gettó Gulyás** 吃熱午餐，吃完走 1 分鐘進房零折返！
+   * 🛒 **附近超市＆藥妝導航**：[SPAR Károly körút 20](https://www.google.com/maps/search/?api=1&query=SPAR+Supermarket+Karoly+korut+20+Budapest)（步行 2–3 分）｜[SPAR Klauzál tér 11](https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest)（步行 4 分，生鮮蔬果齊全！）｜[Roni ABC 24H](https://www.google.com/maps/search/?api=1&query=Roni+ABC+Wesselenyi+utca+18+Budapest)（步行 2 分，24 小時營業）｜[**Müller Váci utca 19-21 旗艦店**](https://www.google.com/maps/search/?api=1&query=Muller+Vaci+utca+19-21+Budapest)（多層樓大型藥妝零食步行 7–8 分！）｜[**Müller Blaha Lujza tér (Europeum)**](https://www.google.com/maps/search/?api=1&query=Muller+Blaha+Lujza+ter+5+Budapest)（步行 9 分）｜[Lidl Rákóczi út 48](https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest)（步行 8 分，採買最便宜！）
 3. **布達佩斯（12/26 – 12/27，1 晚）**：[Moxy Budapest Downtown](https://www.google.com/maps/search/?api=1&query=Moxy+Budapest+Downtown)（地址：`Kazinczy utca 48, 1075 Budapest`）
    * 距前一站 Airbnb 步行約 **6–8 分鐘（550m）**，24 小時櫃台可隨時寄放行李。
-   * 🛒 **附近超市導航**：[SPAR Klauzál tér 11](https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest)（步行 3 分，週日有開！）｜[Roni ABC 24H](https://www.google.com/maps/search/?api=1&query=Roni+ABC+Kazinczy+utca+24+Budapest)（步行 2 分）｜[City SPAR Erzsébet krt. 24](https://www.google.com/maps/search/?api=1&query=SPAR+Erzsebet+korut+24+Budapest)（步行 5 分）｜[Lidl Rákóczi út 48](https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest)（步行 8 分）
+   * 🛒 **附近超市＆藥妝導航**：[SPAR Klauzál tér 11](https://www.google.com/maps/search/?api=1&query=SPAR+Klauzal+ter+11+Budapest)（步行 3 分，週日有開！）｜[Roni ABC 24H](https://www.google.com/maps/search/?api=1&query=Roni+ABC+Kazinczy+utca+24+Budapest)（步行 2 分）｜[City SPAR Erzsébet krt. 24](https://www.google.com/maps/search/?api=1&query=SPAR+Erzsebet+korut+24+Budapest)（步行 5 分）｜[**Müller Blaha Lujza tér (Europeum)**](https://www.google.com/maps/search/?api=1&query=Muller+Blaha+Lujza+ter+5+Budapest)（步行 6 分，買伴手禮／藥妝超近！）｜[**Müller Váci utca 19-21 旗艦店**](https://www.google.com/maps/search/?api=1&query=Muller+Vaci+utca+19-21+Budapest)（步行 11 分）｜[Lidl Rákóczi út 48](https://www.google.com/maps/search/?api=1&query=Lidl+Rakoczi+ut+48+Budapest)（步行 8 分）
 
-### 已固定／已預訂行程總覽（9 項核心全數搞定！）
+### 已固定／已預訂重要行程 ＆ 已購核心電子票總覽（9 項合一・核心全數搞定！）
 
 * **12/19（六）12:30**：維也納 [Plachutta Wollzeile](https://www.google.com/maps/search/?api=1&query=Plachutta+Wollzeile+Wien) 皇室清燉牛肉鍋午餐（**⚠️ 已訂位並付訂金，務必準時到場！**）
-* **12/20（日）08:30**：維也納 [美泉宮宮殿](https://www.google.com/maps/search/?api=1&query=Schonbrunn+Palace+Vienna) 首場門票（**已購 3 張！**）
-* **12/20（日）16:00**：維也納 [美泉宮橘園（Schönbrunn Palace Orangery）](https://www.google.com/maps/search/?api=1&query=Orangerie+Schonbrunn+Vienna) 古典音樂會（**C 區自由入座，務必 15:15 提早排隊！**）＋Imperial Lights 燈節套票（**已訂購・€84/人**）
+* **12/20（日）08:30**：`🎫 已購電子票` 維也納 [美泉宮宮殿](https://www.google.com/maps/search/?api=1&query=Schonbrunn+Palace+Vienna) 首場門票（**已購 3 張！QR Code 存進網頁離線憑證庫**）
+* **12/20（日）16:00**：`🎫 已購電子票` 維也納 [美泉宮橘園（Schönbrunn Palace Orangery）](https://www.google.com/maps/search/?api=1&query=Orangerie+Schonbrunn+Vienna) 古典音樂會（**C 區自由入座，務必 15:15 提早排隊！**）＋Imperial Lights 燈節套票（**已訂購・€84/人，存進離線憑證庫**）
 * **12/21（一）18:45**：維也納 [薩爾姆釀造啤酒餐廳（Salm Bräu）](https://www.google.com/maps/search/?api=1&query=Salm+Brau+Rennweg+8+Wien) 晚餐（已訂位）
-* **12/22（二）09:40 – 12:35**：ÖBB 火車 `RJX 269`（[Wien Hbf.](https://www.google.com/maps/search/?api=1&query=Wien+Hauptbahnhof) ➔ [Budapest Keleti](https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+palyaudvar)，已購票）
+* **12/22（二）09:40 – 12:35**：`🎫 已購電子票` ÖBB 火車 `RJX 269`（[Wien Hbf.](https://www.google.com/maps/search/?api=1&query=Wien+Hauptbahnhof) ➔ [Budapest Keleti](https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+palyaudvar)，已購票・存進離線憑證庫）
 * **12/22（二）13:30**：布達佩斯 [Gettó Gulyás](https://www.google.com/maps/search/?api=1&query=Getto+Gulyas+Budapest) 匈牙利傳統燉肉牛肉湯午餐（**已訂位！** `Wesselényi utca 18`，距民宿僅 1 分鐘！）
-* **12/22（二）18:00**：[匈牙利國家歌劇院](https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest)《胡桃鉗》芭蕾舞劇（14 排，已訂票）
-* **12/25（五）16:20**：布達佩斯多瑙河晚間藍調遊船（**已訂購！集合地點：[Legenda City Cruises · Dock 7](https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest)**）
+* **12/22（二）18:00**：`🎫 已購電子票` [匈牙利國家歌劇院](https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest)《胡桃鉗》芭蕾舞劇（14 排，已訂票・存進離線憑證庫）
+* **12/25（五）16:20**：`🎫 已購電子票` 布達佩斯多瑙河晚間藍調遊船（**已訂購！集合地點：[Legenda City Cruises · Dock 7](https://www.google.com/maps/search/?api=1&query=Legenda+City+Cruises+Dock+7+Budapest)**，15:40 報到・存進離線憑證庫）
 * **12/26（六）18:30**：布達佩斯 [Kiskakukk Restaurant](https://www.google.com/maps/search/?api=1&query=Kiskakukk+Restaurant+Budapest) 晚餐（已訂位）
 
 ---
 
-## 🎫 交通票券購買與使用指南（2026 實測價＆長輩友善版）
+## 🎫 交通票券購買與使用指南（2026 實測價＆專屬家庭買法）
 
-### 1. 維也納市區與跨國票券（使用歐元 EUR €）
+### 1. 維也納市區與跨國票券（使用歐元 EUR €｜📲 女兒 WienMobil App 一支手機代購 3 人！）
 
 * **維也納市區交通卡：「7 天維也納交通卡（7 Tage WIEN）」**
-  * **2026 票價**：WienMobil App 電子票 **€25.20/人**（實名不可轉讓、查票須出示各自手機＋證件）；紙本票 **€28.90/人**（機場或中央車站自動售票機可刷卡購買，免打票直接依起始日生效）。
-  * **👨‍👩‍👧 長輩推薦買法**：為避免兩位父母手機操作困難、忘記帶行動電源或遇查票員緊張，**推薦直接買 3 張紙本票由女兒統一放透明夾層保管**（或幫爸媽買紙本、自己用電子票，價差僅 €3.70/人，換取全程零壓力！）。可無限搭乘維也納核心區 U-Bahn 地鐵、Tram 電車、公車與 S-Bahn。
+  * **採用方式：由女兒於 `WienMobil App` 一支手機幫自己＋爸媽一次買齊 3 張電子票！**
+  * **2026 票價**：WienMobil App 電子票 **€25.20/人**（比紙本票 €28.90/人省下 €3.70×3 = €11.10！）。
+  * **👨‍👩‍👧 幫爸媽一起買的操作重點**：在 WienMobil App 內購買 3 張票時，**分別填入女兒與兩位父母各自的護照英文姓名＆生日**（實名不可轉讓）；搭車時**不需要幫爸媽另裝 App**，3 人同行由女兒同一支手機出示 3 張 QR Code，搭配隨身護照（或影本）即可順利通過查票！可無限搭乘維也納核心區 U-Bahn、Tram、公車與 S-Bahn。
 * **機場 ➔ 市區（12/18 早上，省錢秘訣！）**：
   * [維也納國際機場](https://www.google.com/maps/search/?api=1&query=Vienna+International+Airport) 搭乘 **ÖBB Railjet（RJ / RJX）** 直達 [Wien Hauptbahnhof](https://www.google.com/maps/search/?api=1&query=Wien+Hauptbahnhof)（15 分鐘直達，每 30 分鐘一班）。
-  * **票價攻略**：單買全票為 **€5.20–€5.50/人**；若先買好上方的「7 天維也納交通卡」，在 ÖBB 售票機或 App 購票時勾選「持有維也納市區票（Ticket Stadtverkehr Wien）」，**只需加買外圈延伸票 €2.30/人**！（3 人現省約 €9）
+  * **票價攻略**：先在 WienMobil App 買好 3 人的「7 天維也納交通卡」，再到 ÖBB App 或機場 ÖBB 售票機勾選「持有維也納市區票（Ticket Stadtverkehr Wien）」，**只需加買外圈延伸票 €2.30/人**！（3 人現省約 €9）
 * **斯洛伐克・布拉提斯拉瓦一日遊（12/21 週一）**：
   * 於中央車站售票機或 ÖBB App 購買 **「ÖBB Bratislava-Ticket」**，**€19/人**（含 Wien Hbf. ↔ [Bratislava hl.st.](https://www.google.com/maps/search/?api=1&query=Bratislava+hlavna+stanica) 來回二等座火車票，**外加當天布拉提斯拉瓦市區公車、電車與無軌電車無限搭乘**，上城堡搭無軌電車完全免費！2026/12/13 起 REX 8 每小時一班、約 60 分鐘直達，配合 07:30 起床可悠閒搭 ~09:14 班次！）。
 
-### 2. 布達佩斯交通卡購買教學（BKK 系統｜使用福林 HUF Ft）
+### 2. 布達佩斯交通卡購買教學（BKK 系統｜使用福林 HUF Ft｜🎫 3 人一起買紙本票！）
 
 * ⚠️ **長輩免費規定闢謠**：匈牙利 65 歲以上免費搭車**僅限歐盟／歐洲經濟區公民**，台灣旅客無論年齡皆須購票！布達佩斯地鐵入口與車上查票極嚴，漏打票罰款極高。
-* **購票方式**：強烈建議於 [Budapest-Keleti](https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+palyaudvar) 車站紫色 **BKK 自動售票機（支援刷卡／Apple Pay）購買紙本票卡**（不需每個人手機上車掃 QR Code，紙本 72h / 24h 通票不用打卡、過閘口給站務員看即可，帶長輩最輕鬆！）；單程票上車則務必插入橘色打票機。
-* **最省錢票券組合（2026 實測價）**：
-  1. **每人 1 張「72 小時布達佩斯交通卡（72-hour Budapest-travelcard）」**：**5,750 HUF/人**。12/22 13:30 開通，一路用到 12/25 13:30（涵蓋 12/25 上午去英雄廣場＋回市區午餐！）。
-  2. **每人加購 1 張「24 小時布達佩斯交通卡（24-hour Budapest-travelcard）」**：**2,750 HUF/人**，12/26 **09:15** 開通，一路可用到 **12/27 09:15**（涵蓋 12/26 全日換宿、國會、聖殿、蓋勒特山、Kiskakukk 往返，連 12/27 一早往 New York Café 也能免費搭！）。
-  3. **3 人共用 1 組「10 次單程套票（Block of 10 tickets）」**：**4,500 HUF**（平均 450 HUF/張，用於 12/25 下午後與 12/27 往布達皇宮／M1 地鐵等零星搭車，**每次上車每人抽 1 張插入打票機**；12/27 布達皇宮往 Menza 午餐改搭 Bolt ~2,200 Ft 最省力省票！）。
+* **採用方式：3 人一起於 [Budapest-Keleti](https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+palyaudvar) 東站紫色 BKK 自動售票機刷卡買「紙本票卡」！**（免折騰 BudapestGO App 上車掃 QR Code；**紙本 72h / 24h 通票不用打卡**、過閘口亮票給站務員看即可；**紙本單程票上車／進站則務必插入橘色打票機打卡！**）
+* **最省錢紙本票券組合（2026 實測價）**：
+  1. **每人 1 張紙本「72 小時布達佩斯交通卡（72-hour Budapest-travelcard）」**：**5,750 HUF/人**。12/22 13:30 開通，一路用到 12/25 13:30（涵蓋 12/25 上午去英雄廣場＋回市區午餐！）。
+  2. **每人加購 1 張紙本「24 小時布達佩斯交通卡（24-hour Budapest-travelcard）」**：**2,750 HUF/人**，12/26 **09:15** 開通，一路可用到 **12/27 09:15**（涵蓋 12/26 全日換宿、國會、聖殿、蓋勒特山、Kiskakukk 往返，連 12/27 一早往 New York Café 也能免費搭！）。
+  3. **3 人共用 1 組紙本「10 次單程套票（Block of 10 tickets）」**：**4,500 HUF**（平均 450 HUF/張，用於 12/25 下午後與 12/27 往布達皇宮／M1 地鐵等零星搭車，**每次上車每人抽 1 張插入打票機**；12/27 布達皇宮往 Pho ST / PHO 1993 午餐改搭 Bolt ~2,200 Ft 最省力省票！）。
 * **12/27 前往機場（兩種方案推薦）**：
   * **方案 A（最推薦帶長輩・Bolt / 飯店計程車）**：3 人帶滿載戰利品大行李，直接由 Moxy 門口直達布達佩斯機場（車程 30–35 分鐘，全車約 **11,000–13,000 HUF ≈ 台幣 $950–1,100**），人均只比搭 100E 多約台幣 $100，免推行李走 10 分鐘去等車！
   * **方案 B（100E 機場快線巴士）**：步行至首站 [Deák Ferenc tér 站](https://www.google.com/maps/search/?api=1&query=Deak+Ferenc+ter+Budapest) 上車（確保有座位給父母），票價 **2,500 HUF/人**（72h/24h 卡不可用），上車直接感應信用卡或 Apple Pay 扣款。
@@ -167,8 +168,8 @@
   * **🧸 Jellycat 尋寶 1（快閃 30 分鐘內搞定！）**：順逛旁邊步行 2 分鐘的 [Steffl Kaufhaus 百貨](https://www.google.com/maps/search/?api=1&query=Steffl+Kaufhaus+Karntner+Str+19+Wien)（順便使用百貨乾淨暖氣廁所！）與巷內 [Aichinger, Bernhard & Comp](https://www.google.com/maps/search/?api=1&query=Aichinger+Bernhard+Weihburggasse+16+Wien)。
 * **12:05 舊城區名店輕食午餐＆甜點（3 店精準地址一次搞懂！）**：
   * **① [Buffet Trzesniewski 總店](https://www.google.com/maps/search/?api=1&query=Buffet+Trzesniewski+Dorotheergasse+1+Wien)**（`Dorotheergasse 1`，就在 Graben 大街旁、大教堂走 4 分！週五 08:30–19:30）：點 4–6 片經典塗醬小麵包分食。
-  * **② [Brioche und Brösel 酥炸肉排漢堡](https://www.google.com/maps/search/?api=1&query=Brioche+und+Brosel+Rotenturmstrasse+11+Wien)**（`Rotenturmstraße 11`，大教堂北側走 3 分！百年炸豬排 Figlmüller 旗下街頭漢堡名店，11:00–22:00）：3 人合吃酥炸肉排布里歐修漢堡！
-  * **③ [德梅爾咖啡店（Demel）](https://www.google.com/maps/search/?api=1&query=Cafe+Demel+Kohlmarkt+14+Wien)**（`Kohlmarkt 14`，Trzesniewski 走 3 分！）：外帶窗口刷卡買熱騰騰**皇帝煎餅（Kaiserschmarrn）**（僅收刷卡），或入內喝咖啡歇腳。
+  * **② [Brioche und Brösel 酥炸肉排漢堡](https://www.google.com/maps/search/?api=1&query=Brioche+und+Brosel+Rotenturmstrasse+21+Wien)**（`Rotenturmstraße 21`，大教堂北側走 3 分！百年炸豬排 Figlmüller 旗下街頭漢堡名店，11:00–22:00）：3 人合吃招牌**炸豬排布里歐修漢堡＋松露美乃滋薯條**！
+  * **③ [德梅爾咖啡店（Demel）](https://www.google.com/maps/search/?api=1&query=Cafe+Demel+Kohlmarkt+14+Wien)**（`Kohlmarkt 14`，Trzesniewski 走 3 分！）：外帶窗口刷卡買近兩年大獲好評的**現煎焦糖皇帝煎餅（Kaiserschmarrn 配李子醬）**（外帶免小費、僅收刷卡；內用另給 5–10%）。
 * **14:00 返回 Airbnb Check-in ＆ 平躺充電 1 小時（14:15–15:25）**：搭 U1 回中央車站領取寄物櫃行李 ➔ 步行 6–8 分進房 [Humboldtgasse 25](https://www.google.com/maps/search/?api=1&query=Humboldtgasse+25,+1100+Wien) 洗臉換厚衣、平躺小睡 1 小時快速回血！
 * **15:50 🆕 加碼順路行程：[霍夫堡皇宮（Hofburg）＆ 格拉本大街（Graben）聖誕巨型水晶吊燈點燈！](https://www.google.com/maps/search/?api=1&query=Hofburg+Palace+Vienna)**：
   * 趁 **16:02 日落點燈魔幻時刻** 漫步氣勢宏偉的霍夫堡英雄廣場（Heldenplatz）、聖米歇爾門廣場，走進 **格拉本大街（Graben）** 仰望維也納最浮誇的巨型金色水晶吊燈燈海與華麗巴洛克「鼠疫紀念柱（Pestsäule）」，免費好拍又順路去吃晚餐！
@@ -396,8 +397,10 @@
 * **11:10 🌉 跨越百年 [塞切尼鏈子橋](https://www.google.com/maps/search/?api=1&query=Szechenyi+Chain+Bridge+Budapest) ➔ 搭城堡纜車／免費電梯登 [布達皇宮](https://www.google.com/maps/search/?api=1&query=Buda+Castle+Budapest) ＆ 12:00 [桑多爾宮總統府](https://www.google.com/maps/search/?api=1&query=Sandor+Palace+Budapest) 衛兵大交接！**：
   * 從 Deák tér 搭 16 號公車（抽 10 次單程券）或輕鬆漫步 10 分鐘走過全新整修的**塞切尼鏈子橋**（拍無舌石獅＆橋頭「0 公里石碑」），搭 1870 年歷史**城堡纜車（Sikló）**或旁側 **Várkert Bazár 免費無障礙景觀電梯**輕鬆直上布達皇宮南區！
   * **11:45 卡位欣賞 12:00 桑多爾宮（總統府）正午延伸版操槍鼓樂交接儀式**（每日最盛大場次！），並漫步免費開放的**布達皇宮獅子中庭、華麗馬提亞斯狩獵噴泉（匈牙利版許願池！）與神話圖魯爾巨鷹觀景台**！
-* **12:50 🏛️ 世界遺產「[安德拉什大街（Andrássy út）](https://www.google.com/maps/search/?api=1&query=Andrassy+ut+Budapest)」漫步 ＆ [李斯特廣場](https://www.google.com/maps/search/?api=1&query=Liszt+Ferenc+ter+Budapest) 壓軸午餐（[Menza](https://www.google.com/maps/search/?api=1&query=Menza+Etterem+Budapest)）**：
-  * 從城堡直接叫 **Bolt 計程車** 僅 8 分鐘、全車約 2,200 HUF（≈ 台幣 \$190，省轉車又省單程票！）直抵李斯特廣場復古名店 **Menza** 享用布達佩斯壓軸熱午餐！飯後沿「布達佩斯香榭麗舍大道」散步賞百年豪宅與 M1 復古鑄鐵地鐵亭。
+* **12:50 🍜 世界遺產「[安德拉什大街（Andrássy út）](https://www.google.com/maps/search/?api=1&query=Andrassy+ut+Budapest)」漫步 ＆ 暖胃越式河粉壓軸午餐（[Pho ST](https://www.google.com/maps/search/?api=1&query=Pho+ST+Terez+korut+9+Budapest) 或 [PHO 1993](https://www.google.com/maps/search/?api=1&query=PHO+1993+Tompa+utca+21+Budapest)）**：
+  * **🌟 首選最順路：[Pho ST](https://www.google.com/maps/search/?api=1&query=Pho+ST+Terez+korut+9+Budapest)**（`Teréz körút 9, 1067 Budapest`，週日 11:00–22:00，Google 4.8★！就在安德拉什大街 Oktogon 旁、距 Moxy 走路僅 6 分鐘！）：從布達城堡叫 **Bolt (~2,200 HUF ≈ 台幣 \$190)** 8 分鐘直達！近兩年網友大推**家常濃郁牛肉河粉、鍋氣炒河粉（Phở Xào）與越式咖哩**；休閒小館通常無強制服務費（結帳看單據，無則給 5–10% 或湊整即可）。
+  * **🍜 備選人氣名店：[PHO 1993](https://www.google.com/maps/search/?api=1&query=PHO+1993+Tompa+utca+21+Budapest)**（`Tompa utca 21, 1094 Budapest`，週日 11:00–22:00，第九區在地人一致封神的平價河粉名店！）：若想專程朝聖，從城堡搭 Bolt 約 12 分鐘可達，近兩年評論盛讚**湯頭清甜醇厚、生蒜片自己加、春捲配花生醬必點**，餐後搭 4/6 號電車回市區掃貨！
+  * 飯後沿「布達佩斯香榭麗舍大道」安德拉什大街散步賞百年豪宅與 M1 復古鑄鐵地鐵亭。
 * **14:15 🛍️ [布達佩斯之眼廣場（Erzsébet tér）](https://www.google.com/maps/search/?api=1&query=Budapest+Eye+Erzsebet+ter)・[Fashion Street＆瓦茨街](https://www.google.com/maps/search/?api=1&query=Vaci+utca+Budapest)・[Gozsdu 週日文創市集（GoArt!）](https://www.google.com/maps/search/?api=1&query=Gozsdu+Courtyard+Budapest)・最後大掃貨**：
   * 搭百年黃線 M1（抽 10 次券）3 分鐘回 `Deák Ferenc tér`，一網打盡 **布達佩斯之眼摩天輪廣場**、**瓦茨街＆Fashion Street**、週日 **Gozsdu 庭院藝術手作市集（10:00–17:00）**，並到週日照常營業的超市把行李箱最後空隙塞滿 **Elephant 大象餅乾、匈牙利貴腐酒 Tokaji Aszú（5 Puttonyos 以上最香甜！）、Szamos 杏仁糖、紅椒粉與鵝肝醬罐頭**（⚠️ 超過 100ml 液體／酒類務必塞進托運行李！）。
 * **15:30 ⏰ 最晚務必抵達 [Moxy Budapest Downtown](https://www.google.com/maps/search/?api=1&query=Moxy+Budapest+Downtown) 取行李 ➔ 15:45（有退稅）／ 16:15（無退稅）準時出發往機場**：
@@ -432,15 +435,37 @@
 
 ---
 
-## 📋 行前已購核心門票＆尚需預訂餐廳清單
+## 💬 近兩年（2024–2026）餐廳地圖實評：小費規則 ＆ 必點品項總整理
 
-1. **✅ 已購妥核心門票（請將電子票 QR Code 截圖存入網頁「離線憑證庫」！）**：
-   * **12/20（日）08:30** 美泉宮 Palace Ticket（**已購 3 張**）
-   * **12/20（日）16:00** 美泉宮橘園音樂會（Orangery）＋ Imperial Lights 燈節套票（**已訂購・€84/人**）
-   * **12/25（五）16:20** 布達佩斯多瑙河遊船（**已訂購・集合地點 Legenda City Cruises Dock 7**）
-2. **✨ 尚需預訂／確認餐廳與住宿密碼**：
-   * **Day 1 17:30 Viet Thao** 晚餐訂位（週五熱門小店）。
-   * **Day 2 下午 Café Sacher** 訂位（聖誕前黃金週六無預約必排 1 小時；若訂不到直接採用 Café Mozart / Gerstner 備案）。
-   * **Day 8 12/25 確認 Bors GasztroBár 聖誕午餐公告**（12/25 晚餐已改民宿自煮免訂位，記得 12/23 超市買齊 12/24＆12/25 兩晚食材！）。
-   * **Day 10 12:50 Menza 午餐訂位**（李斯特廣場人氣名店，週日先訂好免等！New York Café 08:30 現場候位免預約）。
+> **💶 兩國餐廳小費防坑黃金鐵則**：
+> * **🇦🇹 維也納**：菜單價**不含額外小費**，習慣湊整數加 **5%–10%**。**切勿把現金直接丟桌上就走**——刷卡或付現前先口頭告知含小費總額（例：帳單 €31.50 直接說 `"35 please"`）；立食外帶窗口（如 Demel 外帶、Trzesniewski、Brioche und Brösel）**免給小費**！
+> * **🇭🇺 布達佩斯**：正餐餐廳多數已在帳單自動加收 **10%–15% 服務費（`Szervizdíj` / Service Charge）**！結帳前務必先看帳單底部，**已有 Szervizdíj 就不用重複給小費**；刷卡一律選 **HUF（福林）** 拒選台幣/歐元！
+
+| 餐廳名稱 | 服務費／小費實測 | 近兩年網友大推必點品項 |
+| :--- | :--- | :--- |
+| **🇦🇹 Trzesniewski** | 立食櫃檯免小費 | 培根蛋（Speck mit Ei）、鯡魚蛋洋蔥、迷你小杯冰啤酒 `Pfiff` (125ml) |
+| **🇦🇹 Brioche und Brösel** | 街頭外帶免小費 | 招牌炸豬排布里歐修漢堡（Wiener Schnitzel Burger）、**松露美乃滋薯條** |
+| **🇦🇹 Café Demel** | 外帶窗口免小費；內用 5–10% | **現煎焦糖皇帝煎餅（Kaiserschmarrn）配李子醬**、蘋果派 |
+| **🇦🇹 Viet Thao** | 無自動服務費；約 5–10% 湊整 | **招牌牛肉河粉（Phở）**、越式脆煎餅（Bánh Xèo）、濃郁咖哩（僅電話訂位） |
+| **🇦🇹 Zur eisernen Zeit** | 無自動服務費；約 5–10% 湊整 | 維也納炸豬排（Wiener Schnitzel）、**馬車夫紅椒燉牛肉（Fiakergulasch）**、皇帝煎餅 |
+| **🇦🇹 Plachutta Wollzeile** | 無自動服務費；5–10% 湊整（刷卡前告知總額） | **皇室銅鍋清燉牛肉（Tafelspitz）含牛骨髓＋蘋果辣根醬**、小牛炸豬排、皇帝煎餅 |
+| **🇦🇹 Café Sacher** | 無自動服務費；5–10% 湊整（寄衣約 €1） | 原味薩赫巧克力蛋糕配無糖鮮奶油（mit Schlag）、Sacher Melange 咖啡 |
+| **🇦🇹 Café Museum** | 無自動服務費；5–10% 湊整 | 維也納米朗奇咖啡（Melange）、現煎皇帝煎餅、當日手作蛋糕 |
+| **🇦🇹 Salm Bräu** | 無自動服務費；5–10% 湊整 | **巨無霸烤豬肋排（Spare Ribs）**、自釀生啤（Helles / Märzen）、炸豬排、焗烤火腿麵 |
+| **🇭🇺 Gettó Gulyás** | ⚠️ 多含 **10–13% 服務費（Szervizdíj）**，免重複給 | **招牌紅椒牛肉湯（Marhagulyás）**、紅椒燉雞/燉鹿肉（Pörkölt）、Somlói 海綿蛋糕 |
+| **🇭🇺 Frici Papa / Kisharang** | 先看單據（常含 6–12% 或無則給 10%） | 匈牙利紅椒牛肉湯、**紅椒燉雞配麵疙瘩（Csirkepaprikás）**、炸豬排 |
+| **🇭🇺 Retro Lángos** | **0% 服務費**（自助點餐機刷 HUF！） | **經典蒜香酸奶油起司（Sajtos-tejfölös）**、煙燻香腸口味 |
+| **🇭🇺 Kiskakukk** | ⚠️ 帳單明確含 **13% 服務費（Szervizdíj）**，免多給 | **香煎肥鵝肝配蘋果＆貴腐酒醬（Libamáj）**、慢烤脆皮鴨腿／鵝腿配紫甘藍 |
+| **🇭🇺 New York Café** | ⚠️ 帳單自動加收 **15% 服務費**（刷 HUF 勿刷 EUR！） | **班尼迪克蛋（Eggs Benedict）**、Dobos 焦糖千層蛋糕、經典維也納／宮廷咖啡 |
+| **🇭🇺 Pho ST / PHO 1993** | 休閒小館多無自動服務費（無則給 5–10% 或湊整） | **Pho ST**：招牌牛肉河粉、炒河粉 Phở Xào｜**PHO 1993**：清甜牛肉河粉（加生蒜片）、春捲配花生醬 |
+
+---
+
+## 📋 尚需確認／彈性處理清單（核心 9 大預訂與電子票已全部併入頂部總覽！）
+
+1. **Day 1 17:30 Viet Thao 晚餐**：無線上訂位，建議出發前或抵維也納電話 `+43 1 5852031` 預訂，若客滿直接走 4 分鐘改吃備案 **Zur eisernen Zeit**！
+2. **Day 2 下午 Café Sacher 訂位**：聖誕前黃金週六無預約必排 1 小時；若訂不到直接採用 Café Mozart / Gerstner 備案。
+3. **Day 8 12/25 確認 Bors GasztroBár 聖誕午餐公告**：12/25 晚餐已改民宿自煮免訂位，記得 12/23 超市買齊 12/24＆12/25 兩晚食材！
+4. **Day 10 12:50 Pho ST / PHO 1993 午餐**：兩家皆為休閒越式河粉館、週日照常營業（11:00–22:00），現場直接用餐免預訂！
+5. **維也納 WienMobil App 提前下載綁卡**：出發前在台灣先下載好 `WienMobil`、`ÖBB`、`Bolt`、`ivie` 並完成信用卡綁定（布達佩斯全面買紙本票免裝 BudapestGO！）。
    * **兩間 Airbnb 大門自助密碼與入住指南確認**：出發前收妥維也納與布達佩斯（14:00 Check-in）自助密碼並截圖存進離線憑證庫（兩間皆確定無法提前寄放行李，已規劃車站寄物櫃＆先吃午餐完美銜接）。
