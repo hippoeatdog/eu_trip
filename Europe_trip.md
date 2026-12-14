@@ -44,7 +44,17 @@
 
 ---
 
-## 🎫 交通票券購買與使用指南（2026 實測價＆專屬家庭買法）
+## 🎫 交通票券啟用時間表 ＆ 每日使用對照總表（2026 實測價＆專屬家庭買法）
+
+> ⏰ **各張交通卡「何時買、何時啟用」一次看懂（精準到站點！）：**
+> | 票卡名稱 | 購買方式＆價格 | ⏰ 精準啟用時機（哪站之前開通） | 涵蓋天數 |
+> | :--- | :--- | :--- | :--- |
+> | **🇦🇹 維也納 7 天電子交通卡** | 女兒 `WienMobil App` 幫 3 人一次買（**€25.20/人**，各填護照英文姓名） | **D1 (12/18) 09:15 搭機場 ÖBB Railjet 進市區前** | **D1 – D5**（全覆蓋！） |
+> | **🇦🇹 維也納機場延伸票** | ÖBB App 或機場售票機勾選「持維也納市區票」（**€2.30/人**） | **D1 (12/18) 09:15 機場月台上車前** | 單程機場 ➔ 市區 |
+> | **🇸🇰 ÖBB Bratislava-Ticket** | Wien Hbf. ÖBB 售票機或 App（**€19/人**，含斯國市區公車/電車） | **D4 (12/21) 08:45 搭 REX 8 前購買** | **D4 全日來回＋斯國市區** |
+> | **🇭🇺 布達佩斯紙本 72h 卡** | Keleti 東站紫色 BKK 機刷卡買 3 張紙本（**5,750 Ft/人**） | **D5 (12/22) 12:45 購買，機台設定 `12/22 13:30` 生效** | **D5 13:30 – D8 13:30**（免打卡亮票！） |
+> | **🇭🇺 布達佩斯紙本 24h 卡** | 同時間於東站 BKK 機一次買 3 張紙本（**2,750 Ft/人**） | **預先於機台指定 `12/26 09:15` 生效** | **D9 09:15 – D10 09:15**（免打卡亮票！） |
+> | **🇭🇺 布達佩斯紙本 10 次單程券** | 同時間於東站 BKK 機買 1 組 3 人共用（**4,500 Ft/10 張**） | **D8 13:30 後 ＆ D10 09:15 後零星搭車時** | 上車／進站 **必插橘色打票機打卡！** |
 
 ### 1. 維也納市區與跨國票券（使用歐元 EUR €｜📲 女兒 WienMobil App 一支手機代購 3 人！）
 
@@ -197,8 +207,8 @@
   * 維也納最傳奇的皇室清燉牛肉鍋（Tafelspitz）名店，滾燙清甜的牛骨高湯配嫩牛肉與蘋果辣根醬，超受台灣父母歡迎！
 * **14:00 [奧地利國家圖書館（Prunksaal）](https://www.google.com/maps/search/?api=1&query=Austrian+National+Library+State+Hall+Wien)**（週六 10:00–18:00）：欣賞全球最美巴洛克皇家圖書大廳（全室內暖氣，步行輕鬆，參觀約 45 分鐘）。
 * **15:00 經典咖啡午茶歇腳（坐滿 1 小時養足體力！）**：
-  * 步行 5 分鐘至 [薩赫酒店（Café Sacher）](https://www.google.com/maps/search/?api=1&query=Cafe+Sacher+Wien) 品嚐正宗薩赫蛋糕（⚠️ **週六無預約排隊常達 45–90 分鐘！若未訂到位，切勿讓爸媽站冷風排隊**，可直接去側門外帶店買盒裝蛋糕，並改去正對面的百年 [Café Mozart](https://www.google.com/maps/search/?api=1&query=Cafe+Mozart+Vienna) 或 [Gerstner K.u.K. Hofzuckerbäcker](https://www.google.com/maps/search/?api=1&query=Gerstner+Karntner+Strasse+Wien) 華麗二樓坐沙發喝咖啡！）。
-  * 順吃歌劇院旁知名 [Bitzinger 街頭烤香腸（Würstelstand）](https://www.google.com/maps/search/?api=1&query=Bitzinger+Wurstelstand+Albertina+Wien) 起司香腸（Käsekrainer）合吃解饞。
+  * **先吹暖氣內用午茶 ➔ 結帳出來再吃立食烤香腸（⚠️ 當然不能帶外食進咖啡廳！）**：步行 5 分鐘至 [薩赫酒店（Café Sacher）](https://www.google.com/maps/search/?api=1&query=Cafe+Sacher+Wien) 坐著吹暖氣吃薩赫蛋糕喝咖啡 1 小時（⚠️ **週六無預約排隊常達 45–90 分鐘！若未訂到位，切勿讓爸媽站冷風排隊**，可直接去側門外帶店買盒裝蛋糕，並改去正對面的百年 [Café Mozart](https://www.google.com/maps/search/?api=1&query=Cafe+Mozart+Vienna) 或 [Gerstner K.u.K. Hofzuckerbäcker](https://www.google.com/maps/search/?api=1&query=Gerstner+Karntner+Strasse+Wien) 華麗二樓坐沙發喝咖啡！）。
+  * **結帳走出大門 ➔ 順遊 [維也納國家歌劇院（Wiener Staatsoper）](https://www.google.com/maps/search/?api=1&query=Vienna+State+Opera) 外觀導覽 ＆ 吃戶外烤香腸**：就在薩赫正對面 50 公尺！仰望 1869 年新文藝復興歌劇院拱廊、雙青銅飛馬像與兩位建築師遭輿論批評含恨早逝的傳奇故事；接著走到旁邊阿爾貝蒂納廣場斜坡下的戶外立食攤 [Bitzinger 街頭烤香腸（Würstelstand）](https://www.google.com/maps/search/?api=1&query=Bitzinger+Wurstelstand+Albertina+Wien)，3 人站著合吃 1 根現烤爆漿起司香腸（Käsekrainer）解甜膩！
 * **16:15 🧸 Jellycat 尋寶 2 & 3（30 分鐘內快閃逛完！）**：薩赫酒店步行 2 分鐘即達 [Mimi Baby & Junior](https://www.google.com/maps/search/?api=1&query=Mimi+Baby+Junior+Krugerstrasse+10+Wien)（週六開至 17:00）；再搭 Tram 49 一站至 [Herr und Frau Klein](https://www.google.com/maps/search/?api=1&query=Herr+und+Frau+Klein+Kirchengasse+7+Wien)（週六開至 18:00，快閃掃貨超有效率！）。
 * **17:15 [市政廳廣場聖誕市集（Rathausplatz）](https://www.google.com/maps/search/?api=1&query=Vienna+Christmas+World+Rathausplatz)**：提早於藍調時段搭 Tram 1 / D 直達 `Rathausplatz/Burgtheater`，悠閒欣賞全維也納最大聖誕樹、公園愛心樹（Herzerlbaum）燈海與溜冰場、收藏 2026 年度彩繪瓷杯！
 * **18:45 維也納國民平價美食晚餐（Leberkäse / Schnitzel Burger）➔ 早點返房休息**：
@@ -254,7 +264,7 @@
     * 🥣 **斯洛伐克傳統酸菜湯**：**`Kapustnica`**（煙燻香腸＋酸菜＋蘑菇，聖誕必喝暖湯！）
     * 🍯 **熱蜂蜜酒**：**`Teplá medovina`**（或 **`Medovina`**，香甜不嗆超暖手！）
     * 🥞 **薯泥薄餅**：**`Lokše`**（鴨肝／罌粟籽口味）｜🥣 **蒜頭麵包濃湯**：**`Cesnaková polievka v chlebe`**｜🧀 **起司麵疙瘩**：**`Bryndzové halušky`**
-* **14:35 童話風 [藍色教堂（Blue Church / Modrý kostolík）](https://www.google.com/maps/search/?api=1&query=Blue+Church+Bratislava)**：從老城平路步行約 10 分鐘拍超夢幻粉藍色新藝術建築外觀（平日午後僅外觀開放拍照），接著到附近咖啡館或 5 分鐘外的 **Eurovea 河岸購物中心** 吹暖氣歇腳與使用免費廁所！
+* **14:35 童話風 [藍色教堂（Blue Church / Modrý kostolík）](https://www.google.com/maps/search/?api=1&query=Blue+Church+Bratislava) ＆ [Eurovea 河岸購物中心](https://www.google.com/maps/search/?api=1&query=Eurovea+Pribinova+8+Bratislava)**：從老城平路步行約 10 分鐘拍超夢幻粉藍色新藝術建築外觀（平日午後僅外觀開放拍照），接著步行 5 分鐘到 [**Eurovea 河岸購物中心**](https://www.google.com/maps/search/?api=1&query=Eurovea+Pribinova+8+Bratislava)（`Pribinova 8`）吹暖氣喝咖啡、看多瑙河景並使用免費現代廁所！
 * **16:00 搭電車返站 ➔ 16:38（或約 16:50 班次）搭火車返回維也納**（約 17:40–17:50 返抵 Wien Hbf.，依當日 ÖBB App 確認精準發車時間）。
 * **17:55 上美景宮聖誕村夜景 ➔ 下坡散步至餐廳**：
   * 從 Wien Hbf. 東側搭 **Tram D（僅 1 站，3 分鐘）** 直達 `Schloss Belvedere` 站，先在 [**上美景宮（Upper Belvedere）**](https://www.google.com/maps/search/?api=1&query=Upper+Belvedere+Vienna) 欣賞水池倒影與浪漫的**宮殿聖誕市集（營業至 21:00）**！
@@ -280,32 +290,35 @@
 * **17:20 提前抵達 [匈牙利國家歌劇院](https://www.google.com/maps/search/?api=1&query=Hungarian+State+Opera+Budapest)**（搭地鐵 M1 或步行 12 分鐘）：
   * 提早入場欣賞華麗金箔大廳與寄放外套，**18:00 準時欣賞聖誕經典《胡桃鉗》芭蕾舞劇**（14 排黃金視角，約 20:30 散場；中場休息可至陽台吧台喝飲料伸展筋骨）。
   * **🩰 《胡桃鉗》兩幕劇情快速導覽（入場前唸給爸媽聽！）**：① **第一幕**：平安夜小女孩克拉拉收到胡桃鉗娃娃，午夜魔法降臨、鼠王率軍進攻，克拉拉丟拖鞋救下胡桃鉗！胡桃鉗解除魔咒變身王子，帶她飛進銀白森林跳起《雪花華爾滋》；② **第二幕**：兩人抵達糖果王國，糖梅仙子舉辦各國精靈舞會（西班牙巧克力舞、阿拉伯咖啡舞、中國茶舞、俄羅斯拐杖糖舞），在《花之圓舞曲》與《糖梅仙子雙人舞》達到最高潮，最後克拉拉在晨光中抱著胡桃鉗醒來！
-* **20:45 散場夜遊＆輕食宵夜**：
-  * 步行 6 分鐘至 [**聖伊什特萬聖殿廣場（Advent Bazilika）**](https://www.google.com/maps/search/?api=1&query=St.+Stephen's+Basilica+Budapest) 聖誕市集（至 22:00），欣賞 **21:00 教堂外牆 3D 建築光雕秀**，喝杯熱紅酒／熱可可蒐集限定馬克杯！
-  * 順便於市集或返程猶太區買份熱烤煙囪捲（Kürtőskalács）／熱湯麵包或順路吃碗拉麵／熱食填飽肚子，步行 8 分鐘回民宿休息。
+* **20:30 散場彈性輕食 ➔ 輕鬆回民宿休息（聖殿聖誕市集＆ 3D 光雕主場已移至體力更充沛的 Day 6 傍晚！）**：
+  * 看完 2.5 小時《胡桃鉗》與跨國搭車一天後，**絕不硬撐趕市集！** 散場後直接在返程猶太區買份熱烤煙囪捲／熱湯或吃碗熱騰騰宵夜，步行 8–10 分鐘回民宿早點泡腳睡覺！（若爸媽精神超好想順路拍一下，步行 6 分鐘可經過聖殿廣場看 21:00 場光雕，但主逛留給明天 Day 6 傍晚更悠閒！）
 
 ---
 
-### Day 6｜12/23（三）：07:30 起床・漁人堡晨拍・Déryné 麵包・精品咖啡・Róma Ételbár・Best Lángos・Odu Store・兩晚自煮大採買
+### Day 6｜12/23（三）：07:30 起床・漁人堡晨拍・Batthyány tér 國會全景神機位・在地美食・SPAR 兩晚食材＆伴手禮一次買齊・雙核心聖誕市集＆聖殿 3D 光雕主場！
 
-> 🛒 **今日關鍵調整**：12/23 是匈牙利平安夜前最後一個正常採買日，**17:00 後超市會大排長龍且生鮮易缺貨**！且 12/24 與 12/25 **連兩晚皆在民宿自煮**，早上買的嬌貴可頌於 **14:40 先順路回民宿放麵包＋上廁所小憩**，**15:30 衝 SPAR 一次買齊兩晚自煮食材** 再輕裝逛市集與 Odu Store！
+> 🛒 **今日三大升級亮點**：
+> 1. **補上超美景點！** 除了早場免費登頂漁人堡，中午在西岸 `Batthyány tér` 河岸平台卡位拍**對岸匈牙利國會大廈正面完整全景**（全城第一神機位！），傍晚更把 **聖伊什特萬聖殿廣場市集＆3D 建築光雕秀（每 30 分鐘亮一次！）** 移來今晚與弗洛斯馬提廣場一次雙收，昨晚看完胡桃鉗完全不用累壞硬撐！
+> 2. **伴手禮＆兩晚自煮食材一次買齊扛回民宿**：趁 15:30 在住宿旁 SPAR 買齊 12/24＆12/25 兩晚食材 **＋ 順手把重的伴手禮（Elephant 大象餅乾、Tokaji Aszú 貴腐酒 5+ Puttonyos、Szamos 杏仁糖、紅椒粉、鵝肝醬罐頭）一次扛回 2 分鐘外的 Airbnb 塞進行李箱**，Day 10 退房後就完全不用再扛重物重新開箱！
 
-* **07:30 起床 ➔ 08:20 出發（搶 09:00 前免費上漁人堡上層塔樓！）**：簡單早餐整裝，從 Deák Ferenc tér 搭 **16 號公車直達**（免轉地鐵樓梯！）上布達城堡山，**08:40** 抵達 [**漁人堡**](https://www.google.com/maps/search/?api=1&query=Fisherman's+Bastion+Budapest) 與彩色屋頂 [**馬加什教堂**](https://www.google.com/maps/search/?api=1&query=Matthias+Church+Budapest)！
+* **07:30 起床 ➔ 08:20 出發（搶 09:00 前免費上漁人堡上層塔樓！）**：簡單早餐整裝，憑 **紙本 72h 卡** 從 Deák Ferenc tér 搭 **16 號公車直達**（免轉地鐵樓梯！）上布達城堡山，**08:40** 抵達 [**漁人堡**](https://www.google.com/maps/search/?api=1&query=Fisherman's+Bastion+Budapest) 與彩色屋頂 [**馬加什教堂**](https://www.google.com/maps/search/?api=1&query=Matthias+Church+Budapest)！
   * 💡 **漁人堡門票與免費時段攻略（2026 實測）**：**下層拱門觀景台全年 24H 免費**；**上層塔樓**冬季 09:00–19:00 門票為 **1,700 HUF/人（約 NT\$145，僅收刷卡）**，**早上 09:00 以前抵達上層完全免費！**（註：12/24–12/31 全天免費，12/23 趁 08:40 到剛好免門票又能包場拍全景！）
 * **10:00 🥐 順路採買 [Déryné Bakery](https://www.google.com/maps/search/?api=1&query=Deryne+Bistro+Budapest) 手工麵包（12/24 & 12/25 兩日早餐！）**：
-  * 從漁人堡輕鬆下山步行約 10 分鐘至山腳 `Krisztina tér 3` 的傳奇名店 **Déryné**（08:00 營業），買齊法式可頌、奶油布里歐修（Brioche）與手工酸種麵包（請店員裝盒防壓扁）。
+  * 從漁人堡輕鬆下山步行約 10 分鐘至山腳 `Krisztina tér 3` 的傳奇名店 **Déryné**（08:00 營業），外帶買齊法式可頌、奶油布里歐修（Brioche）與手工酸種麵包（外帶免小費；請店員裝盒防壓扁）。
 * **10:25 漁人堡山腳精品咖啡暖身**：從 Déryné 步行僅 **3 分鐘** 即達 `Krisztina krt. 34` 的 [**Csészényi Café and Coffee Bean Roaster**](https://www.google.com/maps/search/?api=1&query=Cseszenyi+Cafe+and+Coffee+Bean+Roaster+Budapest)（週三 08:00–20:00），喝杯自家烘焙拿鐵與手沖暖暖手、讓爸媽坐著休息。
-* **11:30 體驗西岸 19 號景觀電車＆在地午餐 [Róma Ételbár](https://www.google.com/maps/search/?api=1&query=Roma+Etelbar+Budapest)**：
-  * 步行至河岸搭 **19 號電車**（坐靠河側賞對岸國會大廈！）至 `Batthyány tér` 步行 5 分鐘抵達 `Csalogány utca 20` 的在地排隊餐館 **Róma Ételbár**（11:00–16:00，最後點餐 15:30，**11:45 到免久候**），3 人點幾道匈牙利家常燉肉、蔬菜燉菜配白飯／馬鈴薯，平價好吃又合長輩胃口！
+* **11:15 📸 [Batthyány tér 多瑙河岸國會大廈全景神機位](https://www.google.com/maps/search/?api=1&query=Batthyany+ter+Budapest) ＆ 在地午餐 [Róma Ételbár](https://www.google.com/maps/search/?api=1&query=Roma+Etelbar+Budapest)**：
+  * 步行至河岸搭 **19 號景觀電車**（坐靠河側！）至 **`Batthyány tér`**——**先在河岸欄杆拍 15 分鐘「對岸匈牙利國會大廈完整正面倒影」**（全布達佩斯最經典明信片角度！）➔ 步行 5 分鐘至 `Csalogány utca 20` 的在地排隊餐館 **Róma Ételbár**（11:00–16:00，11:45 到免久候），3 人點幾道匈牙利家常燉肉、紅椒雞與熱湯！
 * **13:30 朝聖最強炸麵餅：[Best Lángos（Hunyadi tér 市場外貨櫃攤）](https://www.google.com/maps/search/?api=1&query=Best+Langos+Hunyadi+ter+Budapest)**：
   * *(交通路線修正！)* 從餐廳步行至 `Széna tér` 搭 **4/6 號黃色電車直達 `Oktogon`** 步行 4 分鐘（或 M2 轉 M1 至 `Vörösmarty utca` 步行 3 分鐘），抵達 `Hunyadi tér 4`（週三開至 16:00，**注意因市場整修，攤位設於廣場外貨櫃區！**）。3 人合吃一份現炸原味大蒜起司酸奶油（Sajtos-tejfölös）Lángos！
-  * *(省力備案：若不想多轉車或已太飽，改去市中心順路的 [**Retro Lángos**](https://www.google.com/maps/search/?api=1&query=Retro+Langos+Budapest) `Vécsey utca 3`，開至 22:00 且有室內暖氣座位！)*
+  * *(省力備案：若不想多轉車或已太飽，改去市中心順路的 [**Retro Lángos**](https://www.google.com/maps/search/?api=1&query=Retro+Langos+Budapest) `Vécsey utca 3`，開至 22:00 且有室內暖氣座位、自助點餐 0% 服務費！)*
 * **14:40 回民宿放 Déryné 麵包＋小憩 30 分鐘**：從 Hunyadi tér 搭車 10 分鐘回 `Wesselényi utca 8`，先把明後天寶貴的可頌麵包收進廚房、上廁所暖身。
-* **15:30 🛒 提早衝刺 SPAR 超市大採買「12/24 & 12/25 兩晚自煮食材」（避開 17:00 搶購巔峰！）**：
-  * 趁下班人潮前，到住宿旁 [SPAR 超市](https://www.google.com/maps/search/?api=1&query=SPAR+Supermarket+Karoly+korut+20+Budapest) **一次買齊 12/24 平安夜 ＋ 12/25 聖誕節「兩晚自煮晚餐」所有生鮮食材（肉品、蔬菜、義大利麵／燉肉湯料、紅酒、礦泉水、水果、油鹽）** 與 **Elephant 大象餅乾**，直接提回 2 分鐘外的 Airbnb 冰進冰箱！
-* **16:50 弗洛斯馬提廣場聖誕市集 ＆ 🧸 Jellycat 尋寶 4（最終站）**：
-  * 輕裝步行 8 分鐘至 [**Odu Store**](https://www.google.com/maps/search/?api=1&query=Odu+Store+Dorottya+utca+4+Budapest)（`Dorottya utca 4`，週三營業至 19:00）完成 Jellycat 尋寶最後一站！
-  * 轉角步行 1 分鐘即達 [**Vörösmarty tér 聖誕市集**](https://www.google.com/maps/search/?api=1&query=Vorosmarty+ter+Budapest)（至 21:00），點一份平價 **Daily Meal（每日特餐）** 與熱紅酒蒐集限定杯，悠閒漫步回民宿！
+* **15:30 🛒 提早衝刺 SPAR 超市大採買「兩晚自煮食材 ＋ 伴手禮重物一次搬回房打包！」（避開 17:00 搶購巔峰！）**：
+  * 趁下班人潮前，到住宿旁 [SPAR 超市](https://www.google.com/maps/search/?api=1&query=SPAR+Supermarket+Karoly+korut+20+Budapest)（或鄰近 **Lidl / Müller**）一次買齊：
+    * 🥩 **12/24 平安夜 ＋ 12/25 聖誕節兩晚自煮食材**：肉品、蔬菜、義大利麵／燉菜湯料、油鹽、紅酒、礦泉水與水果。
+    * 🎁 **匈牙利必買伴手禮（提前買好直接扛回 2 分鐘外民宿收進大行李箱，Day 10 退房就免重開箱！）**：**Elephant 大象扁平脆餅**（海鹽／芝麻／起司胡椒）、**Tokaji Aszú 貴腐甜白酒（挑 5 或 6 Puttonyos 最香濃！）**、**Szamos 百年杏仁糖巧克力**、**匈牙利甜／辣紅椒粉（Paprika）**、**鵝肝醬罐頭（Libamáj）**！
+* **16:45 🧸 Jellycat 尋寶 4（Odu Store）➔ 弗洛斯馬提廣場市集 ➔ 18:00 聖伊什特萬聖殿廣場市集＆3D 外牆光雕主場！**：
+  * 輕裝步行 8 分鐘至 [**Odu Store**](https://www.google.com/maps/search/?api=1&query=Odu+Store+Dorottya+utca+4+Budapest)（`Dorottya utca 4`，開至 19:00）完成 Jellycat 尋寶最終站 ➔ 轉角 1 分鐘逛 [**Vörösmarty tér 弗洛斯馬提廣場聖誕市集**](https://www.google.com/maps/search/?api=1&query=Vorosmarty+ter+Budapest)（點一份平價 Daily Meal 與熱紅酒收限定杯）。
+  * **17:45** 沿優雅的時尚街散步僅 **6 分鐘** 至「歐洲最美聖誕市集冠軍」[**聖伊什特萬聖殿廣場（Advent Bazilika）**](https://www.google.com/maps/search/?api=1&query=St.+Stephen's+Basilica+Budapest)！**✨ 戶外 3D 建築光雕秀每晚 17:30 起「每 30 分鐘亮一次」（17:30、18:00、18:30…至 22:00，免費欣賞！）**，準時卡位看 18:00 或 18:30 場次、買杯聖殿浮雕重磅陶瓷杯暖手，19:30 從容步行 8 分鐘回民宿！
 
 ---
 
@@ -367,10 +380,10 @@
 * **11:45 聖殿周邊溫暖午餐**：於聖伊什特萬聖殿附近溫暖餐廳吃午餐（如 [**Budapest Bistro**](https://www.google.com/maps/search/?api=1&query=Budapest+Bistro) 或聖殿旁義大利麵／燉肉小館，坐著吃熱飯補體力）。
 * **13:00 ⛪ [聖伊什特萬聖殿](https://www.google.com/maps/search/?api=1&query=St.+Stephen's+Basilica+Budapest)（教堂參觀＋電梯登頂全景觀景台）**：
   * 12/26 假日觀光開放時間為 **12:30–17:15**（觀景台開至 19:00），購買「教堂＋穹頂觀景台（Panorama Terrace）」套票，入內瞻仰聖右手後**搭電梯直達環形觀景台**，輕鬆 360 度俯瞰布達佩斯！
-* **14:40 過河登「全新完工重開的 [蓋勒特山丘（Gellért Hill）](https://www.google.com/maps/search/?api=1&query=Gellert+Hill+Budapest)」賞黃昏藍調**：
+* **14:40 過河登「全新完工重開的 [蓋勒特山丘 Citadella（Citadella sétány 1）](https://www.google.com/maps/search/?api=1&query=Citadella+setany+1+1118+Budapest)」賞黃昏藍調**：
   * **長輩免爬坡上山法**：從 `Deák Ferenc tér` 搭 47/49 號電車過自由橋至 `Móricz Zsigmond körtér` 轉 **27 號公車** 至 `Búsuló Juhász` 站（下車緩坡走 6–8 分鐘即達山頂；**或直接叫 Bolt 計程車從聖殿直達山頂僅約 10 分鐘、約 2,000 HUF，最省力！**）。
   * 免費漫步 2026 全新開放的 **自由女神像廣場與 Citadella 堡壘公園步道**，在 **15:59 日落前後** 俯瞰多瑙河三座名橋華燈初上！
-  * 隨後緩步下山順經 [哲學家花園](https://www.google.com/maps/search/?api=1&query=Garden+of+Philosophers+Budapest) 或下至山腳外觀欣賞奇特的 [**蓋勒特山岩洞教堂**](https://www.google.com/maps/search/?api=1&query=Gellert+Hill+Cave+Budapest)（⚠️ 12/26 **17:00 有假日彌撒**，彌撒期間不開放觀光，建議 16:20 前參觀或看外觀即可）。
+  * 隨後緩步下山順經 [哲學家花園](https://www.google.com/maps/search/?api=1&query=Garden+of+Philosophers+Budapest) 或下至山腳欣賞奇特的 [**蓋勒特山岩洞教堂（Sziklatemplom）**](https://www.google.com/maps/search/?api=1&query=Gellert+Hill+Cave+Church+Sziklatemplom+Budapest)（**💡 門票資訊**：入內需購票，成人 **1,400 HUF**、長輩／學生 **1,200 HUF**，含語音導覽；⚠️ 每日約 **16:15–17:45 暫停觀光售票進行彌撒**，建議 16:00 前抵山腳可入內，若已超過時間則拍洞口外觀即可！）。
 * **17:45 輕鬆前往晚餐（無樓梯路線！）**：
   * 從山腳 `Szent Gellért tér` 搭 47/49 電車 1 站過自由橋至 `Fővám tér`，直接換乘 **2 號多瑙河景觀電車** 一路沿河直達 **`Jászai Mari tér`**（步行 4 分鐘即達餐廳，免轉 3 次地鐵爬樓梯！若風大直接叫 Bolt 約 12 分鐘直達）。
 * **18:30 晚餐（已訂位）：[Kiskakukk Restaurant](https://www.google.com/maps/search/?api=1&query=Kiskakukk+Restaurant+Budapest)**（`Pozsonyi út 12`）：
@@ -393,16 +406,19 @@
 * **09:45 🌿 【週日限定奇景！】[Szimpla Kert 廢墟酒吧週日農夫市集（Sunday Farmers' Market）](https://www.google.com/maps/search/?api=1&query=Szimpla+Kert+Budapest)**：
   * 步行回飯店同條街 `Kazinczy utca 14`！週日 **09:00–14:00** 全球最紅的廢墟酒吧會搖身變為明亮無煙的白天農夫市集，滿場在地蜂蜜、果醬、紅椒粉、手工起司與前衛裝置藝術，帶爸媽白天安全體驗布達佩斯傳奇廢墟酒吧文化！
 * **10:25 ✡️ 猶太文化地標：[菸草街會堂（Dohány Street Synagogue）](https://www.google.com/maps/search/?api=1&query=Dohany+Street+Synagogue+Budapest)**（週日 10:00–16:00 開放）：
-  * 步行 4 分鐘即達歐洲最大摩爾復興式猶太會堂。可於外部拍宏偉紅白洋蔥雙塔與後院「生命之樹」紀念園（入內門票約 13,000 HUF/人且為英文團，依爸媽興趣彈性決定）。
+  * **💡 建議「拍外觀免入內」**：門票偏貴（約 **13,000 HUF/人 ≈ NT\$1,100**，3 人需 NT\$3,300+）、以英文團體導覽為主且安檢排隊耗時 60–90 分鐘，容易壓縮後面 12:00 布達皇宮衛兵大交接！步行 4 分鐘欣賞歐洲最大摩爾復興式紅白洋蔥雙塔建築外觀＋外圍遠觀後院「生命之樹」即可，省錢又順暢！
 * **11:10 🌉 跨越百年 [塞切尼鏈子橋](https://www.google.com/maps/search/?api=1&query=Szechenyi+Chain+Bridge+Budapest) ➔ 搭城堡纜車／免費電梯登 [布達皇宮](https://www.google.com/maps/search/?api=1&query=Buda+Castle+Budapest) ＆ 12:00 [桑多爾宮總統府](https://www.google.com/maps/search/?api=1&query=Sandor+Palace+Budapest) 衛兵大交接！**：
-  * 從 Deák tér 搭 16 號公車（抽 10 次單程券）或輕鬆漫步 10 分鐘走過全新整修的**塞切尼鏈子橋**（拍無舌石獅＆橋頭「0 公里石碑」），搭 1870 年歷史**城堡纜車（Sikló）**或旁側 **Várkert Bazár 免費無障礙景觀電梯**輕鬆直上布達皇宮南區！
-  * **11:45 卡位欣賞 12:00 桑多爾宮（總統府）正午延伸版操槍鼓樂交接儀式**（每日最盛大場次！），並漫步免費開放的**布達皇宮獅子中庭、華麗馬提亞斯狩獵噴泉（匈牙利版許願池！）與神話圖魯爾巨鷹觀景台**！
+  * 從 Deák tér 搭 16 號公車（抽紙本 10 次單程券）或輕鬆漫步 10 分鐘走過全新整修的**塞切尼鏈子橋**（拍無舌石獅＆橋頭「0 公里石碑」），搭 1870 年歷史**城堡纜車（Sikló）**或旁側 **Várkert Bazár 免費無障礙景觀電梯**輕鬆直上布達皇宮南區！
+  * **🎯 12:00 桑多爾宮衛兵大交接「最佳觀賞位置」（免費・演出約 15 分鐘含鼓樂操槍！）**：
+    1. **首選正面視角**：**11:45 卡位「聖喬治廣場（Szent György tér）正對桑多爾宮大門的圍欄最前排正中央」**，零死角直視雙哨亭花式甩槍與軍刀操演！
+    2. **居高臨下廣角視角**：站於旁側**城堡纜車（Sikló）上站出口微高階梯旁**，不被前排人頭擋住，能拍完整隊列進場與鼓樂手！
+  * 看完交接順遊免費開放的**布達皇宮獅子中庭、華麗馬提亞斯狩獵噴泉（匈牙利版許願池！）與神話圖魯爾巨鷹觀景台**！
 * **12:50 🍜 世界遺產「[安德拉什大街（Andrássy út）](https://www.google.com/maps/search/?api=1&query=Andrassy+ut+Budapest)」漫步 ＆ 暖胃越式河粉壓軸午餐（[Pho ST](https://www.google.com/maps/search/?api=1&query=Pho+ST+Terez+korut+9+Budapest) 或 [PHO 1993](https://www.google.com/maps/search/?api=1&query=PHO+1993+Tompa+utca+21+Budapest)）**：
   * **🌟 首選最順路：[Pho ST](https://www.google.com/maps/search/?api=1&query=Pho+ST+Terez+korut+9+Budapest)**（`Teréz körút 9, 1067 Budapest`，週日 11:00–22:00，Google 4.8★！就在安德拉什大街 Oktogon 旁、距 Moxy 走路僅 6 分鐘！）：從布達城堡叫 **Bolt (~2,200 HUF ≈ 台幣 \$190)** 8 分鐘直達！近兩年網友大推**家常濃郁牛肉河粉、鍋氣炒河粉（Phở Xào）與越式咖哩**；休閒小館通常無強制服務費（結帳看單據，無則給 5–10% 或湊整即可）。
-  * **🍜 備選人氣名店：[PHO 1993](https://www.google.com/maps/search/?api=1&query=PHO+1993+Tompa+utca+21+Budapest)**（`Tompa utca 21, 1094 Budapest`，週日 11:00–22:00，第九區在地人一致封神的平價河粉名店！）：若想專程朝聖，從城堡搭 Bolt 約 12 分鐘可達，近兩年評論盛讚**湯頭清甜醇厚、生蒜片自己加、春捲配花生醬必點**，餐後搭 4/6 號電車回市區掃貨！
+  * **🍜 備選人氣名店：[PHO 1993](https://www.google.com/maps/search/?api=1&query=PHO+1993+Tompa+utca+21+Budapest)**（`Tompa utca 21, 1094 Budapest`，週日 11:00–22:00，第九區在地人一致封神的平價河粉名店！）：若想專程朝聖，從城堡搭 Bolt 約 12 分鐘可達，近兩年評論盛讚**湯頭清甜醇厚、生蒜片自己加、春捲配花生醬必點**，餐後搭 4/6 電車回市區！
   * 飯後沿「布達佩斯香榭麗舍大道」安德拉什大街散步賞百年豪宅與 M1 復古鑄鐵地鐵亭。
-* **14:15 🛍️ [布達佩斯之眼廣場（Erzsébet tér）](https://www.google.com/maps/search/?api=1&query=Budapest+Eye+Erzsebet+ter)・[Fashion Street＆瓦茨街](https://www.google.com/maps/search/?api=1&query=Vaci+utca+Budapest)・[Gozsdu 週日文創市集（GoArt!）](https://www.google.com/maps/search/?api=1&query=Gozsdu+Courtyard+Budapest)・最後大掃貨**：
-  * 搭百年黃線 M1（抽 10 次券）3 分鐘回 `Deák Ferenc tér`，一網打盡 **布達佩斯之眼摩天輪廣場**、**瓦茨街＆Fashion Street**、週日 **Gozsdu 庭院藝術手作市集（10:00–17:00）**，並到週日照常營業的超市把行李箱最後空隙塞滿 **Elephant 大象餅乾、匈牙利貴腐酒 Tokaji Aszú（5 Puttonyos 以上最香甜！）、Szamos 杏仁糖、紅椒粉與鵝肝醬罐頭**（⚠️ 超過 100ml 液體／酒類務必塞進托運行李！）。
+* **14:15 🛍️ [布達佩斯之眼廣場（Erzsébet tér）](https://www.google.com/maps/search/?api=1&query=Budapest+Eye+Erzsebet+ter)・[Fashion Street＆瓦茨街](https://www.google.com/maps/search/?api=1&query=Vaci+utca+Budapest)・[Gozsdu 週日文創市集（GoArt!）](https://www.google.com/maps/search/?api=1&query=Gozsdu+Courtyard+Budapest) 輕裝巡禮**：
+  * 搭百年黃線 M1（抽紙本 10 次券）3 分鐘回 `Deák Ferenc tér`，悠閒逛 **布達佩斯之眼摩天輪廣場**、**瓦茨街＆Fashion Street** 與週日 **Gozsdu 庭院藝術手作市集（10:00–17:00）**！（💡 貴腐酒、鵝肝醬與大箱伴手禮已於 **Day 6 SPAR 超市 ＆ Day 7 中央市場** 提前打包收好，今天只需輕裝逛街買輕巧好塞手提包的小紀念品或上飛機零食即可，不重開行李箱！）
 * **15:30 ⏰ 最晚務必抵達 [Moxy Budapest Downtown](https://www.google.com/maps/search/?api=1&query=Moxy+Budapest+Downtown) 取行李 ➔ 15:45（有退稅）／ 16:15（無退稅）準時出發往機場**：
   * **⚠️ 鐵律時間**：有辦歐盟退稅務必 **15:30 前抵 Moxy**（留 15 分鐘把剛買的貴腐酒／伴手禮塞進托運箱、上廁所），**15:45 準時上車**！（無退稅最晚 **16:00 抵 Moxy、16:15 出發**）。
   * **強烈推薦直接叫 Bolt / 飯店計程車**（30–35 分鐘直達航廈門口，約 11,000–13,000 HUF，3 人扛重行李超輕鬆！）；或步行 10 分鐘至 Deák Ferenc tér 刷信用卡搭 **100E 機場快線（2,500 HUF/人）**。
