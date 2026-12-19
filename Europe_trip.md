@@ -194,14 +194,18 @@
 
 ---
 
-### Day 2｜12/19（六）：07:30 起床・維也納大學・弗雷永＆阿姆霍夫雙市集・安可鐘・12:30 Plachutta（已付訂金）・國家圖書館・市政廳＆國民平價晚餐
+### Day 2｜12/19（六）：06:00 早起版！07:05 美景宮花園晨步・維也納大學・弗雷永＆阿姆霍夫雙市集・安可鐘・12:30 Plachutta（已付訂金）・國家圖書館・市政廳＆國民平價晚餐
 
-> ⚠️ **今日調整亮點與週六提醒**：
-> 1. **維也納大學實逛約 35–40 分鐘即很充裕**，逛完順路逛弗雷永＋2 分鐘外的 **Am Hof 阿姆霍夫市集**，時間卡超順！
-> 2. **沃蒂夫教堂（Votivkirche）週六白天 11:00–19:00 免費開放一般入內參觀（免門票！）**；早上 09:05 尚未開門先拍純白雙塔外觀，若想免費進去看哥德彩繪玻璃，可於傍晚逛市政廳市集時（18:30 前）走 6 分鐘免費快閃 10 分鐘！
+> ⚠️ **今日早起時差調整＆週六提醒**：
+> 1. **🌅 06:00 起床趁時差包場逛美景宮花園！** 美景宮（Schloss Belvedere）花園**冬季 07:00 準時開門**（今日 07:42 日出），**06:50 出門搭 Tram D 僅 1 站（或步行 12–15 分）**，07:05 抵上美景宮水池拍零團客無人倒影與粉紅日出，再一路**下坡**散步巴洛克花園到下美景宮，搭同線 **Tram D 一車直達**維也納大學，完全不繞路！
+> 2. **維也納大學實逛約 35–40 分鐘即很充裕**，逛完順路逛弗雷永＋2 分鐘外的 **Am Hof 阿姆霍夫市集**，時間卡超順！
+> 3. **沃蒂夫教堂（Votivkirche）週六白天 11:00–19:00 免費開放一般入內參觀（免門票！）**；早上先拍純白雙塔外觀，傍晚逛市政廳市集時（18:30 前）可走 6 分鐘免費快閃 10 分鐘！
 
-* **07:30 起床 ➔ 08:45 出發**：民宿吃完早餐，搭 **Tram D 直達 `Schottentor`**。
-* **09:05 [維也納大學](https://www.google.com/maps/search/?api=1&query=University+of+Vienna)（逛 35–40 分剛剛好！）＆ 拍隔壁 [沃蒂夫教堂](https://www.google.com/maps/search/?api=1&query=Votivkirche+Wien) 雙塔外觀**：
+* **06:00 起床吃暖早餐整裝 ➔ 06:50 出發（花園 07:00 開門！）**：從民宿步行至 Wien Hbf. 東側搭 **Tram D 僅 1 站（3 分鐘）** 至 `Schloss Belvedere`（或直接散步 12–15 分鐘）。
+* **07:05 🌅 🆕 加碼清晨包場：[美景宮巴洛克花園（Upper Belvedere ➔ Lower Belvedere）](https://www.google.com/maps/search/?api=1&query=Upper+Belvedere+Vienna)**（免費！冬季 07:00–17:30 開放）：
+  * 趁 07:42 日出藍調到晨光，零團客包場拍上美景宮鏡面大水池倒影、人面獅身像階梯花園，一路輕鬆下坡散步至下美景宮出口！
+  * **08:15** 走 3 分鐘搭 **Tram D** 沿環城大道一車直達 `Schottentor`（約 15–18 分鐘，吹暖氣看晨景！）。
+* **08:45 [維也納大學](https://www.google.com/maps/search/?api=1&query=University+of+Vienna)（逛 35–40 分剛剛好！）＆ 拍隔壁 [沃蒂夫教堂](https://www.google.com/maps/search/?api=1&query=Votivkirche+Wien) 雙塔外觀**：
   * 參觀 1365 年文藝復興拱廊中庭與大理石大階梯（週六 07:00–19:00 免費開放，室內有暖氣＋**免費廁所**）；順拍隔壁 99m 純白哥德雙塔外觀（週六 11:00–19:00 免費開放入內參觀）。
 * **09:55 老維也納傳統雙市集：[弗雷永廣場（Freyung）](https://www.google.com/maps/search/?api=1&query=Altwiener+Christkindlmarkt+Freyung+Wien) ＆ [阿姆霍夫廣場（Am Hof）](https://www.google.com/maps/search/?api=1&query=Am+Hof+Christmas+Market+Vienna)**：平路步行 6 分鐘先逛 1772 年弗雷永老市集（10:00 開市），再走 2 分鐘順逛隔壁精緻的阿姆霍夫市集！
 * **11:45 準時卡位：[安可鐘（Ankeruhr）](https://www.google.com/maps/search/?api=1&query=Ankeruhr+Hoher+Markt+Wien) 12:00 整點音樂表演**：步行 8 分鐘至 Hoher Markt 廣場，11:50 前站在橋下視野佳處，欣賞 12 位歷史人物銅像伴隨管風琴登場（約 12 分鐘）。
